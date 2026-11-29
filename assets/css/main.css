@@ -1509,11 +1509,18 @@ a.box__row:hover {
   }
 }
 
-/* Get started */
+/* Get started. The blocks are as tall as the title beside them, so they do
+   not make the heading taller. */
 
 .stairs {
-  width: min(290px, 100%);
-  height: auto;
+  width: auto;
+  height: 76px;
+}
+
+@media (max-width: 640px) {
+  .stairs {
+    height: 56px;
+  }
 }
 
 /* The "Get & Use" block on the left, the developer box on the right, small
