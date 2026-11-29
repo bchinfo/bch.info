@@ -1,0 +1,20 @@
+# The homepage's "Get started" section.
+#   cards  the large links of the "Get & Use" block. "subKey" is optional: the
+#          line of text under the name, as a key in lang/ ("<file>.<key>").
+#   more   the small links at the bottom.
+# The developer box in the same section lists the "developers" group of
+# navigation.yaml.
+cards:
+  - name: Choose a Wallet
+    url: /wallets/
+    subKey: wallets.sub
+  - name: Buy Bitcoin Cash
+    url: /exchanges/
+    subKey: index.buy-sub
+more:
+  - name: Block Explorers
+    url: /explorers/
+  - name: Community links
+    url: /community/
+  - name: Nodes
+    url: /nodes/

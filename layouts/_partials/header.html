@@ -4,16 +4,23 @@
 		{{- $here := .RelPermalink }}
 		<nav class="site-nav">
 			{{- range partial "nav-groups.html" . }}
-				{{- /* A group opens on click. assets/js/nav.js closes it again on a click
-       elsewhere or on Escape. */}}
-				<details class="nav-group">
-					<summary>{{ .heading }}<svg aria-hidden="true" viewBox="0 0 12 12" width="10" height="10"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg></summary>
-					<div class="nav-menu">
-						{{- range .items }}
-							{{ partial "nav-item.html" (dict "item" . "here" $here) }}
-						{{- end }}
-					</div>
-				</details>
+				{{- $only := index .items 0 }}
+				{{- if and (eq (len .items) 1) $only.url }}
+					{{- /* A group with a single item is a link to it, under the group's name. */}}
+					{{- $href := partial "nav-href.html" $only }}
+					<a class="nav-single" href="{{ $href }}"{{ if eq $href $here }} aria-current="page"{{ end }}>{{ .heading }}</a>
+				{{- else }}
+					{{- /* A group opens on click. assets/js/nav.js closes it again on a click
+					       elsewhere or on Escape. */}}
+					<details class="nav-group">
+						<summary>{{ .heading }}<svg aria-hidden="true" viewBox="0 0 12 12" width="10" height="10"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg></summary>
+						<div class="nav-menu">
+							{{- range .items }}
+								{{ partial "nav-item.html" (dict "item" . "here" $here) }}
+							{{- end }}
+						</div>
+					</details>
+				{{- end }}
 			{{- end }}
 		</nav>
 		<div class="site-actions">
@@ -43,14 +50,20 @@
 							Search
 						</button>
 						{{- range partial "nav-groups.html" . }}
-							<details class="menu-panel__group" open>
-								<summary>{{ .heading }}<svg aria-hidden="true" viewBox="0 0 12 12" width="10" height="10"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg></summary>
-								<div class="menu-panel__links">
-									{{- range .items }}
-										{{ partial "nav-item.html" (dict "item" . "here" $here) }}
-									{{- end }}
-								</div>
-							</details>
+							{{- $only := index .items 0 }}
+							{{- if and (eq (len .items) 1) $only.url }}
+								{{- $href := partial "nav-href.html" $only }}
+								<div class="menu-panel__single"><a href="{{ $href }}"{{ if eq $href $here }} aria-current="page"{{ end }}>{{ .heading }}</a></div>
+							{{- else }}
+								<details class="menu-panel__group" open>
+									<summary>{{ .heading }}<svg aria-hidden="true" viewBox="0 0 12 12" width="10" height="10"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg></summary>
+									<div class="menu-panel__links">
+										{{- range .items }}
+											{{ partial "nav-item.html" (dict "item" . "here" $here) }}
+										{{- end }}
+									</div>
+								</details>
+							{{- end }}
 						{{- end }}
 					</div>
 				</div>

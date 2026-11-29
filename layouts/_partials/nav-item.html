@@ -2,11 +2,7 @@
        current page's address. An item without a url is shown greyed out. */ -}}
 {{- with .item }}
 	{{- if .url }}
-		{{- $href := .url }}
-		{{- if hasPrefix $href "http" }}
-		{{- else if .static }}{{ $href = relURL (strings.TrimPrefix "/" $href) }}
-		{{- else }}{{ $href = relLangURL (strings.TrimPrefix "/" $href) }}
-		{{- end }}
+		{{- $href := partial "nav-href.html" . }}
 		{{- if or (hasPrefix .url "http") .static }}
 			{{- /* Files and other sites open in a new tab, marked with an arrow. */}}
 			<a class="nav-ext" href="{{ $href }}" target="_blank" rel="noopener">{{ .name }}{{ partial "ext-icon.html" . }}</a>

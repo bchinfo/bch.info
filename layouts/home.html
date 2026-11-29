@@ -94,19 +94,49 @@
 			{{ partial "cube.html" (dict "x" 224.4 "y" 14 "dx" 38.1 "dy" 22 "h" 98 "class" "cube--green") }}
 		</svg>
 	</div>
-	<div class="steps">
-		<div class="step">
-			<h3 class="step__title">{{ partial "t.html" "footer.individuals" }}</h3>
-			<div class="link-list">{{ partial "menu-links.html" site.Menus.individuals }}</div>
+	{{- /* The cards and the small links are listed in data/home_start.yaml; the
+	       developer box follows the navigation (data/navigation.yaml). */}}
+	{{- $nav := dict }}
+	{{- range $group := partial "nav-groups.html" . }}
+		{{- with $group.id }}{{ $nav = merge $nav (dict . $group) }}{{ end }}
+	{{- end }}
+	{{- $start := hugo.Data.home_start }}
+	<div class="start">
+		<div class="start-use">
+			<span class="label">{{ (index $nav "use").heading }}</span>
+			<div class="start-use__items">
+				{{- range $start.cards }}
+					<a class="start-card" href="{{ partial "nav-href.html" . }}">
+						<span class="start-card__title">{{ .name }}</span>
+						{{- with .subKey }}
+							<span class="start-card__sub">{{ partial "t.html" . }}</span>
+						{{- end }}
+						<span class="start-card__go" aria-hidden="true">→</span>
+					</a>
+				{{- end }}
+			</div>
 		</div>
-		<div class="step">
-			<h3 class="step__title">{{ partial "t.html" "index.pools-exch" }}</h3>
-			<div class="link-list">{{ partial "menu-links.html" site.Menus.pools }}</div>
-		</div>
-		<div class="step">
-			<h3 class="step__title">{{ partial "t.html" "footer.developers" }}</h3>
-			<div class="link-list">{{ partial "menu-links.html" site.Menus.developers }}</div>
-		</div>
+		{{- with index $nav "developers" }}
+			<div class="start-dev">
+				<div class="start-dev__head">
+					<span class="label">{{ .heading }}</span>
+					<h3>{{ partial "t.html" "index.get-started-dev" }}</h3>
+				</div>
+				<div class="link-list">
+					{{- range .items }}
+						{{- if .url }}
+							<a href="{{ partial "nav-href.html" . }}"><span>{{ .name }}</span><span aria-hidden="true">→</span></a>
+						{{- end }}
+					{{- end }}
+				</div>
+			</div>
+		{{- end }}
+	</div>
+	<div class="start-links">
+		<span class="label">{{ partial "t.html" "index.more" }}</span>
+		{{- range $start.more }}
+			<a href="{{ partial "nav-href.html" . }}">{{ .name }}</a>
+		{{- end }}
 	</div>
 </section>
 

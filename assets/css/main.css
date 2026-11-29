@@ -331,6 +331,20 @@ svg {
   color: var(--fg);
 }
 
+/* A group with a single item is a plain link. */
+
+.nav-single {
+  padding: 11px 0;
+  color: var(--muted);
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.nav-single:hover,
+.nav-single[aria-current] {
+  color: var(--fg);
+}
+
 .nav-group[open] summary svg {
   transform: rotate(180deg);
 }
@@ -620,6 +634,17 @@ svg {
 
 .menu-panel__links a:hover,
 .menu-panel__links a[aria-current] {
+  color: var(--fg);
+}
+
+.menu-panel__single a {
+  font-size: 15px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.menu-panel__single a:hover,
+.menu-panel__single a[aria-current] {
   color: var(--fg);
 }
 
@@ -1491,24 +1516,100 @@ a.box__row:hover {
   height: auto;
 }
 
-.steps {
+/* The "Get & Use" block on the left, the developer box on the right, small
+   links under them. */
+
+.start {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   gap: 1px;
   border-top: 1px solid var(--line);
   background: var(--line);
 }
 
-.step {
+/* One block for "Get & Use": its name once, then one large link per row. */
+
+.start-use {
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  min-height: 180px;
-  padding: 30px var(--pad);
   background: var(--bg);
 }
 
-.step__title {
+.start-use > .label {
+  padding: 30px var(--pad) 8px;
+}
+
+.start-use__items {
+  display: grid;
+  flex: 1;
+}
+
+.start-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px calc(var(--pad) + 56px) 30px var(--pad);
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.start-card + .start-card {
+  border-top: 1px solid var(--line);
+}
+
+.start-card:hover {
+  background: var(--hover);
+  color: var(--fg);
+}
+
+.start-card__title {
+  font-weight: 600;
+  font-size: clamp(30px, 3.6vw, 48px);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.start-card__sub {
+  max-width: 440px;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+.start-card__go {
+  position: absolute;
+  top: 50%;
+  right: var(--pad);
+  margin-top: -14px;
+  font-size: 28px;
+  line-height: 1;
+  color: var(--green-text);
+  transition: transform 0.15s;
+}
+
+.start-card:hover .start-card__go {
+  transform: translateX(4px);
+}
+
+.start-dev {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 30px var(--pad) 38px;
+  background: var(--hover);
+}
+
+.start-dev__head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.start-dev h3 {
   margin: 0;
   font-weight: 500;
   font-size: 26px;
@@ -1516,9 +1617,43 @@ a.box__row:hover {
   line-height: 1.2;
 }
 
-.step .link-list a {
+.start-dev .link-list a {
   font-size: 17px;
   font-weight: 400;
+}
+
+.start-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 26px;
+  padding: 22px var(--pad);
+  border-top: 1px solid var(--line);
+  font-size: 16px;
+}
+
+.start-links a {
+  color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.start-links a:hover {
+  color: var(--fg);
+}
+
+@media (max-width: 900px) {
+  .start {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .start-card__sub {
+    font-size: 16px;
+  }
+
+  .start-dev h3 {
+    font-size: 23px;
+  }
 }
 
 /* Link lists */
@@ -2603,6 +2738,17 @@ td:last-child {
 
   .menu-panel__group summary svg {
     display: block;
+  }
+
+  .menu-panel__single {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .menu-panel__single a {
+    display: block;
+    padding: 15px 0;
+    font-size: 17px;
+    color: var(--fg);
   }
 
   .menu-panel__links {

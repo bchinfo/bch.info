@@ -2,7 +2,11 @@
 # An item without a "url" is a page we don't have yet: it is shown greyed out.
 # Those items are commented out for now, so the menus only show pages that exist.
 # "static: true" marks a file that is not under a language prefix.
+# A group with a single item is shown as one link in the header, without a menu.
+# The homepage's "Get started" section (data/home_start.yaml) finds the "use"
+# and "developers" groups by their "id".
 - heading: Get & Use
+  id: use
   items:
   - name: Choose a Wallet
     url: /wallets/
@@ -37,6 +41,7 @@
   # - name: DeFi & CashTokens
   # - name: Games & Other Apps
 - heading: Developers
+  id: developers
   items:
   # - name: Getting Started
   - name: Libraries & Documentation
