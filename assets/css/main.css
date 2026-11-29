@@ -1523,23 +1523,13 @@ a.box__row:hover {
   }
 }
 
-/* The "Get & Use" block on the left, the developer box on the right, small
-   links under them. */
-
-.start {
-  display: grid;
-  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-  gap: 1px;
-  border-top: 1px solid var(--line);
-  background: var(--line);
-}
-
-/* One block for "Get & Use": its name once, then one large link per row. */
+/* One block for "Get & Use": its name once, then the large links side by
+   side, and the small links under them. */
 
 .start-use {
   display: flex;
   flex-direction: column;
-  background: var(--bg);
+  border-top: 1px solid var(--line);
 }
 
 .start-use > .label {
@@ -1548,7 +1538,8 @@ a.box__row:hover {
 
 .start-use__items {
   display: grid;
-  flex: 1;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
 }
 
 .start-card {
@@ -1563,7 +1554,7 @@ a.box__row:hover {
 }
 
 .start-card + .start-card {
-  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
 }
 
 .start-card:hover {
@@ -1600,35 +1591,6 @@ a.box__row:hover {
   transform: translateX(4px);
 }
 
-.start-dev {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 22px;
-  padding: 30px var(--pad) 38px;
-  background: var(--hover);
-}
-
-.start-dev__head {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 8px;
-}
-
-.start-dev h3 {
-  margin: 0;
-  font-weight: 500;
-  font-size: 26px;
-  letter-spacing: -0.03em;
-  line-height: 1.2;
-}
-
-.start-dev .link-list a {
-  font-size: 17px;
-  font-weight: 400;
-}
-
 .start-links {
   display: flex;
   flex-wrap: wrap;
@@ -1650,16 +1612,70 @@ a.box__row:hover {
 }
 
 @media (max-width: 900px) {
-  .start {
-    grid-template-columns: minmax(0, 1fr);
+  .start-use__items {
+    grid-auto-flow: row;
+  }
+
+  .start-card + .start-card {
+    border-top: 1px solid var(--line);
+    border-left: 0;
   }
 
   .start-card__sub {
     font-size: 16px;
   }
+}
 
-  .start-dev h3 {
-    font-size: 23px;
+/* Developers: one short cell per link, in a row. */
+
+.dev-cells {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 1px;
+  border-top: 1px solid var(--line);
+  background: var(--line);
+}
+
+.dev-cells a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 28px;
+  background: var(--bg);
+  color: var(--fg);
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.dev-cells a:first-child {
+  padding-left: var(--pad);
+}
+
+.dev-cells a:last-child {
+  padding-right: var(--pad);
+}
+
+.dev-cells a:hover {
+  background: var(--hover);
+}
+
+.dev-cells a span:last-child {
+  color: var(--green-text);
+}
+
+@media (max-width: 900px) {
+  .dev-cells {
+    grid-auto-flow: row;
+  }
+
+  .dev-cells a {
+    padding-right: var(--pad);
+    padding-left: var(--pad);
   }
 }
 

@@ -44,7 +44,7 @@
   id: developers
   items:
   # - name: Getting Started
-  - name: Libraries & Documentation
+  - name: Libraries
     url: /developers/
   - name: Smart Contracts
     url: /developers/#smart-contracts
