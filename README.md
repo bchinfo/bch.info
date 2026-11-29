@@ -63,6 +63,14 @@ The search box (the magnifier in the header, `/` or `Ctrl+K`) runs in the browse
 
 The homepage lists the latest release of each node. They are read from the projects' release feeds when the site is built. The feeds are listed under `params.releases` in `hugo.toml`.
 
+##### Formatting
+
+The templates in `/layouts/` are formatted with [gotmplfmt](https://github.com/gohugoio/gotmplfmt), the Hugo project's template formatter. Install it from its releases page, then run:
+
+```shell
+gotmplfmt -w layouts
+```
+
 <hr>
 
 ### 🚀 Deployment

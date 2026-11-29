@@ -1,34 +1,34 @@
 {{ define "main" }}
 {{ partial "page-head.html" . }}
 <section class="section about">
-{{- range $i, $part := hugo.Data.about }}
-{{- /* Each section opens and closes on its heading. assets/js/about.js opens
+	{{- range $i, $part := hugo.Data.about }}
+		{{- /* Each section opens and closes on its heading. assets/js/about.js opens
        the one a link points at. */}}
-<details class="about__part" id="{{ $part.id }}">
-<summary>
-<span class="label"><b>{{ printf "%02d" (add $i 1) }}</b></span>
-<h2>{{ $part.title }}</h2>
-<span class="up-pm" aria-hidden="true"></span>
-</summary>
-<div class="about__body">
-{{- with $part.body }}
-{{- /* Links to pages of this site get the language of the page. */}}
-<div class="prose">{{ replace . `href="/` (printf `href="%s` ("/" | relLangURL)) | safeHTML }}</div>
-{{- else }}
-{{- with $part.todo }}
-<p class="draft-note"><span>To be written</span>{{ . }}</p>
-{{- end }}
-{{- end }}
-{{- with $part.links }}
-<p class="about__links">
-{{- range . }}
-<a href="{{ .url | relLangURL }}">{{ .name }} →</a>
-{{- end }}
-</p>
-{{- end }}
-</div>
-</details>
-{{- end }}
+		<details class="about__part" id="{{ $part.id }}">
+			<summary>
+				<span class="label"><b>{{ printf "%02d" (add $i 1) }}</b></span>
+				<h2>{{ $part.title }}</h2>
+				<span class="up-pm" aria-hidden="true"></span>
+			</summary>
+			<div class="about__body">
+				{{- with $part.body }}
+					{{- /* Links to pages of this site get the language of the page. */}}
+					<div class="prose">{{ replace . `href="/` (printf `href="%s` ("/" | relLangURL)) | safeHTML }}</div>
+				{{- else }}
+					{{- with $part.todo }}
+						<p class="draft-note"><span>To be written</span>{{ . }}</p>
+					{{- end }}
+				{{- end }}
+				{{- with $part.links }}
+					<p class="about__links">
+						{{- range . }}
+							<a href="{{ .url | relLangURL }}">{{ .name }} →</a>
+						{{- end }}
+					</p>
+				{{- end }}
+			</div>
+		</details>
+	{{- end }}
 </section>
 {{ end }}
 {{ define "scripts" }}{{ partial "script.html" "js/about.js" }}{{ end }}

@@ -3,8 +3,8 @@
 {{- $url := .URL -}}
 {{- if hasPrefix $url "http" -}}
 {{- else if .Params.static -}}
-  {{- $url = relURL (strings.TrimPrefix "/" $url) -}}
+	{{- $url = relURL (strings.TrimPrefix "/" $url) -}}
 {{- else -}}
-  {{- $url = relLangURL (strings.TrimPrefix "/" $url) -}}
+	{{- $url = relLangURL (strings.TrimPrefix "/" $url) -}}
 {{- end -}}
 {{- return $url -}}
