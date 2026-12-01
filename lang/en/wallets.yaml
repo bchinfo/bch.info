@@ -17,6 +17,6 @@ hardware:
 paper:
   title: Paper wallets
   sub: Ideal for gifts
-browser:
-  title: Browser wallets
+web:
+  title: Web wallets
   sub: Get started quickly

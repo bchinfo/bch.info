@@ -1,0 +1,8 @@
+title: Notizie
+all: Tutte le notizie
+none: Ancora nessuna notizia.
+newer: Più recenti
+older: Meno recenti
+pages: Pagine
+# The two %d are the page's number and the number of pages.
+page-of: Pagina %d di %d

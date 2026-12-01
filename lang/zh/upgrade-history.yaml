@@ -1,0 +1,178 @@
+title: Bitcoin Cash 升级历史
+sub: 探索从 2008 年至今乃至未来的完整升级历史！
+# %s 是年份。
+start-from: 从 %s 年开始
+details: 详情
+kinds:
+  consensus: 共识变更
+  rollback: 回滚
+  finalization: 最终确定
+  standardness: 标准性变更
+  relay: 转发变更
+entries:
+  layla:
+    title: Layla
+    summary: 循环 + Pay to Script + 重新启用位运算操作码 + 函数
+    body: >-
+      <p>Layla 升级为 Bitcoin Cash 的 VM 带来了执行循环的能力，将 Pay to Script 设为标准输出，重新启用位运算操作码，并增加了声明和调用函数的能力。</p>
+      <p><strong>CHIP-2021-05 Loops：</strong><br>为 Bitcoin Cash VM 引入成熟的 OP_BEGIN/OP_UNTIL 循环结构，并受 2025 年升级中激活的基于密度的限制约束。循环消除了重复过程中的冗余，显著减小交易大小，并使此前不切实际的构造成为可能。</p>
+      <p><strong>CHIP-2024-12 P2S：</strong><br>使 Pay-2-Script (P2S) 输出成为标准输出，支持更长的代币承诺（最长 128 字节），并将标准解锁字节码的长度限制与共识限制（10,000 字节）统一。这些变更提升了钱包生态的安全性，简化了合约设计，并减小了许多保险库、多方限制条款和去中心化金融应用的交易大小。</p>
+      <p><strong>CHIP-2025-05 Bitwise：</strong><br>重新启用位运算，包括用于按位取反的 OP_INVERT、用于数值的算术移位（OP_LSHIFTNUM 和 OP_RSHIFTNUM），以及用于二进制数据的二进制/逻辑移位（OP_LSHIFTBIN 和 OP_RSHIFTBIN）。这些运算让 Bitcoin Cash 合约能够更高效地实现各种金融和密码学算法。</p>
+      <p><strong>CHIP-2025-05 Functions：</strong><br>通过 OP_DEFINE/OP_INVOKE，可以将合约字节码拆分为可复用的函数，消除重复逻辑并减小交易大小。函数提高了复杂金融和密码学计算的效率，包括零知识证明验证、同态加密、后量子密码学等。</p>
+  velma:
+    title: Velma
+    summary: 针对性虚拟机限制 + BigInts
+    body: >-
+      <p>Bitcoin Cash 的虚拟机（VM）限制经过重新设定，以支持更高级的合约、减小交易大小，并降低全节点的计算需求。</p>
+      <p><strong>更高级的合约：</strong><br>201 个操作码的限制，以及 520 字节的 Pay-to-Script-Hash (P2SH) 合约长度限制，都迫使合约作者删去重要功能，或者用更难审计的多输入系统使产品复杂化，从而抬高了开发 Bitcoin Cash 产品的成本。替换这些限制可以降低合约开发和安全审计的成本。</p>
+      <p><strong>更大的栈元素：</strong><br>重新设定的限制使新的后量子密码学应用、更强的担保托管与结算策略、更大的哈希原像、更实用的零知识证明、同态加密，以及其他对 Bitcoin Cash 未来的安全性和竞争力至关重要的发展成为可能。</p>
+      <p><strong>更简单、更易审计的高精度数学运算：</strong><br>降低开发、维护和审计依赖高精度数学运算的合约系统的成本：自动做市商、去中心化交易所、去中心化稳定币、抵押贷款协议、跨链桥和侧链桥，以及其他去中心化金融应用。通过让 Bitcoin Cash 为合约提供效率最高的原生数学运算，该提案与现有的模拟数学运算方案相比，将显著减小交易大小、区块空间占用和节点 CPU 使用率。</p>
+  jessica:
+    title: Jessica
+    summary: 自适应区块大小限制算法
+    body: >-
+      <p>需要靠人工协调来提高 Bitcoin Cash 的区块大小限制，会给所有网络参与者带来元成本。由于必须定期达成一致，网络容易受到社会攻击，Bitcoin Core 从早期开始就发生过这样的事。</p>
+      <p>为了缩小 Bitcoin Cash 的社会攻击面，并为所有网络参与者节省元成本，ABLA 会在每个区块之后，根据此前区块大小的指数加权移动平均值，自动调整区块大小限制。</p>
+      <p>该算法保留现有的 32 MB 限制作为“待机”下限值，算法带来的任何提高都可以看作是在此基础上的额外加成，由实际的交易负载支撑。</p>
+  cashtokens:
+    title: CashTokens
+    summary: P2SH32 | 限制交易版本 | 最小交易大小 | 原生一层、UTXO、矿工验证的代币
+    body: >-
+      <strong>P2SH32</strong><br><p>通过启用 32 字节的变体，提高现有 P2SH 功能的密码学安全性。</p>
+      <strong>限制交易版本：</strong><br><p>加强对交易版本字段允许取值的约束，使其从目前生效的网络转发规则变为共识规则。</p>
+      <p>将允许的取值纳入共识规范，就可以用它来跟踪未来的共识规范升级。这将使未来的硬分叉升级更容易以不造成破坏、向后兼容的方式面向非节点软件推出。</p>
+      <strong>最小交易大小：</strong><br><p>将目前共识规定的 100 字节最小交易大小降至 65 字节。与此前的 100 字节最小值一样，这一更宽松的 65 字节最小值统一适用于 coinbase 交易和非 coinbase 交易。</p>
+      <strong>原生一层、UTXO、矿工验证的代币：</strong><br><p>Bitcoin Cash 合约此前缺少用于发布可被其他合约验证的消息的原语，这阻碍了 Bitcoin Cash 上去中心化应用生态的发展。本次升级引入了字节串承诺和数值承诺。</p>
+      <p><strong>（已有的）合约发布的承诺</strong><br>在 Bitcoin Cash 虚拟机（VM）的语境中，承诺可以定义为一条可证明由特定实体发布且不可撤销的消息。Bitcoin Cash 合约此前已经可以使用两种形式的承诺：</p>
+      <ul><li>交易签名：由私钥作出的承诺，为交易的签名序列化作证</li>
+      <li>数据签名：由私钥作出的承诺，为任意消息的哈希作证（2018 年由 OP_CHECKDATASIG 引入）</li></ul>
+  introspection:
+    title: 内省
+    summary: 新增内省操作码 | 更大的整数与重新启用 OP_MUL
+    body: >-
+      <p>自 OP_CHECKDATASIG 引入以来，已经可以实现实用的 Bitcoin Cash 限制条款——即对花费合约资金的那笔交易的属性进行验证的合约。</p>
+      <p>限制条款带来了大量新的创新，但其实现方式极其低效：对于每一个使用限制条款的输入，交易的大部分内容都必须重复一遍。在实践中，即使是最简单的限制条款交易，大小也会因此增至两到三倍，而高级的限制条款应用很快就会超出 VM 限制。这严重限制了 BCH 限制条款的开发和使用。</p>
+      <p>本次升级新增了一组虚拟机（VM）操作，让 BCH 合约能够高效地访问当前交易的详细信息，例如输出金额、接收方等，而不会增加交易验证成本。</p>
+      <p>BCH 虚拟机（VM）的数学运算此前仅限于有符号 32 位整数，合约无法对大于 2147483647 的数值进行运算。让合约模拟更高精度数学运算的变通办法往往不实用、难以保证安全，并且会显著增加交易手续费。</p>
+      <p>对算术运算的这一异常偏低的限制，自最早的 Bitcoin 版本起就已存在，目的是避免把某种溢出处理策略标准化（尽管内部一直使用 64 位运算）。自限制条款出现以来，这种不寻常的溢出处理策略已成为合约漏洞的一个来源，也是现实应用的一道障碍。如今仍使用 32 位整数的计算环境已所剩无几，而且这一限制与最坏情况下的交易验证性能从来没有关系。</p>
+      <p>本次升级扩大了 BCH 合约中允许的整数范围（从 32 位数扩大到 64 位数），并重新启用了乘法操作码。</p>
+  lifting-relay-limits:
+    title: 解除转发限制
+    summary: 允许交易包含多个 OP_RETURN | 取消未确认交易链长度限制
+    body: >-
+      <p>多个 OP_RETURN 让开发者能够以契合其核心价值的方式使用 OP_RETURN——试验新功能或协议更新，而不破坏现有系统，也不用多余的 UTXO 给区块链增加负担。它仍受现有的 223 字节限制约束。</p>
+      <p>一笔交易最初在 Bitcoin Cash 网络上广播时，在被“挖”进区块之前都被视为“未确认”。这些尚未被挖出的交易也被称为“零确认”交易。交易依赖于其他交易，因而彼此串联成链：一笔交易分配的金额，随后由后续交易花费。</p>
+      <p>在本次升级之前，Bitcoin Cash 网络只允许交易在被区块收录之前最多串联 50 次。超过第 50 笔的交易尽管有效，却常常被网络忽略。交易一旦提交到网络，就无法撤销。遇到这种情况时，用现有的工具极难补救，同时也给网络和应用开发者带来了不必要的复杂性。</p>
+      <p>该限制现已取消。</p>
+  start-of-chips-consensus-building-scheduled-yearly-upgrades:
+    title: CHIPs 共识构建启动，每年定期升级
+  axion:
+    title: Axion
+    summary: 难度调整算法变更：ASERT (aserti3-2d DAA)
+    body: >-
+      <p>2017 年 11 月引入的 DAA 容易出现以一天为周期的难度振荡，这直接源于该算法的简单移动平均设计。周期性的难度振荡鼓励了切换挖矿，而不利于以稳定算力挖矿。</p>
+      <p>难度和算力的振荡造成了每天重复出现的模式：先是漫长的确认时间，随后是一阵快速出块。由于快速挖出的区块中收录的交易很少，交易的平均确认时间显著增加。</p>
+      <p>ASERT 不会出现上述振荡，并具有一系列其他优点，例如无需额外规则即可稳健地应对奇点，并且不会累积舍入/近似误差。</p>
+  phonon:
+    title: Phonon
+    summary: OP_REVERSEBYTES | SigChecks
+    body: >-
+      <p>OP_REVERSEBYTES 将栈元素的字节顺序反转。</p>
+      <p>SigOps 虽然有一定效果，但存在一些众所周知的问题，主要原因在于 SigOps 是通过解析脚本而不是执行脚本来判定的。Bitcoin 把脚本拆分到两笔交易中（创建币的交易中的 scriptPubKey，以及花费它的交易中的 scriptSig），但验证交易的实际 CPU 工作只发生在花费交易中，这就导致了一些矛盾的情况：SigOps 很高的交易/区块可能只需要很少的 CPU 工作，反过来，SigOps 很低的交易却可能需要非常多的 CPU 工作。</p>
+      <p>SigChecks 的核心思想是只在花费交易中统计实际执行的签名检查操作。</p>
+  graviton:
+    title: Graviton
+    summary: 用于多重签名的 Schnorr | MINIMALDATAINSCRIPT
+    body: >-
+      <p>OP_CHECKMULTISIG(VERIFY) 经升级后可接受 Schnorr 签名，其方式提高了验证效率，并与批量验证兼容。</p>
+      <p>用于限制可延展性途径的 MINIMALDATA 标志，此前已在大多数节点的内存池层生效，但尚未在共识层生效。本次升级将现有的 MINIMALDATA 规则转为共识规则。</p>
+  great-wall:
+    title: Great Wall
+    summary: Schnorr 签名
+    body: >-
+      <p>与 Bitcoin 目前使用的 ECDSA 签名相比，Schnorr 签名具有一些略胜一筹的特性：</p>
+      <ul><li>已知的密码学安全性证明</li>
+      <li>已证明不存在未知的第三方可延展性机制</li>
+      <li>线性特性使一些简单的多方签名聚合协议成为可能（在紧凑性/隐私/可延展性方面有益）</li>
+      <li>可以进行批量验证，在验证大型交易或初始区块下载时略有提速</li></ul>
+  magnetic-anomaly:
+    title: Magnetic Anomaly
+    summary: OP_CHECKDATASIG 与 OP_CHECKDATASIGVERIFY | 规范交易排序（“CTOR”）
+    body: >-
+      <p>OP_CHECKDATASIG 和 OP_CHECKDATASIGVERIFY 检查某个签名对于一条消息和一个公钥是否有效。</p>
+      <p>OP_CHECKDATASIG 允许将数据导入脚本，并对照某个签名权威方（例如“预言机”）检查其有效性。</p>
+      <p>除 coinbase 交易外，区块内的交易必须按交易 ID 的数值升序排列，交易 ID 被解释为 256 位小端序整数。coinbase 交易必须是区块中的第一笔交易。</p>
+      <p>背景：<br>所有节点的内存池中都已经有了全部交易。当一个区块被找到时，它又把所有交易向所有节点发送了第二遍。这会延迟区块传播和区块验证。为了改善这一点，Compact/Xthin(er) 利用更短的交易 ID，尽量减少找到区块时需要再次发送的数据。Graphene 更进一步，利用布隆过滤器来检查哪些交易在哪个区块中。然而，布隆过滤器只能让人知道哪些交易进入了区块，而无法知道它们的顺序。排序数据占 graphene 区块数据的 80%。采用规范排序后，85% 的区块数据不再需要发送，使区块传播和验证的速度提高 7 倍。</p>
+      <p>CTOR 还带来了更好的并行化，使其能够随技术进步实现好得多的扩容。更快的区块传播和验证还有一个额外好处，就是缓解自私挖矿（即找到第一个区块的矿工，在其他矿工的节点接收并验证这个新区块所花的时间里，相对于其他矿工拥有优势）。</p>
+  monolith:
+    title: Monolith
+    summary: 区块大小限制提高至 32MB | 新增操作码（包括 OP_CAT）
+    body: >-
+      <p>OP_CAT、OP_SPLIT、OP_AND、OP_OR、OP_XOR、OP_DIV、OP_MOD、OP_NUM2BIN、OP_BIN2NUM</p>
+      <p>2010 年和 2011 年，由于发现了严重的漏洞，Bitcoin 脚本语言中的许多操作码被停用。这次并不是简单地重新启用这些操作码，而是重新审视了它们所提供的功能；在某些情况下，操作码经过了重新设计，或者增加了新的操作码来解决特定问题。</p>
+  diﬃculty-adjustment-algorithm-change:
+    title: 难度调整算法变更
+    summary: cw-144 算法
+    body: >-
+      <p>由于价格以及随之而来的算力快速波动，尤其是相对于 BTC 的波动，有必要更换算法以确保更可靠的出块时间。</p>
+  user-activated-hard-fork:
+    title: 用户激活的硬分叉
+    summary: 区块大小限制提高至 8MB | 移除 RBF
+  op_checksequenceverify:
+    title: OP_CHECKSEQUENCEVERIFY
+  addition-of-opt-in-replace-by-fee-rbf:
+    title: 新增选择性手续费替换（“RBF”）
+  op_checklocktimeverify:
+    title: OP_CHECKLOCKTIMEVERIFY
+  strict-der-encoding-for-signatures:
+    title: 签名的严格 DER 编码
+  addition-of-op_return:
+    title: 新增 OP_RETURN
+  unexpected-hard-forkchain-split:
+    title: 意外的硬分叉/链分裂
+    body: >-
+      <p>一个交易输入总数比以往都多的区块被挖出并广播。Bitcoin 0.8 节点能够处理它，但一些 0.8 之前的 Bitcoin 节点拒绝了它，导致区块链意外分叉。问题源于 BerkeleyDB 与 LevelDB 之间的差异。矿工切换回旧版本以解决分叉，随后发布的 0.8.1 加入了新的限制，以防止此类情况再次发生。</p>
+  enforce-block-uniqueness:
+    title: 强制区块唯一性
+    body: >-
+      <p>BIP 34：新规则要求每个区块的 coinbase 交易中包含区块高度，使每个区块都能被唯一标识，同时也解决了重复 coinbase 交易的潜在问题。</p>
+  pay-to-script-hash:
+    title: Pay-to-Script-Hash
+  disallow-duplicate-transactions:
+    title: 禁止重复交易
+  standardness-checks:
+    title: 标准性检查
+  1mb-block-size-limit:
+    title: 1MB 区块大小限制
+    body: >-
+      <figure><blockquote><p>这个限制最初是 Hal Finney 的主意。Satoshi 和我都反对，认为 1MB 无法扩容。但 Hal 担心潜在的 DoS 攻击，经过讨论，Satoshi 同意了……但我们三个人都认为 1MB 必须是临时的，因为它永远无法扩容。</p></blockquote><figcaption>Ray Dillinger</figcaption></figure>
+      <figure><blockquote><p>从一开始，计划就是支持巨大的区块。1MB 的硬性限制始终只是一项临时的防拒绝服务措施。</p></blockquote><figcaption>Gavin Andresen</figcaption></figure>
+      <figure><blockquote><p>可以分阶段引入，比如：<br>if (blocknumber > 115000)<br>maxblocksize = largerlimit</p></blockquote><figcaption>Satoshi Nakamoto</figcaption></figure>
+  value-overflow-incident:
+    title: 数值溢出事件
+    body: >-
+      <p>Satoshi 推送了修复，并告知用户和矿工对区块进行重组，把含有溢出交易的那个区块从历史中剔除。</p>
+  separation-of-evaluation-of-scriptsig-and-scriptpubkey:
+    title: 将 scriptSig 与 scriptPubKey 的求值分离
+    body: <p>修复了一个可导致币被任意花费的严重漏洞</p>
+  addition-of-op_nop-functions:
+    title: 新增 OP_NOP 功能
+  remove-old-style-op_return:
+    title: 移除旧式 OP_RETURN
+    body: <p>修复了一个可导致币被任意花费的严重漏洞</p>
+  software-follows-most-pow:
+    title: 软件跟随工作量证明最多的链
+    body: <p>此前，Bitcoin 软件跟随的是区块数量最多的链。</p>
+  addition-of-checkpoints:
+    title: 新增检查点
+    body: >-
+      <figure><blockquote><p>从现在起，我大概会在每个版本中都加入一个检查点。一旦软件已经确定了被广泛接受的区块链是哪一条，就没有必要留着数月之后被改写的可能性——那种谁都不想要的、非零的可能性。</p></blockquote><figcaption>Satoshi Nakamoto</figcaption></figure>
+  addition-of-nlocktime-enforcement:
+    title: 新增 nLockTime 强制执行
+  bitcoin-released:
+    title: Bitcoin 发布
+    body: >-
+      <figure><blockquote><p>The Times 03/Jan/2009 Chancellor on the brink of the second bailout for banks.</p></blockquote><figcaption>Satoshi Nakamoto 在创世区块中留下的信息。</figcaption></figure>
+  bitcoin-whitepaper-published:
+    title: Bitcoin 白皮书发表
+    body: <p>Bitcoin：一种点对点的电子现金系统</p>

@@ -29,11 +29,5 @@ box:
   transact-link: Scaling mission
   middlemen: We do not believe in middlemen nor custody.
   middlemen-link: UTXO Script
-  closing-1: Bitcoin is Cash, it is
-  easy: easy to use
-  closing-2: ", it is"
-  reliable: reliable
-  closing-3: ", it"
-  torch: carries Satoshi's torch
-  closing-4: ", and it is"
-  freedom: freedom
+  # The closing sentence: the three parts in [ ] become links, the part in * * is in bold.
+  closing: "Bitcoin is Cash, it is [easy to use], it is [reliable], it [carries Satoshi's torch], and it is *freedom*."

@@ -2,13 +2,16 @@
 individuals: Indivíduos
 wallets: Carteiras
 exchanges: Corretoras
-explorers: Explorers
+explorers: Exploradores
 developers: Desenvolvedores
 nodes: Nodos
 libraries: Ferramentas para desenvolvedores
 resources: Recursos
 media: Kit de mídia
-community: Community links
+community: Links da comunidade
 github: Repo GitHub
 tools: Conversão CashAddr
 tools-tools: Ferramentas
+specs: Especificações
+third-party-note: O bch.info não opera nenhum destes serviços. Analisamos cada um antes de listá-lo, mas não podemos garantir a sua segurança.
+third-party-note-projects: O bch.info não opera nem mantém nenhum destes projetos. Analisamos cada um antes de listá-lo, mas não podemos garantir a sua segurança.

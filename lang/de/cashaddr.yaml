@@ -5,9 +5,14 @@ convert: Konvertieren
 not-valid: Dies ist keine gültige Adresse
 paste: Adresse einfügen
 is-not-valid: ist keine gültige Adresse
+copied: Kopiert
+offline: Für die Offline-Nutzung herunterladen
 cashaddr:
   title: Cash Adresse
   sub: Neues, sichereres Format - wird nicht mit Bitcoin (BTC) oder anderen Coins verwechselt
+token:
+  title: CashTokens-Adresse
+  sub: Token-fähiges Format - zeigt, dass die Wallet CashTokens empfangen kann
 legacy:
   title: Legacy Adresse
   sub: Senden Sie nichts anderes als Bitcoin Cash (BCH) an diese Adresse oder Ihr Guthaben kann verloren gehen

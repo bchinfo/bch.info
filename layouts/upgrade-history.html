@@ -1,13 +1,9 @@
 {{ define "main" }}
-{{- /* The kinds of entry: each has a name, and is drawn as a change to the
-       consensus rules or as a change to what nodes relay. */ -}}
-{{- $kinds := dict
-	"consensus" (dict "name" "Consensus Change" "level" "consensus")
-	"rollback" (dict "name" "Rollback" "level" "consensus")
-	"finalization" (dict "name" "Finalization" "level" "consensus")
-	"standardness" (dict "name" "Standardness Change" "level" "standardness")
-	"relay" (dict "name" "Relay Change" "level" "standardness")
-}}
+{{- /* The kinds of entry: each is drawn as a change to the consensus rules or
+       as a change to what nodes relay. Their names are in lang/, under
+       "upgrade-history.kinds". */ -}}
+{{- $levels := dict "consensus" "consensus" "rollback" "consensus" "finalization" "consensus" "standardness" "standardness" "relay" "standardness" }}
+{{- $entries := partial "upgrade-entries.html" . }}
 <section class="page-head">
 	<div class="hero__field" aria-hidden="true">
 		{{- range slice (slice 20 0 0.07 0) (slice 22 1 0.2 5) (slice 23 0 0.1 0) (slice 24 2 0.13 7) (slice 21 2 0.06 0) (slice 18 1 0.05 0) (slice 23 3 0.08 6) }}
@@ -16,16 +12,16 @@
 	</div>
 	<div class="page-head__body">
 		<h1>{{ partial "title.html" . }}</h1>
-		<p class="page-head__sub">{{ .Params.sub }}</p>
+		<p class="page-head__sub">{{ partial "t.html" .Params.subKey }}</p>
 		<div class="head-row">
 			<div class="legend">
 				{{- range slice "consensus" "standardness" }}
-					<span><i class="up-icon up-icon--{{ . }} up-icon--small" aria-hidden="true"></i>{{ (index $kinds .).name }}</span>
+					<span><i class="up-icon up-icon--{{ . }} up-icon--small" aria-hidden="true"></i>{{ partial "t.html" (printf "upgrade-history.kinds.%s" .) }}</span>
 				{{- end }}
 			</div>
 			{{- /* The page is newest first; this jumps to the oldest entry for reading in order. */ -}}
-			{{- with last 1 hugo.Data.upgrade_history }}
-				<a class="jump-link" href="#{{ (index . 0).title | anchorize }}" data-jump>Start from {{ substr (index . 0).date 0 4 }} <span aria-hidden="true">↓</span></a>
+			{{- with last 1 $entries }}
+				<a class="jump-link" href="#{{ (index . 0).anchor }}" data-jump>{{ printf (partial "t.html" "upgrade-history.start-from") (substr (index . 0).date 0 4) }} <span aria-hidden="true">↓</span></a>
 			{{- end }}
 		</div>
 	</div>
@@ -39,12 +35,10 @@
        links to. */ -}}
 	{{- $eras := slice "post" "early" "pre" }}
 	{{- $era := 0 }}
-	{{- range $i, $entry := hugo.Data.upgrade_history }}
+	{{- range $i, $entry := $entries }}
 		{{- with $entry }}
-			{{- $kind := index $kinds (.kind | default "") }}
-			{{- $level := "none" }}
-			{{- with $kind }}{{ $level = .level }}{{ end }}
-			<article class="up-row up-row--{{ cond (.split | default false) "post" (index $eras $era) }}{{ if or .split .big }} up-row--big{{ end }}{{ if .split }} up-row--split{{ end }}{{ if .chips }} up-row--mid{{ end }}" id="{{ .title | anchorize }}">
+			{{- $level := index $levels (.kind | default "") | default "none" }}
+			<article class="up-row up-row--{{ cond (.split | default false) "post" (index $eras $era) }}{{ if or .split .big }} up-row--big{{ end }}{{ if .split }} up-row--split{{ end }}{{ if .chips }} up-row--mid{{ end }}" id="{{ .anchor }}">
 				{{ with .date }}<time class="up-date">{{ . }}</time>{{ else }}<span class="up-date"></span>{{ end }}
 				<span class="up-mark">{{ with .icon }}<i class="up-icon up-icon--{{ $level }}" aria-hidden="true">{{ with index hugo.Data.upgrade_icons . }}<svg viewBox="0 0 24 24" width="22" height="22"><path d="{{ . }}"/></svg>{{ end }}</i>{{ end }}</span>
 				<div class="up-main">
@@ -56,21 +50,21 @@
 						<p class="muted">{{ . }}</p>
 					{{- end }}
 					{{- range .links }}
-						<p class="up-link"><a href="{{ partial "nav-href.html" . }}">{{ .name }} →</a></p>
+						<p class="up-link"><a href="{{ partial "nav-href.html" . }}">{{ partial "name.html" .name }} →</a></p>
 					{{- end }}
 					{{- with .body }}
 						{{- if le (len (plainify .)) 160 }}
 							<div class="up-body up-body--short">{{ . | safeHTML }}</div>
 						{{- else }}
 							<details>
-								<summary><span class="up-pm" aria-hidden="true"></span>Details</summary>
+								<summary><span class="up-pm" aria-hidden="true"></span>{{ partial "t.html" "upgrade-history.details" }}</summary>
 								<div class="up-body">{{ . | safeHTML }}</div>
 							</details>
 						{{- end }}
 					{{- end }}
 				</div>
-				{{- with $kind }}
-					<span class="up-tag up-tag--{{ .level }}">{{ .name }}</span>
+				{{- with .kind }}
+					<span class="up-tag up-tag--{{ $level }}">{{ partial "t.html" (printf "upgrade-history.kinds.%s" .) }}</span>
 				{{- end }}
 			</article>
 			{{- if or .split .chips }}{{ $era = add $era 1 }}{{ end }}

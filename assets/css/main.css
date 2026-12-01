@@ -683,6 +683,21 @@ svg {
   }
 }
 
+/* The same at any width when the menus do not fit on one line beside the logo,
+   as can happen with long names in some languages: assets/js/nav.js checks. */
+
+.site-header--compact .site-nav {
+  display: none;
+}
+
+.site-header--compact .site-actions {
+  margin-left: auto;
+}
+
+.site-header--compact .menu-toggle {
+  display: block;
+}
+
 /* The search button inside the menu panel, shown on phones only. */
 
 .menu-search {
@@ -2710,7 +2725,10 @@ td:last-child {
   font-family: var(--mono);
   font-size: 13px;
   color: var(--muted);
-  white-space: nowrap;
+}
+
+.legend .up-icon {
+  flex: none;
 }
 
 /* Each entry has an icon in a small tile. Tiles take the colour of their era:
@@ -3052,6 +3070,12 @@ td:last-child {
   .up-tag {
     grid-column: 2;
     padding-top: 0;
+  }
+
+  /* A long name of a kind of change wraps instead of widening the page. */
+
+  .up-tag {
+    white-space: normal;
   }
 }
 

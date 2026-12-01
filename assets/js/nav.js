@@ -10,6 +10,25 @@
   var panelGroups = Array.prototype.slice.call(document.querySelectorAll(".menu-panel__group"));
   var phone = window.matchMedia("(max-width: 640px)");
 
+  // When the menus do not fit on one line beside the logo (their names are
+  // longer in some languages), the "Menu" button replaces them, as on a tablet.
+  var header = document.querySelector(".site-header");
+  var nav = header.querySelector(".site-nav");
+  var brand = header.querySelector(".brand");
+  var actions = header.querySelector(".site-actions");
+
+  function fitHeader() {
+    header.classList.remove("site-header--compact");
+    if (!nav.offsetParent) return;
+    var line = brand.getBoundingClientRect().bottom;
+    var wraps = nav.getBoundingClientRect().top >= line || actions.getBoundingClientRect().top >= line ||
+      nav.lastElementChild.offsetTop > nav.firstElementChild.offsetTop;
+    header.classList.toggle("site-header--compact", wraps);
+  }
+  fitHeader();
+  window.addEventListener("resize", fitHeader);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHeader);
+
   function closeGroups(except) {
     groups.forEach(function (group) {
       if (group !== except) group.open = false;

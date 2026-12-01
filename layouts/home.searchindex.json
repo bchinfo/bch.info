@@ -17,7 +17,7 @@
 {{- range hugo.Data.navigation }}
 {{- range .items }}
 {{- if and .url (not .static) (not (hasPrefix .url "http")) }}
-{{- $navNames = merge $navNames (dict .url (printf "%s %s" (index $navNames .url | default "") .name)) }}
+{{- $navNames = merge $navNames (dict .url (printf "%s %s" (index $navNames .url | default "") (partial "name.html" .name))) }}
 {{- end }}
 {{- end }}
 {{- end }}
@@ -87,11 +87,11 @@
 {{- end }}
 
 {{- if eq .Layout "upgrade-history" }}
-{{- range hugo.Data.upgrade_history }}
+{{- range partial "upgrade-entries.html" . }}
 {{- $date := "" }}
 {{- with .date }}{{ $date = printf "%s." . }}{{ end }}
 {{- $text := printf "%s %s %s" $date (.summary | default "") (.body | default "" | plainify | htmlUnescape) }}
-{{- $entries = $entries | append (dict "t" .title "x" (strings.TrimSpace $text) "s" $title "u" (printf "%s#%s" $url (.title | anchorize))) }}
+{{- $entries = $entries | append (dict "t" .title "x" (strings.TrimSpace $text) "s" $title "u" (printf "%s#%s" $url .anchor)) }}
 {{- end }}
 {{- end }}
 
@@ -126,7 +126,7 @@
 {{- end }}
 
 {{- if eq .Layout "about" }}
-{{- range hugo.Data.about }}
+{{- range partial "about-sections.html" . }}
 {{- $entries = $entries | append (dict "t" .title "x" (.body | default "" | plainify | htmlUnescape) "s" $title "u" (printf "%s#%s" $url .id)) }}
 {{- end }}
 {{- end }}
@@ -142,7 +142,7 @@
 {{- $seen = $seen | append .url }}
 {{- $href := .url }}
 {{- if .static }}{{ $href = relURL (strings.TrimPrefix "/" .url) }}{{ end }}
-{{- $entries = $entries | append (dict "t" .name "u" $href "e" true) }}
+{{- $entries = $entries | append (dict "t" (partial "name.html" .name) "u" $href "e" true) }}
 {{- end }}
 {{- end }}
 {{- end }}

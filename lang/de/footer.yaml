@@ -7,8 +7,11 @@ developers: Entwickler
 nodes: Knoten
 libraries: Entwicklerwerkzeuge
 resources: Ressourcen
-community: Community links
+community: Community-Links
 media: Medienpaket
 github: GitHub Repo
 tools: CashAddr-Konvertierung
 tools-tools: Tools
+specs: Spezifikationen
+third-party-note: bch.info betreibt keinen dieser Dienste. Wir prüfen jeden einzelnen, bevor wir ihn aufführen, können aber nicht für seine Sicherheit garantieren.
+third-party-note-projects: bch.info betreibt und pflegt keines dieser Projekte. Wir prüfen jedes einzelne, bevor wir es aufführen, können aber nicht für seine Sicherheit garantieren.

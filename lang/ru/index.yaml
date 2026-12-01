@@ -1,18 +1,29 @@
 ---
-title: Better money<br>for the world
-desc: Bitcoin Cash is the money of the future. It’s borderless. It’s secure. It’s electronic cash! Info about Bitcoin Cash (BCH) for users, developers, and businesses.
-get-started: Get started
-wallet: Choose a wallet
-whitepaper: Read the whitepaper
+title: Лучшие деньги<br>для всего мира
+desc: Bitcoin Cash — это деньги будущего. Без границ. Безопасные. Это электронные наличные! Информация о Bitcoin Cash (BCH) для пользователей, разработчиков и бизнеса.
+get-started: Начать
+get-started-dev: Начать как разработчик
+buy-sub: Обменяйте свою местную валюту на BCH
+wallet: Выбрать кошелек
+whitepaper: Читать белую книгу
 upgrade:
-  title: Network upgrade notice
-  p1: The Bitcoin Cash network is upgrading November 15, 2020. Most users should not be affected, but should follow any update instructions from their app or service providers.
-  p2: Node operators and developers who maintain SPV libraries will need to upgrade their software.
-  btn: See upgrade notes
-overdraft: No overdrafts
-border: No borders
-chargeback: No chargebacks
-frozen: No frozen funds
-pools-exch: Pools & Exchanges
-run: Run a full node
-upgrade-node: Upgrade your node
+  title: Уведомление об обновлении сети
+  p1: 15 ноября 2020 года сеть Bitcoin Cash обновляется. Большинство пользователей это не затронет, но им следует выполнять все инструкции по обновлению от поставщиков своих приложений и сервисов.
+  p2: Операторам нод и разработчикам, которые поддерживают SPV-библиотеки, потребуется обновить свое программное обеспечение.
+  btn: Смотреть примечания к обновлению
+overdraft: Без овердрафтов
+border: Без границ
+chargeback: Без чарджбэков
+frozen: Без заморозки средств
+pools-exch: Пулы и биржи
+run: Запустить полную ноду
+upgrade-node: Обновите свою ноду
+box:
+  intro: Bitcoin Cash несет в себе и изначальную миссию Satoshi — одноранговые электронные наличные, — и непрерывную цепь Bitcoin от самого генезис-блока.
+  kings: Мы не терпим ни королей, ни хозяев.
+  kings-link: История
+  transact: Мы не выбираем, кому можно совершать транзакции, а кому нет.
+  transact-link: Миссия масштабирования
+  middlemen: Мы не верим ни в посредников, ни в кастодиальное хранение.
+  middlemen-link: UTXO Script
+  closing: "Bitcoin — это наличные: он [прост в использовании], он [надежен], он [несет факел Satoshi], и он — *свобода*."

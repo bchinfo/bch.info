@@ -2,6 +2,8 @@
 title: Lepsze pieniądze<br>dla świata
 desc: Bitcoin Cash to pieniądze przyszłości. Bez granic. Bezpieczne. To elektroniczna gotówka! Informacje o Bitcoin Cash (BCH) dla użytkowników, programistów i firm.
 get-started: Pierwsze kroki
+get-started-dev: Pierwsze kroki dla programistów
+buy-sub: Zamień swoją lokalną walutę na BCH
 wallet: Wybierz portfel
 whitepaper: Przeczytaj witepaper
 upgrade:
@@ -16,3 +18,12 @@ frozen: Bez zamrażań środków
 pools-exch: Poole i giełdy
 run: Uruchom pełny węzeł
 upgrade-node: Uaktualnij swój węzeł
+box:
+  intro: Bitcoin Cash niesie zarówno pierwotną misję Satoshiego, czyli elektroniczną gotówkę peer-to-peer, jak i nieprzerwany łańcuch Bitcoina od bloku genezy.
+  kings: Nie tolerujemy królów ani panów.
+  kings-link: Historia
+  transact: Nie wybieramy, kto może dokonywać transakcji.
+  transact-link: Misja skalowania
+  middlemen: Nie wierzymy w pośredników ani w powiernictwo.
+  middlemen-link: UTXO Script
+  closing: "Bitcoin to gotówka, jest [łatwy w użyciu], jest [niezawodny], [niesie pochodnię Satoshiego] i jest *wolnością*."

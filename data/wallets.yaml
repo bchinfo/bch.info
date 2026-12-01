@@ -5,7 +5,7 @@
 #   logo        the file name of its logo in static/img/wallets/ (optional);
 #               without one, the page shows the first letter of the name
 #   url         the wallet's site
-#   devices     where the wallet runs: mobile, desktop, browser, hardware, paper.
+#   devices     where the wallet runs: mobile, desktop, web, hardware, paper.
 #               Each has a title and a line of text in lang/<language>/wallets.yaml.
 #   cashtokens  true when the wallet can hold and send CashTokens (optional)
 #   links       the wallet's address for one device, when it differs from "url";
@@ -52,9 +52,9 @@
   desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
   logo: melis.png
   url: https://melis.io
-  devices: [mobile, desktop, browser]
+  devices: [mobile, desktop, web]
   links:
-    browser: https://wallet.melis.io/
+    web: https://wallet.melis.io/
 - name: Stack Wallet
   desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
   logo: stack-wallet.png
@@ -64,7 +64,7 @@
   desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
   logo: coin-wallet.svg
   url: https://coin.space/
-  devices: [mobile, desktop, browser]
+  devices: [mobile, desktop, web]
 - name: Cake Wallet
   desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
   logo: cake-wallet.png
@@ -79,7 +79,7 @@
   desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
   logo: cashonize.png
   url: https://cashonize.com/
-  devices: [desktop, browser]
+  devices: [desktop, web]
   cashtokens: true
   links:
     desktop: https://about.cashonize.com/

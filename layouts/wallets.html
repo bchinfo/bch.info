@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{ partial "page-head.html" . }}
-{{- $devices := slice "mobile" "desktop" "browser" "hardware" "paper" }}
+{{- $devices := slice "mobile" "desktop" "web" "hardware" "paper" }}
 {{- $wallets := hugo.Data.wallets }}
 <section class="section wallets">
 	{{- /* The filters only work with scripts (assets/js/wallets.js), which show
@@ -51,7 +51,7 @@
 					{{- if .cashtokens }}<span class="wallet-row__tokens">CashTokens</span>{{ end }}
 					{{- range $devices }}
 						{{- if in $wallet.devices . }}
-							<span class="wallet-row__device" title="{{ partial "t.html" (printf "wallets.%s.title" .) }}">{{ partial "device-icon.html" . }}<span class="visually-hidden">{{ partial "t.html" (printf "wallets.%s.title" .) }}</span>{{ with index ($wallet.notes | default dict) . }}<small>{{ . }}</small>{{ end }}</span>
+							<span class="wallet-row__device" title="{{ partial "t.html" (printf "wallets.%s.title" .) }}">{{ partial "device-icon.html" . }}<span class="visually-hidden">{{ partial "t.html" (printf "wallets.%s.title" .) }}</span>{{ with index ($wallet.notes | default dict) . }}<small>{{ partial "name.html" . }}</small>{{ end }}</span>
 						{{- end }}
 					{{- end }}
 				</span>

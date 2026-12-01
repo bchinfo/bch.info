@@ -51,6 +51,17 @@ Edit the matching file in `/data/` and open a pull request. No template needs to
 
 Templates read their text from `/lang/` with the `t.html` partial, for example `{{ partial "t.html" "index.get-started" }}` for the `get-started` key in `index.yaml`. A missing translation falls back to English.
 
+##### Translations
+
+English is the source; a text that has no translation shows in English. Each language's folder in `/lang/` holds:
+
+- the same files as `/lang/en/`, with the same keys;
+- `names.yaml`: the short English texts written in `/data/` (menu names, link names, notes), each with its translation. The English text is the key, so a name that changes in `/data/` needs its key changed here too;
+- `about.yaml`: under `sections`, the title and body of each section of `data/about.yaml`, by its `id`;
+- `upgrade-history.yaml`: under `entries`, the title, summary and body of each entry of `data/upgrade_history.yaml`, by its address on the page (the English title in small letters with dashes).
+
+The FAQ is a page per language: `content/faq.md` in English, `content/faq.<language>.md` for the others.
+
 ##### News
 
 The news posts are in `data/news.json`, one entry per post with its `date`, `text` and `url`. The homepage shows the latest five and `/news/` shows them all, 25 per page.

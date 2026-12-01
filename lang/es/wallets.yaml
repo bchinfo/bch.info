@@ -1,6 +1,11 @@
 ---
 title: Carteras
 sub: Envía, recibe y mantén Bitcoin Cash con una cartera
+device: Dispositivo
+all: Todos los dispositivos
+cashtokens: Compatible con CashTokens
+none: Ninguna cartera coincide con estos filtros.
+clear: Quitar filtros
 mobile:
   title: Carteras mobile
   sub: Fácil y seguro para la mayoría de las personas
@@ -13,6 +18,6 @@ hardware:
 paper:
   title: Carteras paper
   sub: Ideal para regalos
-browser:
-  title: Carteras navegador
+web:
+  title: Carteras web
   sub: Comience rápidamente

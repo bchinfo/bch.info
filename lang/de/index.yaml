@@ -2,6 +2,8 @@
 title: Besseres Geld<br>für die Welt
 desc: Bitcoin Cash ist das Geld der Zukunft. Es ist grenzenlos. Es ist sicher. Es ist elektronisches Bargeld! Info über Bitcoin Cash (BCH) für Benutzer, Entwickler und Unternehmen.
 get-started: Legen Sie los
+get-started-dev: Als Entwickler loslegen
+buy-sub: Landeswährung in BCH umtauschen
 wallet: Wählen Sie eine Wallet
 whitepaper: Lesen Sie das Whitepaper
 upgrade:
@@ -16,3 +18,12 @@ frozen: Kein eingefrorenes Guthaben
 pools-exch: Pools & Tauschbörsen
 run: Einen Knoten betreiben
 upgrade-node: Knoten aktualisieren
+box:
+  intro: Bitcoin Cash trägt beides weiter, Satoshis ursprüngliche Mission eines elektronischen Peer-to-Peer-Bargelds und Bitcoins ununterbrochene Kette seit dem Genesis-Block.
+  kings: Wir dulden weder Könige noch Herren.
+  kings-link: Geschichte
+  transact: Wir suchen uns nicht aus, wer Transaktionen tätigen darf.
+  transact-link: Skalierungsmission
+  middlemen: Wir glauben weder an Mittelsmänner noch an Fremdverwahrung.
+  middlemen-link: UTXO-Script
+  closing: "Bitcoin ist Cash, es ist [einfach zu benutzen], es ist [zuverlässig], es [trägt Satoshis Fackel weiter], und es ist *Freiheit*."

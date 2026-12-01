@@ -5,18 +5,18 @@
 	{{- range $pager.Pages }}
 		{{ partial "post-row.html" . }}
 	{{- else }}
-		<p class="padded muted">No news yet.</p>
+		<p class="padded muted">{{ partial "t.html" "news.none" }}</p>
 	{{- end }}
 	{{- if gt $pager.TotalPages 1 }}
-		<nav class="pager" aria-label="Pages">
+		<nav class="pager" aria-label="{{ partial "t.html" "news.pages" }}">
 			{{- with $pager.Prev }}
-				<a class="btn btn--outline btn--small" href="{{ .URL }}">← Newer</a>
+				<a class="btn btn--outline btn--small" href="{{ .URL }}">← {{ partial "t.html" "news.newer" }}</a>
 			{{- else }}
 				<span></span>
 			{{- end }}
-			<span class="pager__count">Page {{ $pager.PageNumber }} of {{ $pager.TotalPages }}</span>
+			<span class="pager__count">{{ printf (partial "t.html" "news.page-of") $pager.PageNumber $pager.TotalPages }}</span>
 			{{- with $pager.Next }}
-				<a class="btn btn--outline btn--small" href="{{ .URL }}">Older →</a>
+				<a class="btn btn--outline btn--small" href="{{ .URL }}">{{ partial "t.html" "news.older" }} →</a>
 			{{- else }}
 				<span></span>
 			{{- end }}

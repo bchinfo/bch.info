@@ -8,7 +8,10 @@ nodes: โหนด
 libraries: เครื่องมือสำหรับนักพัฒนา
 resources: แหล่งข้อมูล
 media: สื่อข้อมูล
-community: Community links
+community: ลิงก์ชุมชน
 github: GitHub repo
 tools: การแปลง CashAddr
 tools-tools: เครื่องมือ
+specs: ข้อกำหนดทางเทคนิค
+third-party-note: bch.info ไม่ได้เป็นผู้ให้บริการเหล่านี้ เราตรวจสอบแต่ละรายการก่อนนำมาแสดง แต่ไม่สามารถรับประกันความปลอดภัยได้
+third-party-note-projects: bch.info ไม่ได้เป็นผู้ดำเนินการหรือผู้ดูแลโครงการเหล่านี้ เราตรวจสอบแต่ละโครงการก่อนนำมาแสดง แต่ไม่สามารถรับประกันความปลอดภัยได้

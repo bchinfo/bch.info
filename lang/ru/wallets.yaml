@@ -1,18 +1,23 @@
 ---
-title: Wallets
-sub: Send, receive and hold Bitcoin Cash with a wallet
+title: Кошельки
+sub: Отправляйте, получайте и храните Bitcoin Cash с помощью кошелька
+device: Устройство
+all: Все устройства
+cashtokens: Поддерживает CashTokens
+none: Нет кошельков, подходящих под эти фильтры.
+clear: Сбросить фильтры
 mobile:
-  title: Mobile wallets
-  sub: Easy and safe for most people
+  title: Мобильные кошельки
+  sub: Просто и безопасно для большинства людей
 desktop:
-  title: Desktop wallets
-  sub: More advanced wallets on your computer
+  title: Десктопные кошельки
+  sub: Более продвинутые кошельки для вашего компьютера
 hardware:
-  title: Hardware wallets
-  sub: Built for security
+  title: Аппаратные кошельки
+  sub: Созданы для безопасности
 paper:
-  title: Paper wallets
-  sub: Ideal for gifts
-browser:
-  title: Browser wallets
-  sub: Get started quickly
+  title: Бумажные кошельки
+  sub: Идеальны для подарков
+web:
+  title: Веб-кошельки
+  sub: Быстрый старт

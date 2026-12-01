@@ -5,11 +5,11 @@
 		{{- $href := partial "nav-href.html" . }}
 		{{- if or (hasPrefix .url "http") .static }}
 			{{- /* Files and other sites open in a new tab, marked with an arrow. */}}
-			<a class="nav-ext" href="{{ $href }}" target="_blank" rel="noopener">{{ .name }}{{ partial "ext-icon.html" . }}</a>
+			<a class="nav-ext" href="{{ $href }}" target="_blank" rel="noopener">{{ partial "name.html" .name }}{{ partial "ext-icon.html" . }}</a>
 		{{- else }}
-			<a href="{{ $href }}"{{ if eq $href $.here }} aria-current="page"{{ end }}>{{ .name }}</a>
+			<a href="{{ $href }}"{{ if eq $href $.here }} aria-current="page"{{ end }}>{{ partial "name.html" .name }}</a>
 		{{- end }}
 	{{- else }}
-		<span class="nav-soon" aria-disabled="true" title="Coming soon">{{ .name }}</span>
+		<span class="nav-soon" aria-disabled="true" title="{{ partial "t.html" "ui.coming-soon" }}">{{ partial "name.html" .name }}</span>
 	{{- end }}
 {{- end }}

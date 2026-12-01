@@ -67,7 +67,7 @@
     dialog.showModal();
     input.select();
     load().then(search, function () {
-      show("Search is not available right now.");
+      show(dialog.dataset.unavailable);
     });
   }
 
@@ -85,7 +85,7 @@
 
     var hits = fuse.search(query, { limit: limit });
     if (!hits.length) {
-      show("No results for “" + query + "”");
+      show(dialog.dataset.none.replace("%s", query));
       return;
     }
     hits.forEach(function (hit, i) {

@@ -5,9 +5,14 @@ convert: Konwertuj
 not-valid: To nie jest poprawny adres
 paste: Wklej adres
 is-not-valid: nie jest poprawnym adresem
+copied: Skopiowano
+offline: Pobierz do użytku offline
 cashaddr:
   title: Adres Cash
   sub: Nowy, bezpieczniejszy format - nie do pomylenia z bitcoinem (BTC) albo innymi kryptowalutami
+token:
+  title: Adres CashTokens
+  sub: Format z obsługą tokenów - pokazuje, że portfel może odbierać CashTokens
 legacy:
   title: Stary adres
   sub: Nie wysyłaj na ten adres nic innego niż Bitcoin Cash (BCH) ponieważ grozi to utratą funduszy

@@ -1,0 +1,8 @@
+title: 新闻
+all: 全部新闻
+none: 暂无新闻。
+newer: 较新
+older: 较早
+pages: 分页
+# 两个 %d 分别是当前页码和总页数。
+page-of: 第 %d 页，共 %d 页

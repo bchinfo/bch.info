@@ -1,4 +1,4 @@
 ---
 layout: about
-title: About Bitcoin Cash
+titleKey: about.title
 ---

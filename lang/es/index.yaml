@@ -2,6 +2,8 @@
 title: La mejor moneda<br>del mundo
 desc: Bitcoin Cash es la moneda del futuro. No tiene fronteras. Es seguro. Es dinero electrónico! Información de Bitcoin Cash (BCH) para usuarios, desarrolladores y empresas.
 get-started: Comenzar
+get-started-dev: Comenzar como desarrollador
+buy-sub: Convierte tu moneda local en BCH
 wallet: Elige una cartera
 whitepaper: Lee el whitepaper
 upgrade:
@@ -16,3 +18,12 @@ frozen: Sin fondos congelados
 pools-exch: Pools y Sitios de Cambio
 run: Corre un nodo completo
 upgrade-node: Actualiza tu nodo
+box:
+  intro: Bitcoin Cash lleva consigo tanto la misión original de Satoshi, el efectivo electrónico entre pares, como la cadena ininterrumpida de Bitcoin desde el Génesis.
+  kings: No toleramos reyes ni amos.
+  kings-link: Historia
+  transact: No elegimos quién puede hacer transacciones.
+  transact-link: Misión de escalabilidad
+  middlemen: No creemos en los intermediarios ni en la custodia.
+  middlemen-link: UTXO Script
+  closing: "Bitcoin es dinero en efectivo, es [fácil de usar], es [confiable], [lleva la antorcha de Satoshi] y es *libertad*."

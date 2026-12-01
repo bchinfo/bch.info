@@ -1,0 +1,3 @@
+# The sections of the page are in data/about.yaml. The other languages have
+# them here, under "sections", by "id": each with its "title" and "body".
+title: About Bitcoin Cash

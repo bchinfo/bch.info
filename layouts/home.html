@@ -43,11 +43,17 @@
 			{{- if .url }}
 				<a class="box__row" href="{{ .url | relLangURL }}"><span class="box__text">{{ partial "t.html" (printf "index.box.%s" .key) }}</span><span class="box__go">{{ $label }} <span aria-hidden="true">→</span></span></a>
 			{{- else }}
-				<div class="box__row box__row--soon"><span class="box__text">{{ partial "t.html" (printf "index.box.%s" .key) }}</span><span class="box__go" title="Coming soon">{{ $label }} <span aria-hidden="true">→</span></span></div>
+				<div class="box__row box__row--soon"><span class="box__text">{{ partial "t.html" (printf "index.box.%s" .key) }}</span><span class="box__go" title="{{ partial "t.html" "ui.coming-soon" }}">{{ $label }} <span aria-hidden="true">→</span></span></div>
 			{{- end }}
 		{{- end }}
 	</div>
-	<p class="box__closing">{{ partial "t.html" "index.box.closing-1" }} {{ partial "box-link.html" (dict "text" (partial "t.html" "index.box.easy") "url" $box.links.easy) }}{{ partial "t.html" "index.box.closing-2" }} {{ partial "box-link.html" (dict "text" (partial "t.html" "index.box.reliable") "url" $box.links.reliable) }}{{ partial "t.html" "index.box.closing-3" }} {{ partial "box-link.html" (dict "text" (partial "t.html" "index.box.torch") "url" $box.links.torch) }}{{ partial "t.html" "index.box.closing-4" }} <strong>{{ partial "t.html" "index.box.freedom" }}</strong>.</p>
+	{{- /* The closing sentence: its three parts in [ ] become the links, in this
+       order, and the part in * * is in bold. */}}
+	{{- $closing := partial "t.html" "index.box.closing" | htmlEscape }}
+	{{- range slice $box.links.easy $box.links.reliable $box.links.torch }}
+		{{- $closing = replaceRE `\[([^\]]+)\]` (partial "box-link.html" (dict "text" "$1" "url" .) | string) $closing 1 }}
+	{{- end }}
+	<p class="box__closing">{{ replaceRE `\*([^*]+)\*` "<strong>$1</strong>" $closing | safeHTML }}</p>
 </section>
 
 {{- with site.GetPage "/news" }}
@@ -56,11 +62,11 @@
 		<section class="section" id="news">
 			<div class="section__head">
 				<div class="section__title">
-					<span class="label"><b>01</b> / News</span>
-					<h2>News</h2>
+					<span class="label"><b>01</b> / {{ partial "t.html" "news.title" }}</span>
+					<h2>{{ partial "t.html" "news.title" }}</h2>
 				</div>
 				<div class="btn-row">
-					<a class="btn btn--outline btn--small" href="{{ (site.GetPage "/news").RelPermalink }}">All news →</a>
+					<a class="btn btn--outline btn--small" href="{{ (site.GetPage "/news").RelPermalink }}">{{ partial "t.html" "news.all" }} →</a>
 				</div>
 			</div>
 			{{- range . }}
@@ -90,11 +96,11 @@
 	{{- end }}
 	{{- $start := hugo.Data.home_start }}
 	<div class="start-use">
-		<span class="label">{{ (index $nav "use").heading }}</span>
+		<span class="label">{{ partial "name.html" (index $nav "use").heading }}</span>
 		<div class="start-use__items">
 			{{- range $start.cards }}
 				<a class="start-card" href="{{ partial "nav-href.html" . }}">
-					<span class="start-card__title">{{ .name }}</span>
+					<span class="start-card__title">{{ partial "name.html" .name }}</span>
 					{{- with .subKey }}
 						<span class="start-card__sub">{{ partial "t.html" . }}</span>
 					{{- end }}
@@ -105,7 +111,7 @@
 	</div>
 	<div class="link-cells">
 		{{- range $start.more }}
-			<a href="{{ partial "nav-href.html" . }}"><span>{{ .name }}</span><span aria-hidden="true">→</span></a>
+			<a href="{{ partial "nav-href.html" . }}"><span>{{ partial "name.html" .name }}</span><span aria-hidden="true">→</span></a>
 		{{- end }}
 	</div>
 </section>
@@ -117,14 +123,14 @@
 	<section class="section" id="developers">
 		<div class="section__head">
 			<div class="section__title">
-				<span class="label"><b>03</b> / {{ .heading }}</span>
+				<span class="label"><b>03</b> / {{ partial "name.html" .heading }}</span>
 				<h2>{{ partial "t.html" "index.get-started-dev" }}</h2>
 			</div>
 		</div>
 		<div class="link-cells">
 			{{- range .items }}
 				{{- if .url }}
-					<a href="{{ partial "nav-href.html" . }}"><span>{{ .name }}</span><span aria-hidden="true">→</span></a>
+					<a href="{{ partial "nav-href.html" . }}"><span>{{ partial "name.html" .name }}</span><span aria-hidden="true">→</span></a>
 				{{- end }}
 			{{- end }}
 		</div>

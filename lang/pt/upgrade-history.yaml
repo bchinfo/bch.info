@@ -1,0 +1,304 @@
+title: Histórico de atualizações do Bitcoin Cash
+sub: Explore o histórico completo de atualizações, de 2008 até hoje e rumo ao futuro!
+start-from: Começar a partir de %s
+details: Detalhes
+kinds:
+  consensus: Mudança de consenso
+  rollback: Reversão
+  finalization: Finalização
+  standardness: Mudança de padronização
+  relay: Mudança de retransmissão
+entries:
+  layla:
+    title: Layla
+    summary: Loops + Pay to Script + Reativação dos opcodes bit a bit + Funções
+    body: >-
+      <p>A atualização Layla traz a capacidade de executar loops na VM do Bitcoin Cash, define o Pay to Script como
+      padrão de saídas, reativa os opcodes bit a bit e adiciona a capacidade de declarar e invocar funções.</p>
+      <p><strong>CHIP-2021-05 Loops:</strong><br>Introduz na VM do Bitcoin Cash a já consagrada construção de loop
+      OP_BEGIN/OP_UNTIL, restrita pelos limites baseados em densidade ativados na atualização de 2025. Os loops
+      eliminam a duplicação em procedimentos repetidos, reduzindo significativamente o tamanho das transações e
+      viabilizando construções antes impraticáveis.</p>
+      <p><strong>CHIP-2024-12 P2S:</strong><br>Torna as saídas Pay-2-Script (P2S) padrão, permite compromissos de
+      token mais longos (até 128 bytes) e unifica o limite padrão de tamanho do bytecode de desbloqueio com o limite
+      de consenso (10.000 bytes). Essas mudanças melhoram a segurança do ecossistema de carteiras, simplificam o
+      design de contratos e reduzem o tamanho das transações de muitas aplicações de cofre, de covenants multipartes
+      e de finanças descentralizadas.</p>
+      <p><strong>CHIP-2025-05 Bitwise:</strong><br>Reativa as operações bit a bit, incluindo OP_INVERT para inversão
+      de bits, deslocamentos aritméticos (OP_LSHIFTNUM e OP_RSHIFTNUM) para valores numéricos e deslocamentos
+      binários/lógicos (OP_LSHIFTBIN e OP_RSHIFTBIN) para dados binários. Essas operações permitem que os contratos
+      do Bitcoin Cash implementem com mais eficiência diversos algoritmos financeiros e criptográficos.</p>
+      <p><strong>CHIP-2025-05 Functions:</strong><br>Permite fatorar o bytecode dos contratos em funções
+      reutilizáveis com OP_DEFINE/OP_INVOKE, eliminando lógica duplicada e reduzindo o tamanho das transações. As
+      funções melhoram a eficiência de computações financeiras e criptográficas complexas, incluindo verificação de
+      provas de conhecimento zero, criptografia homomórfica, criptografia pós-quântica e mais.</p>
+  velma:
+    title: Velma
+    summary: Limites direcionados da máquina virtual + BigInts
+    body: >-
+      <p>Os limites da máquina virtual (VM) do Bitcoin Cash foram redefinidos para permitir contratos mais avançados,
+      reduzir o tamanho das transações e reduzir os requisitos de computação dos nodos completos.</p>
+      <p><strong>Contratos mais avançados:</strong><br>O limite de 201 opcodes e o limite de 520 bytes para o tamanho
+      de contratos Pay-to-Script-Hash (P2SH) elevam, cada um, o custo de desenvolver produtos em Bitcoin Cash, ao
+      obrigar os autores de contratos a remover recursos importantes ou a complicar os produtos com sistemas de
+      múltiplas entradas, mais difíceis de auditar. Substituir esses limites reduz o custo do desenvolvimento de
+      contratos e das auditorias de segurança.</p>
+      <p><strong>Itens de pilha maiores:</strong><br>Os limites redefinidos viabilizam novas aplicações de
+      criptografia pós-quântica, estratégias mais robustas de escrow e liquidação, pré-imagens de hash maiores,
+      provas de conhecimento zero mais práticas, criptografia homomórfica e outros avanços importantes para a
+      segurança e a competitividade futuras do Bitcoin Cash.</p>
+      <p><strong>Matemática de alta precisão mais simples e mais fácil de auditar:</strong><br>Reduz o custo de
+      desenvolver, manter e auditar sistemas de contratos que dependem de matemática de alta precisão: formadores de
+      mercado automatizados, corretoras descentralizadas, stablecoins descentralizadas, protocolos de empréstimo com
+      garantia, pontes entre cadeias e para sidechains, e outras aplicações financeiras descentralizadas. Ao permitir
+      que o Bitcoin Cash ofereça aos contratos operações matemáticas nativas e de máxima eficiência, esta proposta
+      reduziria significativamente o tamanho das transações, o uso de espaço em bloco e o uso de CPU dos nodos em
+      comparação com as soluções atuais de matemática emulada.</p>
+  jessica:
+    title: Jessica
+    summary: Algoritmo adaptativo de limite de tamanho de bloco
+    body: >-
+      <p>A necessidade de coordenar aumentos manuais do limite de tamanho de bloco do Bitcoin Cash impõe um metacusto
+      a todos os participantes da rede. A necessidade de chegar a um acordo regularmente torna a rede vulnerável a
+      ataques sociais, como ocorreu no Bitcoin Core desde o início da sua história.</p>
+      <p>Para reduzir a superfície de ataque social do Bitcoin Cash e poupar metacustos a todos os participantes da
+      rede, o ABLA ajusta automaticamente o limite de tamanho de bloco após cada bloco, com base na média móvel
+      exponencialmente ponderada do tamanho dos blocos anteriores.</p>
+      <p>O algoritmo preserva o limite atual de 32 MB como valor mínimo de "stand-by", e qualquer aumento feito pelo
+      algoritmo pode ser visto como um bônus sobre esse valor, sustentado pela carga real de transações.</p>
+  cashtokens:
+    title: CashTokens
+    summary: >-
+      P2SH32 | Restrição da versão de transação | Tamanho mínimo de transação | Tokens nativos de camada 1, UTXO,
+      validados pelos mineradores
+    body: >-
+      <strong>P2SH32</strong><br><p>Aumenta a segurança criptográfica do recurso P2SH existente ao habilitar uma
+      variante de 32 bytes.</p>
+      <strong>Restrição da versão de transação:</strong><br><p>Torna mais rígida a aplicação dos valores permitidos
+      no campo de versão da transação, transformando-a em regra de consenso em vez da regra de retransmissão da rede
+      atualmente em vigor.</p>
+      <p>Tornar os valores permitidos parte da especificação de consenso permite usá-los para acompanhar futuras
+      atualizações da especificação de consenso. Isso facilitaria a implantação de futuras atualizações por hard fork
+      sem quebras e de forma retrocompatível para softwares que não são nodos.</p>
+      <strong>Tamanho mínimo de transação:</strong><br><p>Reduz o atual tamanho mínimo de transação de consenso, de
+      100 bytes, para um mínimo de 65 bytes. Esse mínimo mais flexível de 65 bytes, assim como o mínimo anterior de
+      100 bytes, aplica-se uniformemente a transações coinbase e não coinbase.</p>
+      <strong>Tokens nativos de camada 1, UTXO, validados pelos mineradores:</strong><br><p>Os contratos do Bitcoin
+      Cash não tinham primitivas para emitir mensagens verificáveis por outros contratos, o que impedia o
+      desenvolvimento de ecossistemas de aplicações descentralizadas no Bitcoin Cash. Esta atualização introduziu os
+      compromissos de sequência de bytes e os compromissos numéricos.</p>
+      <p><strong>Compromissos emitidos por contratos (já existentes)</strong><br>No contexto da máquina virtual (VM)
+      do Bitcoin Cash, um compromisso pode ser definido como uma mensagem irrevogável que foi comprovadamente emitida
+      por uma entidade específica. Duas formas de compromisso já estavam disponíveis para os contratos do Bitcoin
+      Cash:</p>
+      <ul><li>Assinaturas de transação: um compromisso feito por uma chave privada que atesta a serialização de
+      assinatura de uma transação</li><li>Assinaturas de dados: um compromisso feito por uma chave privada que atesta
+      o hash de uma mensagem arbitrária (introduzidas em 2018 com o OP_CHECKDATASIG)</li></ul>
+  introspection:
+    title: Introspecção
+    summary: Adição de opcodes de introspecção | Inteiros maiores e reativação do OP_MUL
+    body: >-
+      <p>Desde a introdução do OP_CHECKDATASIG, é possível implementar covenants práticos no Bitcoin Cash – contratos
+      que validam propriedades da transação em que os fundos do contrato são gastos.</p>
+      <p>Os covenants possibilitam uma ampla gama de inovações, mas a estratégia pela qual foram implementados era
+      extremamente ineficiente: a maior parte do conteúdo de uma transação precisa ser duplicada para cada entrada
+      que utiliza um covenant. Na prática, isso dobra ou triplica o tamanho até das transações de covenant mais
+      simples, e as aplicações avançadas de covenants rapidamente excedem os limites da VM. Isso limitou severamente
+      o desenvolvimento e o uso de covenants no BCH.</p>
+      <p>Esta atualização adiciona um conjunto de novas operações da máquina virtual (VM) que permitem aos contratos
+      do BCH acessar com eficiência detalhes da transação atual, como valores das saídas, destinatários e mais – sem
+      aumentar os custos de validação das transações.</p>
+      <p>As operações matemáticas da máquina virtual (VM) do BCH eram limitadas a inteiros de 32 bits com sinal,
+      impedindo os contratos de operar com valores maiores que 2147483647. As soluções alternativas que permitem aos
+      contratos emular matemática de maior precisão costumam ser impraticáveis, difíceis de proteger e aumentam
+      significativamente as taxas de transação.</p>
+      <p>Esse limite incomumente baixo para operações aritméticas existe desde a primeira versão do Bitcoin, para
+      evitar padronizar uma estratégia de tratamento de overflow (embora internamente sempre se tenha usado matemática
+      de 64 bits). Desde o desenvolvimento dos covenants, essa estratégia incomum de tratamento de overflow tornou-se
+      uma fonte de vulnerabilidades em contratos e uma barreira para aplicações do mundo real. Restam poucos ambientes
+      computacionais que operam com inteiros de 32 bits, e esse limite nunca foi relevante para o desempenho da
+      validação de transações no pior caso.</p>
+      <p>Esta atualização amplia o intervalo de inteiros permitido nos contratos do BCH (de números de 32 bits para
+      64 bits) e reativa o opcode de multiplicação.</p>
+  lifting-relay-limits:
+    title: Remoção de limites de retransmissão
+    summary: Habilitação de transações com múltiplos OP_RETURN | Remoção do limite de cadeia de transações não confirmadas
+    body: >-
+      <p>Múltiplos OP_RETURN permitem que os desenvolvedores usem o OP_RETURN de uma maneira que justifica o seu
+      principal benefício: a experimentação de novos recursos/atualizações de protocolo sem quebrar os sistemas
+      existentes nem sobrecarregar a blockchain com UTXOs supérfluos. Isso continua sujeito ao limite existente de
+      223 bytes.</p>
+      <p>Quando uma transação é transmitida pela primeira vez na rede Bitcoin Cash, ela é considerada “não confirmada”
+      até ser “minerada” em um bloco. Essas transações ainda não mineradas também são chamadas de transações
+      “zero-conf”. As transações dependem de outras transações, de modo que ficam encadeadas; o valor alocado por
+      uma transação é então gasto por uma transação subsequente.</p>
+      <p>Até esta atualização, a rede Bitcoin Cash só permitia que as transações fossem encadeadas 50 vezes antes de
+      um bloco ter de incluí-las. As transações além da 50ª eram frequentemente ignoradas pela rede, apesar de
+      válidas. Uma vez enviada à rede, uma transação não pode ser revogada. Essa situação, quando ocorre, pode ser
+      extremamente difícil de remediar com as ferramentas disponíveis hoje e, ao mesmo tempo, cria uma complexidade
+      desnecessária para os desenvolvedores de rede e de aplicações que precisam levá-la em conta.</p>
+      <p>O limite agora foi removido.</p>
+  start-of-chips-consensus-building-scheduled-yearly-upgrades:
+    title: Início da construção de consenso por CHIPs e das atualizações anuais programadas
+  axion:
+    title: Axion
+    summary: 'Mudança do algoritmo de ajuste de dificuldade: ASERT (DAA aserti3-2d)'
+    body: >-
+      <p>O DAA introduzido em novembro de 2017 mostrou-se suscetível a uma oscilação periódica diária da dificuldade,
+      decorrente diretamente do desenho do algoritmo, baseado em média móvel simples. As oscilações periódicas de
+      dificuldade incentivavam o switch mining e desincentivavam a mineração com hashrate constante.</p>
+      <p>As oscilações de dificuldade e de hashrate resultaram em um padrão diário de longos tempos de confirmação
+      seguidos de rajadas de blocos rápidos. O tempo médio de confirmação das transações aumenta significativamente,
+      pois poucas transações são incluídas nos blocos minerados rapidamente.</p>
+      <p>O ASERT não apresenta as oscilações mencionadas acima e tem uma série de outras qualidades atraentes, como a
+      robustez contra singularidades sem necessidade de regras adicionais e a ausência de acúmulo de erros de
+      arredondamento/aproximação.</p>
+  phonon:
+    title: Phonon
+    summary: OP_REVERSEBYTES | SigChecks
+    body: >-
+      <p>O OP_REVERSEBYTES inverte os bytes do item da pilha.</p>
+      <p>Embora parcialmente eficazes, os SigOps têm problemas bem conhecidos, que decorrem principalmente do fato de
+      serem avaliados pela análise sintática dos scripts, e não pela sua execução. O Bitcoin divide os scripts em
+      duas transações (o scriptPubKey da transação que cria uma moeda e o scriptSig da transação que a gasta), mas o
+      trabalho real de CPU para verificar uma transação ocorre somente na transação que gasta, o que leva a algumas
+      situações paradoxais: uma transação/bloco com muitos SigOps pode envolver muito pouco trabalho de CPU e,
+      inversamente, uma transação com poucos SigOps pode exigir muito trabalho de CPU.</p>
+      <p>A ideia essencial do SigChecks é contar as operações de verificação de assinatura efetivamente executadas,
+      somente na transação que gasta.</p>
+  graviton:
+    title: Graviton
+    summary: Schnorr para multisig | MINIMALDATAINSCRIPT
+    body: >-
+      <p>O OP_CHECKMULTISIG(VERIFY) foi atualizado para aceitar assinaturas Schnorr de uma forma que aumenta a
+      eficiência da verificação e é compatível com a verificação em lote.</p>
+      <p>A flag MINIMALDATA, que restringe vetores de maleabilidade, estava ativa na camada de mempool da maioria dos
+      nodos, mas não na camada de consenso. A atualização converte as regras MINIMALDATA existentes em regras de
+      consenso.</p>
+  great-wall:
+    title: Great Wall
+    summary: Assinaturas Schnorr
+    body: >-
+      <p>As assinaturas Schnorr têm algumas propriedades ligeiramente melhores que as assinaturas ECDSA usadas
+      atualmente no bitcoin:</p>
+      <ul><li>Prova criptográfica de segurança conhecida</li><li>Comprovação de que não existem mecanismos
+      desconhecidos de maleabilidade por terceiros</li><li>A linearidade permite alguns protocolos simples de
+      agregação de assinaturas entre múltiplas partes. (benefícios de compacidade / privacidade /
+      maleabilidade)</li><li>Possibilidade de validação em lote, resultando em um leve ganho de velocidade na
+      validação de transações grandes ou no download inicial de blocos</li></ul>
+  magnetic-anomaly:
+    title: Magnetic Anomaly
+    summary: OP_CHECKDATASIG e OP_CHECKDATASIGVERIFY | Ordenação canônica de transações (“CTOR”)
+    body: >-
+      <p>OP_CHECKDATASIG e OP_CHECKDATASIGVERIFY verificam se uma assinatura é válida em relação a uma mensagem e a
+      uma chave pública.</p>
+      <p>O OP_CHECKDATASIG permite importar dados para um script e verificar a sua validade junto a alguma autoridade
+      assinante, como um "oráculo".</p>
+      <p>Com exceção da transação coinbase, as transações de um bloco DEVEM ser ordenadas em ordem numérica crescente
+      do id da transação, interpretado como inteiro little endian de 256 bits. A transação coinbase DEVE ser a
+      primeira transação do bloco.</p>
+      <p>Contexto:<br>Todos os nodos já têm todas as transações na mempool. Quando um bloco é encontrado, todas as
+      transações são enviadas a todos os nodos uma segunda vez. Isso atrasa a propagação e a validação dos blocos.
+      Para melhorar isso, Compact/Xthin(er) utilizam IDs de transação mais curtos para minimizar os dados que
+      precisam ser enviados uma segunda vez quando um bloco é encontrado. O Graphene vai um passo além, usando filtros
+      de Bloom para verificar quais transações estão em qual bloco. No entanto, os filtros de Bloom só permitem saber
+      quais transações entram no bloco, não em que ordem. Os dados de ordenação representam 80% dos dados de um bloco
+      Graphene. Com a ordenação canônica, 85% dos dados do bloco não precisam mais ser enviados, permitindo
+      propagação e validação de blocos 7x mais rápidas.</p>
+      <p>O CTOR também possibilita uma melhor paralelização, o que permite escalar muito melhor com a tecnologia. Um
+      benefício adicional da propagação e validação mais rápidas dos blocos é a mitigação da mineração egoísta (em
+      que os mineradores que encontram o primeiro bloco têm vantagem sobre os demais durante o tempo que os nodos
+      destes levam para receber e validar o bloco recém-encontrado).</p>
+  monolith:
+    title: Monolith
+    summary: Limite de tamanho de bloco para 32 MB | Opcodes extras (incluindo OP_CAT)
+    body: >-
+      <p>OP_CAT, OP_SPLIT, OP_AND, OP_OR, OP_XOR, OP_DIV, OP_MOD, OP_NUM2BIN, OP_BIN2NUM</p>
+      <p>Em 2010 e 2011, a descoberta de bugs graves levou à desativação de muitos opcodes da linguagem de script do
+      Bitcoin. Em vez de simplesmente reativar os opcodes, a funcionalidade que eles oferecem foi reexaminada e, em
+      alguns casos, os opcodes foram redesenhados ou novos opcodes foram adicionados para tratar de questões
+      específicas.</p>
+  diﬃculty-adjustment-algorithm-change:
+    title: Mudança do algoritmo de ajuste de dificuldade
+    summary: Algoritmo cw-144
+    body: >-
+      <p>Com as rápidas flutuações de preço e, consequentemente, de hash, especialmente em relação ao BTC, uma mudança
+      de algoritmo foi necessária para garantir tempos de bloco mais confiáveis.</p>
+  user-activated-hard-fork:
+    title: Hard fork ativado pelos usuários
+    summary: Limite de tamanho de bloco para 8 MB | Remoção do RBF
+  op_checksequenceverify:
+    title: OP_CHECKSEQUENCEVERIFY
+  addition-of-opt-in-replace-by-fee-rbf:
+    title: Adição do Replace-By-Fee opt-in (”RBF”)
+  op_checklocktimeverify:
+    title: OP_CHECKLOCKTIMEVERIFY
+  strict-der-encoding-for-signatures:
+    title: Codificação DER estrita para assinaturas
+  addition-of-op_return:
+    title: Adição do OP_RETURN
+  unexpected-hard-forkchain-split:
+    title: Hard fork inesperado/divisão da cadeia
+    body: >-
+      <p>Um bloco com um número total de entradas de transação maior do que qualquer outro visto até então foi
+      minerado e transmitido. Os nodos Bitcoin 0.8 conseguiram processá-lo, mas alguns nodos Bitcoin anteriores à
+      versão 0.8 o rejeitaram, causando um fork inesperado da blockchain. O problema decorreu de diferenças entre o
+      BerkeleyDB e o LevelDB. Os mineradores voltaram para a versão mais antiga para resolver o fork, e a versão
+      0.8.1 foi lançada com novos limites para evitar que isso se repetisse.</p>
+  enforce-block-uniqueness:
+    title: Imposição da unicidade dos blocos
+    body: >-
+      <p>BIP 34: nova regra que exige a inclusão da altura do bloco na transação coinbase de cada bloco, permitindo
+      que cada bloco seja identificado de forma única e resolvendo também possíveis problemas com transações coinbase
+      duplicadas.</p>
+  pay-to-script-hash:
+    title: Pay-to-Script-Hash
+  disallow-duplicate-transactions:
+    title: Proibição de transações duplicadas
+  standardness-checks:
+    title: Verificações de padronização
+  1mb-block-size-limit:
+    title: Limite de tamanho de bloco de 1 MB
+    body: >-
+      <figure><blockquote><p>O limite foi originalmente ideia de Hal Finney. Tanto Satoshi quanto eu objetamos que
+      ele não escalaria com 1 MB. Mas Hal estava preocupado com um possível ataque de DoS e, após discussão, Satoshi
+      concordou... Mas nós três concordamos que 1 MB tinha de ser temporário, porque nunca
+      escalaria.</p></blockquote><figcaption>Ray Dillinger</figcaption></figure>
+      <figure><blockquote><p>O plano desde o início era suportar blocos enormes. O limite rígido de 1 MB sempre foi
+      uma medida temporária de prevenção contra negação de serviço.</p></blockquote><figcaption>Gavin
+      Andresen</figcaption></figure>
+      <figure><blockquote><p>Pode ser introduzido gradualmente, assim:<br>if (blocknumber > 115000)<br>maxblocksize
+      = largerlimit</p></blockquote><figcaption>Satoshi Nakamoto</figcaption></figure>
+  value-overflow-incident:
+    title: Incidente de overflow de valor
+    body: >-
+      <p>Satoshi publica a correção e orienta usuários e mineradores a fazer um re-org para tirar da história o bloco
+      com a transação com overflow.</p>
+  separation-of-evaluation-of-scriptsig-and-scriptpubkey:
+    title: Separação da avaliação de scriptSig e scriptPubKey
+    body: <p>Corrige um bug crítico que permitia o gasto arbitrário de moedas</p>
+  addition-of-op_nop-functions:
+    title: Adição das funções OP_NOP
+  remove-old-style-op_return:
+    title: Remoção do OP_RETURN no estilo antigo
+    body: <p>Corrige um bug crítico que permitia o gasto arbitrário de moedas</p>
+  software-follows-most-pow:
+    title: O software segue a cadeia com mais PoW
+    body: <p>Antes, o software Bitcoin seguia a cadeia com mais blocos.</p>
+  addition-of-checkpoints:
+    title: Adição de checkpoints
+    body: >-
+      <figure><blockquote><p>Provavelmente vou colocar um checkpoint em cada versão daqui em diante. Uma vez que o
+      software tenha estabelecido qual é a block chain amplamente aceita, não faz sentido deixar aberta a
+      possibilidade indesejada, e não nula, de revisão meses depois.</p></blockquote><figcaption>Satoshi
+      Nakamoto</figcaption></figure>
+  addition-of-nlocktime-enforcement:
+    title: Adição da imposição do nLockTime
+  bitcoin-released:
+    title: Lançamento do Bitcoin
+    body: >-
+      <figure><blockquote><p>The Times 03/Jan/2009 Chancellor on the brink of the second bailout for
+      banks.</p></blockquote><figcaption>Mensagem de Satoshi Nakamoto no bloco gênesis.</figcaption></figure>
+  bitcoin-whitepaper-published:
+    title: Publicação do whitepaper do Bitcoin
+    body: '<p>Bitcoin: A Peer-to-Peer Electronic Cash System</p>'

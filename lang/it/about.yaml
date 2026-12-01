@@ -1,0 +1,85 @@
+title: Informazioni su Bitcoin Cash
+sections:
+  history:
+    title: 'Prove del fuoco: perché esiste BCH?'
+    body: >-
+      <p>Nel 2017 gli sviluppatori di Core hanno strangolato BTC. Si sono rifiutati di concedere la capacità di cui
+      i suoi utenti avevano bisogno, rendendolo costoso, lento e inaffidabile. Noi non eravamo d'accordo, ed è nato
+      BCH.</p>
+      <p>Nel 2018 un team ben finanziato ha cercato di trascinarci su una strada che metteva l'archiviazione di dati
+      davanti al denaro, la conformità davanti alla libertà, i numeri da prima pagina davanti all'affidabilità, e per
+      questo ha tentato un attacco di hash. Abbiamo tenuto duro. Se ne sono andati come BSV.</p>
+      <p>Nel 2020 lo sviluppatore principale dell'implementazione maggioritaria ha cercato di accaparrarsi le ricompense
+      del mining per il proprio team, violando la neutralità di BCH. Abbiamo riunito tutti gli altri e abbiamo tenuto
+      duro. Se ne sono andati come XEC.</p>
+      <p>Nel 2022 molti di noi si sono lasciati attirare dalla promessa di agganciare semplicemente uno smart contract
+      EVM come secondo livello. Il tentativo era avventato e insicuro, ed è finito in fiamme. La catena principale
+      di BCH ha riaccolto tutti sulla retta via dei miglioramenti responsabili e affidabili.</p>
+      <p>Le prove ci hanno fatto male. Ma hanno anche plasmato ciò che siamo oggi. BCH è l'unica grande moneta ad
+      aver superato sfide sociali a cui le altre sostengono di essere resistenti. Tutti gli altri fanno promesse,
+      noi lo abbiamo dimostrato.</p>
+  scaling:
+    title: "Raggiungere tutti, in modo economico e sicuro"
+    body: >-
+      <p>Quando si parla di scalabilità, non abbiamo scelto né la strada soffocante dei limiti a blocchi piccoli,
+      né l'approccio insicuro del "qualsiasi dimensione, in qualsiasi momento, a qualunque costo" di cui a volte
+      veniamo accusati.</p>
+      <p>Abbiamo scelto di far crescere la dimensione dei blocchi in modo responsabile,
+      <a href="https://gitlab.com/0353F40E/ebaa" target="_blank" rel="noopener">in base allo storico dell'utilizzo
+      reale, a un ritmo ragionevole perché l'infrastruttura possa tenere il passo</a>. Un nostro sviluppatore di
+      spicco ha realizzato un
+      <a href="https://fulcrumserver.org/" target="_blank" rel="noopener">indexer ad alte prestazioni</a> che oggi,
+      nello spirito dell'open source, è al servizio anche di altri oltre BCH. Non crediamo al falso dilemma secondo
+      cui servire tutti debba avvenire a scapito della sicurezza o della decentralizzazione.</p>
+  tools:
+    title: 'Script e token: strumenti per liberarti dagli intermediari'
+    body: >-
+      <p>Per usare smart contract potenti non ti serve un Layer 2 centralizzato, né essere legato a un'altra catena.
+      Abbiamo <a href="https://cashscript.org/" target="_blank" rel="noopener">strumenti</a> nativi della nostra
+      architettura UTXO.
+      <a href="https://gitlab.com/GeneralProtocols/research/chips/-/blob/master/CHIP-2021-02-Add-Native-Introspection-Opcodes.md" target="_blank" rel="noopener">Alcuni</a>
+      dei nostri <a href="https://github.com/bitjson/bch-functions" target="_blank" rel="noopener">aggiornamenti</a>
+      ci mettono testa a testa con molte delle più potenti piattaforme di smart contract.</p>
+      <p>Per creare token personalizzati non ti servono Layer 2 sofisticati, custodi o macchinosi espedienti in Script.
+      Li abbiamo <a href="https://cashtokens.org/" target="_blank" rel="noopener">nativamente</a>. Grazie alla loro
+      assoluta semplicità ed efficienza, sono utilizzabili anche come parte della cassetta degli attrezzi per gli
+      smart contract.</p>
+      <p>Uno schema che si vede spesso in altre catene è la scelta tra due estremi: essere molto conservatori e spingere
+      molti casi d'uso verso gli intermediari, oppure incorporare avventatamente ogni moda, finendo per compromettere
+      i vantaggi fondamentali. Noi costruiamo con cura percorsi sensati e responsabili, che riducono al minimo la
+      necessità per i nostri utenti di lasciare la catena non-custodial. Sei venuto qui per sfuggire agli intermediari,
+      non dovresti ritrovarti bloccato con altri.</p>
+  smooth-money:
+    title: Denaro senza attriti
+    body: >-
+      <p>Durante la separazione di BCH da BTC nessuna questione è emersa più delle commissioni di transazione: non
+      ci andavano bene commissioni alte e imprevedibili, conseguenza naturale di un limite molto ristretto alla dimensione
+      dei blocchi.</p>
+      <p>Da allora questo si è evoluto in un atteggiamento più generale: dobbiamo rendere la vita più facile ai nostri
+      utenti, a volte attraverso modifiche di
+      <a href="https://gitlab.com/0353F40E/fablous" target="_blank" rel="noopener">consenso</a> e di
+      <a href="https://github.com/softwareverde/bitcoin-cash-chips/blob/master/unconfirmed-transaction-chain-limit.md" target="_blank" rel="noopener">quasi-consenso</a>
+      e l'<a href="https://upgradespecs.bitcoincashnode.org/dsproof/" target="_blank" rel="noopener">inoltro</a>
+      di informazioni aggiuntive.</p>
+  reliable:
+    title: Fondamenta affidabili su cui costruire
+    body: >-
+      <p>Abbiamo attraversato le prove imparando la lezione, e il risultato è un
+      <a href="https://gitlab.com/im_uname/cash-improvement-proposals/-/blob/master/CHIPs.md" target="_blank" rel="noopener">processo</a>
+      stabile per gli aggiornamenti. Oggi programmiamo i nostri aggiornamenti una volta all'anno, in un momento prevedibile,
+      ci impegniamo con sei mesi di anticipo per lasciare ampio tempo a feedback e test, e diamo priorità alla trasparenza
+      quando costruiamo il consenso tra gli stakeholder in vista di quell'impegno.</p>
+      <p>Nessuno dovrà mai più essere travolto da caos e split inattesi.</p>
+  legacy:
+    title: L'eredità di Satoshi
+    body: >-
+      <p>Satoshi ci ha lasciato il miglior denaro che il mondo avesse mai visto, e intendiamo far sì che resti tale.</p>
+      <p>Esisteranno sempre e solo 21 milioni di monete, emesse secondo il programma originale di Satoshi. Non può
+      esistere buon denaro se l'offerta può essere modificata arbitrariamente.</p>
+      <p>Manterremo la proof-of-work, anche mentre altri meccanismi di consenso alla moda vanno e vengono. La PoW
+      ha mantenuto bitcoin permissionless e neutrale a tutti i livelli, ed è lì che restiamo.</p>
+      <p>BCH ha ereditato una catena di proprietà delle monete che risale fino al blocco genesi di Satoshi, in cui
+      ogni singolo sat è stato minato ed è dimostrabilmente neutrale. La community ha fatto grandi sacrifici per
+      respingere un tentativo di dirottarne una parte, e resteremo vigili.</p>
+      <p>Crediamo di essere quelli che meglio tengono viva l'eredità di Satoshi. Puoi unirti anche tu: basta scaricare
+      un <a href="/wallets/">portafoglio</a>, è così facile.</p>

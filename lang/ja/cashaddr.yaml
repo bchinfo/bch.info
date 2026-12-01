@@ -5,9 +5,14 @@ convert: 変換
 not-valid: 有効なアドレスではありません。
 paste: アドレスをペースト
 is-not-valid: 有効なアドレスではありません
+copied: コピーしました
+offline: オフライン用にダウンロード
 cashaddr:
   title: キャッシュアドレス
   sub: 新しい、より安全なフォーマット - Bitcoin(BTC) や他のコインのアドレスと間違う事がありません
+token:
+  title: CashTokensアドレス
+  sub: トークン対応フォーマット - ウォレットがCashTokensを受け取れることを示します
 legacy:
   title: レガシーアドレス
   sub: このアドレスにBitcoin Cash(BCH) 以外を送信しないでください。あなたの資金が失われる可能性があります。

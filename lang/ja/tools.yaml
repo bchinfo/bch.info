@@ -1,3 +1,9 @@
 ---
 sub: Bitcoin Cash用の便利なツール
 conversion: アドレス変換ツール
+faucet: Testnet3フォーセット
+faucet-sub: テスト用にテストネットのBitcoin Cashを受け取る
+faucet-alt: Testnet3代替フォーセット
+faucet-alt-sub: テスト用にテストネットのBitcoin Cashを受け取る
+faucet-chipnet: Chipnetフォーセット
+faucet-chipnet-sub: テスト用にchipnetのBitcoin Cashを受け取る

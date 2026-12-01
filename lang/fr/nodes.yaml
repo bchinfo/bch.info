@@ -1,5 +1,5 @@
 ---
-title: Full nodes
+title: Nœuds complets
 sub: Faites partie du réseau en faisant tourner un noeud complet (full node)
 recommended:
   title: Noeud recommandé pour les mineurs
@@ -9,5 +9,5 @@ popular:
   title: Nœuds populaires
   sub: Généralement utilisé par les échanges et autres services
 less:
-  title: Nouveaux nœuds
+  title: Nœuds alternatifs
   sub: Explorez les dernières fonctionnalités

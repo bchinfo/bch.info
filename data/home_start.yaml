@@ -1,4 +1,5 @@
-# The homepage's "Get started" section.
+# The homepage's "Get started" section. The names are written in English; their
+# translations are in lang/<language>/names.yaml.
 #   cards  the large links of the "Get & Use" block. "subKey" is optional: the
 #          line of text under the name, as a key in lang/ ("<file>.<key>").
 #   more   the smaller links under them.

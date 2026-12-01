@@ -5,9 +5,14 @@ convert: 转换
 not-valid: 此地址无效
 paste: 输入地址
 is-not-valid: 此地址无效
+copied: 已复制
+offline: 下载离线版
 cashaddr:
   title: Cash address
   sub: 更新、更安全的格式 - 不会与比特币 (BTC) 或其他币混淆
+token:
+  title: CashTokens 地址
+  sub: 支持代币的格式 - 表明该钱包可以接收 CashTokens
 legacy:
   title: 旧格式地址
   sub: 请勿向此地址发送比特币现金(BCH)以外的任何币，否则您的资金可能会丢失

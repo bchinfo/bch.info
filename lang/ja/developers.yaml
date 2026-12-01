@@ -2,7 +2,7 @@
 sub: ソフトウェア ライブラリと SDK
 aio: オールインワン
 data: データとユーティリティ
-bc: Network
+bc: ネットワーク
 smart-contracts: スマートコントラクト
 tokens: トークン
-rest: REST APIs
+rest: REST API

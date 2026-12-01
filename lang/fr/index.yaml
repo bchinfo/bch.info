@@ -2,6 +2,8 @@
 title: Meilleure monnaie<br>au monde
 desc: Bitcoin Cash est l'argent du futur. Sans frontières. Sécurisé. C'est de l'argent électronique ! Informations à propos de Bitcoin Cash (BCH) pour les utilisateurs, les développeurs et les entreprises.
 get-started: Démarrer
+get-started-dev: Démarrer en tant que développeur
+buy-sub: Convertissez votre monnaie locale en BCH
 wallet: Choisir un portefeuille
 whitepaper: Lire le whitepaper
 upgrade:
@@ -16,3 +18,12 @@ frozen: Pas de fonds bloqués
 pools-exch: Pools & Échanges
 run: Installer un full node
 upgrade-node: Mettre à jour votre nœud
+box:
+  intro: Bitcoin Cash porte à la fois la mission originelle de Satoshi, l'argent électronique pair-à-pair, et la chaîne ininterrompue de Bitcoin depuis le bloc de genèse.
+  kings: Nous ne tolérons ni rois ni maîtres.
+  kings-link: Histoire
+  transact: Nous ne choisissons pas qui a le droit de faire des transactions.
+  transact-link: Passage à l'échelle
+  middlemen: Nous ne croyons ni aux intermédiaires ni à la garde par des tiers.
+  middlemen-link: Script UTXO
+  closing: "Bitcoin est du Cash, il est [simple à utiliser], il est [fiable], il [porte le flambeau de Satoshi], et il est *la liberté*."

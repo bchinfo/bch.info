@@ -9,10 +9,10 @@
 				<p class="muted">{{ partial "t.html" .sub }}</p>
 			</div>
 			{{- with .page }}
-				<div><a class="btn btn--primary" href="{{ strings.TrimPrefix "/" . | relLangURL }}">Try now</a></div>
+				<div><a class="btn btn--primary" href="{{ strings.TrimPrefix "/" . | relLangURL }}">{{ partial "t.html" "ui.try-now" }}</a></div>
 			{{- end }}
 			{{- with .url }}
-				<div><a class="btn btn--primary" href="{{ . }}" target="_blank" rel="noopener">Try now{{ partial "ext-icon.html" . }}</a></div>
+				<div><a class="btn btn--primary" href="{{ . }}" target="_blank" rel="noopener">{{ partial "t.html" "ui.try-now" }}{{ partial "ext-icon.html" . }}</a></div>
 			{{- end }}
 		</div>
 	{{- end }}

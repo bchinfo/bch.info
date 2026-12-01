@@ -1,7 +1,7 @@
 {{ define "main" }}
 <section class="section section--first not-found">
 	<h1 class="wordmark">404</h1>
-	<p class="lead">Page not found</p>
-	<a class="btn btn--primary" href="{{ "" | relLangURL }}">Go back home</a>
+	<p class="lead">{{ partial "t.html" "ui.not-found" }}</p>
+	<a class="btn btn--primary" href="{{ "" | relLangURL }}">{{ partial "t.html" "ui.go-home" }}</a>
 </section>
 {{ end }}

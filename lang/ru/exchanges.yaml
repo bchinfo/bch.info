@@ -1,11 +1,11 @@
 ---
-title: Exchanges
-sub: Buy Bitcoin Cash
-recommended: Recommended exchanges
+title: Биржи
+sub: Купить Bitcoin Cash
+recommended: Рекомендуемые биржи
 kraken:
-  desc: Kraken operates in North America and Europe.
-  btn: Visit Kraken
+  desc: Kraken работает в Северной Америке и Европе.
+  btn: Перейти на Kraken
 coinbase:
-  desc: Buy Bitcoin Cash from North America, Europe, Australia, Singapore and more.
-  btn: Visit Coinbase
-more: More exchanges
+  desc: Покупайте Bitcoin Cash в Северной Америке, Европе, Австралии, Сингапуре и других регионах.
+  btn: Перейти на Coinbase
+more: Другие биржи

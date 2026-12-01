@@ -61,7 +61,7 @@
     decentralized exchanges, decentralized stablecoins, collateralized loan protocols, cross-chain and sidechain
     bridges, and other decentralized financial applications. By allowing Bitcoin Cash to offer contracts maximum-efficiency,
     native math operations, this proposal would significantly reduce transaction sizes, block space usage, and node
-    CPU utilization vs. existing emulated-math solutions.</p></li>'
+    CPU utilization vs. existing emulated-math solutions.</p>'
 - date: '2024-05-15'
   title: Jessica
   icon: expand
@@ -95,7 +95,7 @@
     can be defined as an irrevocable message that was provably issued by a particular entity. Two forms of commitments
     were already available to Bitcoin Cash contracts:</p><ul><li>Transaction signatures: a commitment made by a
     private key attesting to the signing serialization of a transaction</li><li>Data signatures: a commitment made
-    by a private key attesting to the hash of an arbitrary message (introduced in 2018 by OP_CHECKDATASIG)'
+    by a private key attesting to the hash of an arbitrary message (introduced in 2018 by OP_CHECKDATASIG)</li></ul>'
 - date: '2022-05-15'
   title: Introspection
   icon: chip
@@ -181,7 +181,7 @@
     bitcoin:</p><ul><li>Known cryptographic proof of security</li><li>Proven that there are no unknown third-party
     malleability mechanisms</li><li>Linearity allows some simple multi-party signature aggregation protocols. (compactness
     / privacy / malleability benefits)</li><li>Possibility to do batch validation, resulting a slight speedup during
-    validation of large transactions or initial block downloads
+    validation of large transactions or initial block downloads</li></ul>
 - date: '2018-11-15'
   title: Magnetic Anomaly
   icon: magnet

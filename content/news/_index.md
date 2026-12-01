@@ -1,4 +1,4 @@
 ---
 layout: news
-title: News
+titleKey: news.title
 ---

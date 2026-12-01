@@ -2,6 +2,8 @@
 title: 世界のための<br>より良いお金
 desc: ビットコインキャッシュは未来のお金です。ボーダーレスで安全な電子キャッシュ！Bitcoin Cash (BCH) ビットコインキャッシュユーザーと開発者、ビジネス向けのウェブサイトです。
 get-started: はじめよう
+get-started-dev: 開発者としてはじめよう
+buy-sub: 自国の通貨をBCHに交換
 wallet: ウォレットを選択
 whitepaper: ホワイトペーパーを読む
 upgrade:
@@ -16,3 +18,12 @@ frozen: 資金凍結無し
 pools-exch: プール及び交換所
 run: フルノードをたてる
 upgrade-node: ノードをアップグレードしましょう
+box:
+  intro: Bitcoin Cashは、ピアツーピアの電子キャッシュというSatoshiの本来の使命と、ジェネシスから途切れることなく続くBitcoinのチェーンの両方を受け継いでいます。
+  kings: 私たちは王も主人も容認しません。
+  kings-link: 歴史
+  transact: 私たちは、誰が取引できるかを選り好みしません。
+  transact-link: スケーリングの使命
+  middlemen: 私たちは仲介者もカストディも信じません。
+  middlemen-link: UTXOスクリプト
+  closing: "Bitcoinはキャッシュです。それは[使いやすく]、[信頼でき]、[Satoshiの灯火を受け継ぎ]、そして*自由そのものです*。"

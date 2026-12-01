@@ -2,6 +2,8 @@
 title: 更优货币<br>世界共享
 desc: Bitcoin Cash 是面向未来的货币，它作为电子现金，没有界限的区隔，并且注重安全性。本站为用户，开发者以及企业提供 Bitcoin Cash (BCH) 的信息。
 get-started: 开始
+get-started-dev: 开发者入门
+buy-sub: 将你的本地货币兑换成 BCH
 wallet: 选择你的钱包
 whitepaper: 点阅白皮书
 upgrade:
@@ -16,3 +18,12 @@ frozen: 无冻结
 pools-exch: 矿池&交易所
 run: 运行全节点
 upgrade-node: 升级节点
+box:
+  intro: Bitcoin Cash 既承载着 Satoshi 最初的使命——点对点电子现金，也延续着 Bitcoin 自创世以来从未中断的链。
+  kings: 我们不容忍君王，也不容忍主人。
+  kings-link: 历史
+  transact: 我们不挑选谁可以交易。
+  transact-link: 扩容使命
+  middlemen: 我们不相信中间人，也不相信托管。
+  middlemen-link: UTXO Script
+  closing: "Bitcoin 就是现金，它[简单易用]，它[可靠]，它[传承 Satoshi 的火炬]，它就是*自由*。"
