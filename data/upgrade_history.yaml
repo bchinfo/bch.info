@@ -2,7 +2,7 @@
 #
 #   date     as shown on the page (optional)
 #   title
-#   icon     the name of a drawing in upgrade_icons.yaml
+#   icon     the name of a drawing in upgrade_icons.yaml (optional)
 #   kind     what the entry changed (optional). At the level of the consensus rules:
 #              consensus     a change to the consensus rules
 #              rollback      blocks were taken back out of the chain
@@ -136,7 +136,6 @@
     creates an unnecessary amount of complexity when being accounted for by network and applications developers.</p><p>The
     limit is now removed.</p>
 - title: Start of CHIPs consensus building, scheduled yearly upgrades
-  icon: calendar
   chips: true
 - date: '2020-11-15'
   title: Axion

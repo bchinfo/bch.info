@@ -46,7 +46,7 @@
 			{{- with $kind }}{{ $level = .level }}{{ end }}
 			<article class="up-row up-row--{{ cond (.split | default false) "post" (index $eras $era) }}{{ if or .split .big }} up-row--big{{ end }}{{ if .split }} up-row--split{{ end }}{{ if .chips }} up-row--mid{{ end }}" id="{{ .title | anchorize }}">
 				{{ with .date }}<time class="up-date">{{ . }}</time>{{ else }}<span class="up-date"></span>{{ end }}
-				<span class="up-mark"><i class="up-icon up-icon--{{ $level }}" aria-hidden="true">{{ with index hugo.Data.upgrade_icons (.icon | default "genesis") }}<svg viewBox="0 0 24 24" width="22" height="22"><path d="{{ . }}"/></svg>{{ end }}</i></span>
+				<span class="up-mark">{{ with .icon }}<i class="up-icon up-icon--{{ $level }}" aria-hidden="true">{{ with index hugo.Data.upgrade_icons . }}<svg viewBox="0 0 24 24" width="22" height="22"><path d="{{ . }}"/></svg>{{ end }}</i>{{ end }}</span>
 				<div class="up-main">
 					{{- if .split }}
 						<span class="up-logo">{{ partial "logo.html" . }}</span>
