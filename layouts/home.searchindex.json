@@ -81,6 +81,16 @@
 {{- end }}
 {{- end }}
 
+{{- /* The tools on other sites, which lead to the Tools page; the ones on this
+       site are pages, indexed above. */}}
+{{- if eq .Layout "tools" }}
+{{- range hugo.Data.tools }}
+{{- if .url }}
+{{- $entries = $entries | append (dict "t" (partial "t.html" .title) "x" (partial "t.html" .sub) "s" $title "u" $url) }}
+{{- end }}
+{{- end }}
+{{- end }}
+
 {{- if eq .Layout "about" }}
 {{- range hugo.Data.about }}
 {{- $entries = $entries | append (dict "t" .title "x" (.body | default "" | plainify | htmlUnescape) "s" $title "u" (printf "%s#%s" $url .id)) }}

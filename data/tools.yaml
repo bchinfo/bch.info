@@ -1,0 +1,15 @@
+# The tools on the Tools page. "title" and "sub" are keys in lang/
+# ("<file>.<key>"). A tool has either "page", a page of this site, or "url",
+# another site.
+- title: tools.conversion
+  sub: cashaddr.title
+  page: /tools/cashaddr/
+- title: tools.faucet
+  sub: tools.faucet-sub
+  url: https://rest-unstable.mainnet.cash/faucet.html
+- title: tools.faucet-alt
+  sub: tools.faucet-alt-sub
+  url: https://tbch.googol.cash/
+- title: tools.faucet-chipnet
+  sub: tools.faucet-chipnet-sub
+  url: https://chipnet.bch.ninja/
