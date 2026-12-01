@@ -37,6 +37,12 @@
         })
       ]).then(function (loaded) {
         var Fuse = loaded[0].default;
+        // Words for what a page only shows on computers (see the offline link
+        // in main.css) are only searched there.
+        var computer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+        loaded[1].forEach(function (item) {
+          if (item.d && computer) item.k = ((item.k || "") + " " + item.d).trim();
+        });
         fuse = new Fuse(loaded[1], {
           keys: [
             { name: "t", weight: 3 },

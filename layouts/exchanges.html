@@ -5,12 +5,13 @@
 		<h2>{{ partial "t.html" "exchanges.recommended" }}</h2>
 	</div>
 	<div class="cells cells--top">
-		{{- range slice (slice "kraken" "Kraken" "https://kraken.com") (slice "coinbase" "Coinbase" "https://coinbase.com") }}
-			{{- $key := index . 0 }}
+		{{- /* "key" names the exchange's logo (static/img/exchanges/) and its texts
+       in lang/ ("exchanges.<key>.desc" and ".btn"). */}}
+		{{- range hugo.Data.exchanges.recommended }}
 			<div class="cell">
-				<span class="logo-tile"><img src="{{ printf "img/exchanges/%s.svg" $key | relURL }}" alt="{{ index . 1 }}" height="32"></span>
-				<p class="muted">{{ partial "t.html" (printf "exchanges.%s.desc" $key) }}</p>
-				<a class="btn btn--primary" href="{{ index . 2 }}" target="_blank" rel="noopener">{{ partial "t.html" (printf "exchanges.%s.btn" $key) }}{{ partial "ext-icon.html" . }}</a>
+				<span class="logo-tile"><img src="{{ printf "img/exchanges/%s.svg" .key | relURL }}" alt="{{ .name }}" height="32"></span>
+				<p class="muted">{{ partial "t.html" (printf "exchanges.%s.desc" .key) }}</p>
+				<a class="btn btn--primary" href="{{ .link }}" target="_blank" rel="noopener">{{ partial "t.html" (printf "exchanges.%s.btn" .key) }}{{ partial "ext-icon.html" . }}</a>
 			</div>
 		{{- end }}
 	</div>

@@ -1,4 +1,16 @@
 {
+  "recommended": [
+    {
+      "key": "kraken",
+      "name": "Kraken",
+      "link": "https://kraken.com"
+    },
+    {
+      "key": "coinbase",
+      "name": "Coinbase",
+      "link": "https://coinbase.com"
+    }
+  ],
   "exchanges": [
     {
       "name": "Cex.io",

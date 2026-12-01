@@ -5,6 +5,8 @@
          t  the title, shown in the results
          x  more text to search in, shown under the title (optional)
          k  more words to search in, not shown (optional)
+         d  the same, but only searched on computers: for what a page only
+            shows there (optional)
          s  the name of the page the item is listed on (optional)
          u  where the result leads
          e  true when that is another site */ -}}
@@ -28,7 +30,17 @@
 {{- $sub := .Params.sub | default "" }}
 {{- with .Params.subKey }}{{ $sub = partial "t.html" . | plainify }}{{ end }}
 {{- if not $sub }}{{ $sub = .Plain | truncate 300 }}{{ end }}
-{{- $entries = $entries | append (dict "t" $title "x" $sub "k" (index $navNames (printf "%s/" .Path) | default "" | strings.TrimSpace) "u" $url) }}
+{{- /* Hidden words: the page's names in the navigation, and the texts its
+       front matter lists under "search" and "searchDesktop". */}}
+{{- $words := index $navNames (printf "%s/" .Path) | default "" }}
+{{- range .Params.search }}{{ $words = printf "%s %s" $words (partial "t.html" . | plainify | htmlUnescape) }}{{ end }}
+{{- $entry := dict "t" $title "x" $sub "k" (strings.TrimSpace $words) "u" $url }}
+{{- with .Params.searchDesktop }}
+{{- $words := slice }}
+{{- range . }}{{ $words = $words | append (partial "t.html" . | plainify | htmlUnescape) }}{{ end }}
+{{- $entry = merge $entry (dict "d" (delimit $words " ")) }}
+{{- end }}
+{{- $entries = $entries | append $entry }}
 
 {{- /* The links listed on the page, in groups or as one list. */}}
 {{- with .Params.data }}
@@ -47,8 +59,8 @@
 {{- end }}
 
 {{- if eq .Layout "exchanges" }}
-{{- range slice "Kraken" "Coinbase" }}
-{{- $entries = $entries | append (dict "t" . "s" $title "u" $url) }}
+{{- range hugo.Data.exchanges.recommended }}
+{{- $entries = $entries | append (dict "t" .name "s" $title "u" $url) }}
 {{- end }}
 {{- range hugo.Data.exchanges.exchanges }}
 {{- $entries = $entries | append (dict "t" .name "s" $title "u" $url) }}
@@ -69,6 +81,17 @@
 {{- with .date }}{{ $date = printf "%s." . }}{{ end }}
 {{- $text := printf "%s %s %s" $date (.summary | default "") (.body | default "" | plainify | htmlUnescape) }}
 {{- $entries = $entries | append (dict "t" .title "x" (strings.TrimSpace $text) "s" $title "u" (printf "%s#%s" $url (.title | anchorize))) }}
+{{- end }}
+{{- end }}
+
+{{- /* Each section of a page written as HTML: its heading and the start of
+       its text. A heading without an id is skipped. */}}
+{{- if eq .Layout "prose" }}
+{{- range after 1 (split (replaceRE `<h[234]` "\n@@heading@@<h" .Content) "\n@@heading@@") }}
+{{- with findRESubmatch `(?s)^<h[^>]*\sid="([^"]+)"[^>]*>(.*?)</h[234]>(.*)$` . 1 }}
+{{- $item := index . 0 }}
+{{- $entries = $entries | append (dict "t" (index $item 2 | plainify | htmlUnescape | strings.TrimSpace) "x" (replaceRE `\s+` " " (index $item 3 | plainify) | strings.TrimSpace | truncate 300 | htmlUnescape) "s" $title "u" (printf "%s#%s" $url (index $item 1))) }}
+{{- end }}
 {{- end }}
 {{- end }}
 

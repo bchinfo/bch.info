@@ -57,7 +57,7 @@ The news posts are in `data/news.json`, one entry per post with its `date`, `tex
 
 ##### Search
 
-The search box (the magnifier in the header, `/` or `Ctrl+K`) runs in the browser. When the site is built, `layouts/home.searchindex.json` writes one index per language (for example `/en/search.json`) from the pages and the lists in `/data/`, so new pages and new entries become searchable without any extra step. The matching is done by [Fuse.js](https://www.fusejs.io/), kept in `/assets/js/vendor/`.
+The search box (the magnifier in the header, `/` or `Ctrl+K`) runs in the browser. When the site is built, `layouts/home.searchindex.json` writes one index per language (for example `/en/search.json`) from the pages and the lists in `/data/`, so new pages and new entries become searchable without any extra step. A page can list more of its texts for the search to look in, as keys in `/lang/`, under `search` in its front matter (`searchDesktop` for what it only shows on computers). The matching is done by [Fuse.js](https://www.fusejs.io/), kept in `/assets/js/vendor/`.
 
 ##### Formatting
 
