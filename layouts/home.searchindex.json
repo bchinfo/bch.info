@@ -65,7 +65,9 @@
 
 {{- if eq .Layout "upgrade-history" }}
 {{- range hugo.Data.upgrade_history }}
-{{- $text := printf "%s. %s %s" .date (.summary | default "") (.body | default "" | plainify | htmlUnescape) }}
+{{- $date := "" }}
+{{- with .date }}{{ $date = printf "%s." . }}{{ end }}
+{{- $text := printf "%s %s %s" $date (.summary | default "") (.body | default "" | plainify | htmlUnescape) }}
 {{- $entries = $entries | append (dict "t" .title "x" (strings.TrimSpace $text) "s" $title "u" (printf "%s#%s" $url (.title | anchorize))) }}
 {{- end }}
 {{- end }}

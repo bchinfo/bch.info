@@ -1,15 +1,25 @@
 # The upgrade history page, newest first. Add a new upgrade at the top.
 #
-#   date     as shown on the page
+#   date     as shown on the page (optional)
 #   title
 #   icon     the name of a drawing in upgrade_icons.yaml
-#   kind     consensus (a change to the consensus rules) or standardness (a change to which
-#            transactions nodes relay by default)
+#   kind     what the entry changed (optional). At the level of the consensus rules:
+#              consensus     a change to the consensus rules
+#              rollback      blocks were taken back out of the chain
+#              finalization  blocks were made final
+#            At the level of what nodes relay by default:
+#              standardness  a change to which transactions are standard
+#              relay         another change to the relay rules
 #   summary  one line, always visible (optional)
-#   links    extra links shown under the title (optional)
+#   links    extra links shown under the title (optional). A link to a file of this site has
+#            "static: true"
 #   body     the long description, as HTML. It is hidden behind a "Details" button unless it is
 #            shorter than about 160 characters (optional)
-#   split    true for the entry where Bitcoin Cash split from BTC; it is shown as a highlighted band
+#   big      true for an entry shown as large as the split
+#   split    true for the entry where Bitcoin Cash split from BTC; it is shown as a highlighted
+#            band, and the entries under it are the history shared with BTC (orange)
+#   chips    true for the entry where the CHIP process started; it is shown as a smaller band, and
+#            the entries between it and the split are in the older, yellower green
 #
 # Text adapted from https://minisatoshi.cash/upgrade-history
 - date: '2026-05-15'
@@ -34,7 +44,7 @@
     and cryptographic computations, including zero-knowledge proof verification, homomorphic encryption, post-quantum
     cryptography, and more.</p>
 - date: '2025-05-15'
-  title: VMLA
+  title: Velma
   icon: gauge
   kind: consensus
   summary: Targeted Virtual Machine Limits + BigInts
@@ -53,7 +63,7 @@
     native math operations, this proposal would significantly reduce transaction sizes, block space usage, and node
     CPU utilization vs. existing emulated-math solutions.</p></li>'
 - date: '2024-05-15'
-  title: ABLA
+  title: Jessica
   icon: expand
   kind: consensus
   summary: Adaptive Blocksize Limit Algorithm
@@ -87,7 +97,7 @@
     private key attesting to the signing serialization of a transaction</li><li>Data signatures: a commitment made
     by a private key attesting to the hash of an arbitrary message (introduced in 2018 by OP_CHECKDATASIG)'
 - date: '2022-05-15'
-  title: U8
+  title: Introspection
   icon: chip
   kind: consensus
   summary: Addition of Introspection Op-codes | Bigger Integers & OP_MUL Re-enabling
@@ -109,7 +119,7 @@
     relevant to worst-case transaction validation performance.</p><p>This upgrade expands the integer range allowed
     in BCH contracts (from 32-bit to 64-bit numbers) and re-enables the multiplication opcode.</p>'
 - date: '2021-05-15'
-  title: BigBlockIfTrue
+  title: Lifting Relay Limits
   icon: chain
   kind: standardness
   summary: Enabling Transactions with Multiple OP_RETURNs | Removal of Unconfirmed Transaction Chain Limit
@@ -125,6 +135,9 @@
     This situation, when encountered, can be extremely diﬃcult to remedy with today’s available tools and simultaneously
     creates an unnecessary amount of complexity when being accounted for by network and applications developers.</p><p>The
     limit is now removed.</p>
+- title: Start of CHIPs consensus building, scheduled yearly upgrades
+  icon: calendar
+  chips: true
 - date: '2020-11-15'
   title: Axion
   icon: atom
@@ -190,23 +203,6 @@
     better parallelization which enables far better scaling with technology. An additional benefit of faster block
     propagation and validation is the mitigation of selfish mining (where miners that find the first block have
     an advantage over others for the time it takes their nodes to receive and validate the recently found block).</p>
-- date: '2018-09-17'
-  title: CVE-2018-17144 Inflation Bug
-  icon: bug
-  kind: consensus
-  body: <p>CVE-2018-17144 was a bug that could have allowed an attacker to spend the same Bitcoin more than once.</p><p>An
-    optimization included in Bitcoin Core 0.14.0 skipped a check on newly-received blocks that was thought to be
-    redundant, making the node willing to partly process blocks that tried to spend the same input more than once.
-    This would trigger some code meant to catch unexpected node operation and cause the node to deliberately crash.
-    This allowed a denial-of-service attack that could be exploited by miners.</p><p>The code meant to catch unexpected
-    operation (an assert) was rewritten for Bitcoin Core 0.15.0, unintentionally allowing the node to continue operation
-    in the case of duplication inputs. This allowed a miner to spend the same BTC more than once. These changes
-    were ported to Bitcoin Cash as well.</p><p>The vulnerability was discovered and disclosed by Bitcoin Cash developer
-    Awemany on September 17th, 2018. Patches were available within hours, and a binary release for the current release
-    branch within 36 hours. After several developers reviewing the patch were able to reverse engineer the bug and
-    discover the inflation risk, a full disclosure was made by Bitcoin Core developers on September 20th, 2018.</p><p>The
-    bug was never exploited on the Bitcoin Core nor Bitcoin Cash mainnet and an overwhelming majority of full nodes
-    subsequently updated to unaﬀected versions of Bitcoin Core / Bitcoin Cash.
 - date: '2018-05-15'
   title: Monolith
   icon: monolith
@@ -236,7 +232,7 @@
 - date: '2016-02-23'
   title: Addition of Opt-In Replace-By-Fee (”RBF”)
   icon: replace
-  kind: consensus
+  kind: relay
 - date: '2015-12-14'
   title: OP_CHECKLOCKTIMEVERIFY
   icon: clock
@@ -252,44 +248,29 @@
 - date: '2013-03-11'
   title: Unexpected Hard Fork/Chain Split
   icon: warning
-  kind: standardness
+  kind: rollback
   body: <p>A block that had a larger number of total transaction inputs than previously seen was mined and broadcasted.
     Bitcoin 0.8 nodes were able to handle this, but some pre-0.8 Bitcoin nodes rejected it, causing an unexpected
     fork of the blockchain. The issue stemmed from differences between BerkeleyDB and LevelDB. Miners switched back
     to the older version to resolve the fork and 0.8.1 was released with new limits to prevent this from reoccuring.</p>
-- date: '2013-02-19'
-  title: Migration from BerkeleyDB to LevelDB
-  icon: database
-  kind: standardness
-  body: <p>Ultraprune is implemented, separating the UTXO set from the blockchain database.</p>
 - date: '2012-09-17'
-  title: BIP 22, 34 & 35
+  title: Enforce Block Uniqueness
   icon: list
   kind: consensus
-  body: '<p>BIP 22: Defines "getblocktemplate" to replace "getwork" enabling miners to have more control over transactions
-    included in a block.</p><p>BIP 34: New rule requiring block height to be included in the coinbase transaction
-    of each block allowing each block to be uniquely identified, also addressing potential issues with duplicate
-    coinbase transactions.</p><p>BIP 35: New "mempool" RPC command allowing users to query the mempool of unconfirmed
-    transactions enhancing communication between nodes and clients, particularly useful for wallets or block explorers
-    requiring real-time data.</p>'
+  body: '<p>BIP 34: New rule requiring block height to be included in the coinbase transaction of each block allowing
+    each block to be uniquely identified, also addressing potential issues with duplicate coinbase transactions.</p>'
 - date: '2012-04-01'
   title: Pay-to-Script-Hash
   icon: hash
   kind: consensus
-- date: '2012-03-30'
-  title: Security and DoS Fixes
-  icon: shield
-  kind: consensus
-  body: <p>Implementation of BIP 30 (a security fix for an attack involving duplicate coinbase transactions) and
-    fixes for memory related denial-of-serivice attacks.</p>
 - date: '2012-03-15'
-  title: Disallow Transactions with Same TXID
+  title: Disallow Duplicate Transactions
   icon: duplicate
   kind: consensus
-- date: '2010-12-12'
-  title: Addition of DoS limits & Removal of Alert System
-  icon: bell-off
-  kind: consensus
+- date: '2010-12-08'
+  title: Standardness Checks
+  icon: shield
+  kind: standardness
 - date: '2010-10-12'
   title: 1MB Block Size Limit
   icon: cap
@@ -301,14 +282,6 @@
     The 1MB hard limit was always a temporary denial-of-service prevention measure.</p></blockquote><figcaption>Gavin
     Andresen</figcaption></figure><figure><blockquote><p>It can be phased in, like:<br>if (blocknumber > 115000)<br>maxblocksize
     = largerlimit</p></blockquote><figcaption>Satoshi Nakamoto</figcaption></figure>
-- date: '2010-07-17'
-  title: Addition of Alert System
-  icon: bell
-  kind: consensus
-  body: <figure><blockquote><p>I've been working on writing the alert system. Alerts are broadcast through the network
-    and apply to a range of version numbers. Alert messages are signed with a private key that only I have.<br>Getting
-    surprised by some temporary down time when your node would otherwise be at risk is better than getting surprised
-    by a thief draining all your inventory.</p></blockquote><figcaption>Satoshi Nakamoto</figcaption></figure>
 - date: '2010-08-15'
   title: Value Overflow Incident
   icon: bug
@@ -319,26 +292,28 @@
   title: Separation of Evaluation of scriptSig and scriptPubKey
   icon: layers
   kind: consensus
+  body: <p>Fixes a critical bug allowing arbitrary spending of coins</p>
 - date: '2010-07-31'
   title: Addition of OP_NOP Functions
   icon: noop
   kind: consensus
+- date: '2010-07-28'
+  title: Remove Old Style OP_RETURN
+  icon: return-off
+  kind: consensus
+  body: <p>Fixes a critical bug allowing arbitrary spending of coins</p>
 - date: '2010-07-25'
   title: Software Follows Most PoW
   icon: work
   kind: consensus
-  body: <p>Previously Bitcoin software followed the longest chain.</p>
+  body: <p>Previously Bitcoin software followed the chain with most blocks.</p>
 - date: '2010-07-17'
   title: Addition of Checkpoints
   icon: pin
-  kind: consensus
+  kind: finalization
   body: <figure><blockquote><p>I'll probably put a checkpoint in each version from now on.  Once the software has
     settled what the widely accepted block chain is, there's no point in leaving open the unwanted non-zero possibility
     of revision months later.</p></blockquote><figcaption>Satoshi Nakamoto</figcaption></figure>
-- date: '2010-07-15'
-  title: Miscellaneous Bug Fixes
-  icon: wrench
-  kind: consensus
 - date: '2009-10-28'
   title: Addition of nLockTime Enforcement
   icon: lock
@@ -347,13 +322,15 @@
   title: Bitcoin Released
   icon: genesis
   kind: consensus
+  big: true
   body: <figure><blockquote><p>The Times 03/Jan/2009 Chancellor on the brink of the second bailout for banks.</p></blockquote><figcaption>Satoshi
     Nakamoto's message in the Genesis Block.</figcaption></figure>
 - date: '2008-10-31'
   title: Bitcoin Whitepaper Published
   icon: document
-  kind: consensus
+  big: true
   links:
   - name: Read the Whitepaper
-    url: https://bitcoincash.org/bitcoin.pdf
+    url: /bitcoin.pdf
+    static: true
   body: '<p>Bitcoin: A Peer-to-Peer Electronic Cash System</p>'

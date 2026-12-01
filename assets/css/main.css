@@ -26,6 +26,7 @@
   --green-ink: #04140e;
   --green-hover: #3fe0ae;
   --orange-text: #f9a84d;
+  --lime-text: #a9d977;
   --wordmark-from: #b4f7e2;
   --era-tint: 6%;
 
@@ -73,6 +74,7 @@
     --green-text: #077a5a;
     --green-hover: #2fd3a3;
     --orange-text: #a35700;
+  --lime-text: #456f17;
     --wordmark-from: #077a5a;
     --era-tint: 7%;
 
@@ -111,6 +113,7 @@
   --green-text: #077a5a;
   --green-hover: #2fd3a3;
   --orange-text: #a35700;
+  --lime-text: #456f17;
   --wordmark-from: #077a5a;
   --era-tint: 7%;
 
@@ -2417,22 +2420,25 @@ td:last-child {
 }
 
 /* Each entry has an icon in a small tile. Tiles take the colour of their era:
-   green for Bitcoin Cash's own history, orange for the history shared with
-   BTC before the 2017 split. A consensus change has a solid outline, a
-   standardness change a dashed one. */
+   green for Bitcoin Cash's upgrades since the CHIP process started, the older
+   yellower green for its upgrades before that, orange for the history shared
+   with BTC before the 2017 split. A change to the consensus rules has a solid
+   outline, a change to what nodes relay a dashed one, an entry of no kind
+   none. */
 
 .legend,
 .up-row--post {
   --era: var(--green);
-  --era-mid: var(--green-mid);
-  --era-deep: var(--green-deep);
   --era-text: var(--green-text);
+}
+
+.up-row--early {
+  --era: #8dc351;
+  --era-text: var(--lime-text);
 }
 
 .up-row--pre {
   --era: #f7931a;
-  --era-mid: #d97f12;
-  --era-deep: #b3660a;
   --era-text: var(--orange-text);
 }
 
@@ -2440,6 +2446,7 @@ td:last-child {
    history read as different from a distance. */
 
 .up-row--pre,
+.up-row--early,
 .up-row--post {
   background: color-mix(in srgb, var(--era) var(--era-tint), var(--bg));
 }
@@ -2467,6 +2474,10 @@ td:last-child {
 .up-icon--standardness {
   border-style: dashed;
   background: var(--bg);
+}
+
+.up-icon--none {
+  border-color: transparent;
 }
 
 .up-icon--small {
@@ -2544,44 +2555,88 @@ td:last-child {
   font-size: 15px;
 }
 
-/* The entry where Bitcoin Cash split from BTC. */
+/* The large entries: the split from BTC, and the two that start the list. */
 
-.up-row--split {
+.up-row--big {
   align-items: center;
   padding-top: 34px;
   padding-bottom: 34px;
   border-top: 1px solid var(--line-strong);
   border-bottom: 1px solid var(--line-strong);
-  background: color-mix(in srgb, var(--green) calc(var(--era-tint) * 2.4), var(--bg));
+  background: color-mix(in srgb, var(--era) calc(var(--era-tint) * 2.4), var(--bg));
 }
 
-.up-row--split + .up-row {
+.up-row--big + .up-row {
   border-top: 0;
 }
 
-.up-row--split .up-main {
+.up-row--big:last-child {
+  border-bottom: 0;
+}
+
+.up-row--big .up-main {
   gap: 10px;
 }
 
-.up-row--split h2 {
+.up-row--big h2 {
   font-weight: 600;
   font-size: clamp(26px, 3vw, 38px);
   letter-spacing: -0.04em;
   line-height: 1.1;
 }
 
-.up-row--split .up-date {
+.up-row--big .up-date {
   padding-top: 0;
-  color: var(--green-text);
+  color: var(--era-text);
 }
 
-.up-row--split .up-mark {
+.up-row--big .up-tag {
+  padding-top: 0;
+}
+
+.up-row--big .up-mark {
   align-self: center;
 }
 
-.up-row--split .up-mark::before {
+.up-row--big .up-mark::before {
   top: -80px;
   bottom: -80px;
+}
+
+.up-row--big:last-child .up-mark::before {
+  bottom: 50%;
+  height: auto;
+}
+
+/* The start of the CHIP process: between a large entry and a plain one. */
+
+.up-row--mid {
+  align-items: center;
+  padding-top: 28px;
+  padding-bottom: 28px;
+  border-top: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+  background: color-mix(in srgb, var(--era) calc(var(--era-tint) * 1.7), var(--bg));
+}
+
+.up-row--mid + .up-row {
+  border-top: 0;
+}
+
+.up-row--mid h2 {
+  font-weight: 600;
+  font-size: clamp(22px, 2.2vw, 28px);
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.up-row--mid .up-mark {
+  align-self: center;
+}
+
+.up-row--mid .up-mark::before {
+  top: -60px;
+  bottom: -60px;
 }
 
 .up-logo svg {
