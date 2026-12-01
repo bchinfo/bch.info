@@ -51,7 +51,7 @@
 					{{- if .cashtokens }}<span class="wallet-row__tokens">CashTokens</span>{{ end }}
 					{{- range $devices }}
 						{{- if in $wallet.devices . }}
-							<span class="wallet-row__device" title="{{ partial "t.html" (printf "wallets.%s.title" .) }}">{{ partial "device-icon.html" . }}<span class="visually-hidden">{{ partial "t.html" (printf "wallets.%s.title" .) }}</span>{{ with index ($wallet.notes | default dict) . }}<small>{{ partial "name.html" . }}</small>{{ end }}</span>
+							<span class="wallet-row__device" data-tip="{{ partial "t.html" (printf "wallets.%s.title" .) }}">{{ partial "device-icon.html" . }}<span class="visually-hidden">{{ partial "t.html" (printf "wallets.%s.title" .) }}</span>{{ with index ($wallet.notes | default dict) . }}<small>{{ partial "name.html" . }}</small>{{ end }}</span>
 						{{- end }}
 					{{- end }}
 				</span>

@@ -366,6 +366,51 @@ svg {
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
 }
 
+/* The menus fade and move a few pixels into place when they open, and fade
+   out when they close (closing only where the browser can animate it). Only
+   opacity and transform change, so the page is not laid out again. */
+
+@media (prefers-reduced-motion: no-preference) {
+  .nav-group[open] > .nav-menu,
+  .menu-toggle[open] > .menu-panel {
+    animation: menu-in 0.14s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .lang-picker--up[open] > .nav-menu {
+    animation-name: menu-in-up;
+  }
+
+  .nav-group::details-content,
+  .menu-toggle::details-content {
+    opacity: 0;
+    pointer-events: none;
+    transition:
+      opacity 0.1s ease-in,
+      content-visibility 0.1s allow-discrete;
+  }
+
+  .nav-group[open]::details-content,
+  .menu-toggle[open]::details-content {
+    opacity: 1;
+    pointer-events: auto;
+    transition: none;
+  }
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes menu-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
 .nav-menu a {
   padding: 9px 18px;
   color: var(--muted);
@@ -2582,6 +2627,37 @@ td:last-child {
 
 .wallet-row__device small {
   font-size: 13px;
+}
+
+/* A small label above an element while the pointer is on it. The element has
+   the text in "data-tip". Only where there is a pointer to hover with. */
+
+@media (hover: hover) {
+  [data-tip] {
+    position: relative;
+  }
+
+  [data-tip]:hover::after {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    z-index: 5;
+    transform: translateX(-50%);
+    padding: 6px 10px;
+    border: 1px solid var(--outline);
+    border-radius: 6px;
+    background: var(--bg);
+    box-shadow: 0 6px 18px rgb(0 0 0 / 0.25);
+    font-family: var(--sans, inherit);
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.3;
+    color: var(--fg);
+    white-space: nowrap;
+    pointer-events: none;
+  }
 }
 
 .wallet-row__tokens {
