@@ -1,70 +1,79 @@
-# Wallets, shown on the wallets page.
-# "title" and "sub" are keys in lang/<language>/wallets.yaml.
-- title: wallets.mobile.title
-  sub: wallets.mobile.sub
-  items:
-  - name: Electron Cash
-    url: https://electroncash.org
-  - name: Paytaca
-    url: https://paytaca.com
-  - name: Selene Wallet
-    url: https://selene.cash/
-  - name: Bitcoin.com Wallet
-    url: https://wallet.bitcoin.com
-  - name: BitPay
-    url: https://bitpay.com/wallet
-  - name: Edge
-    url: https://edge.app
-  - name: Melis
-    url: https://melis.io
-  - name: Stack Wallet
-    url: https://stackwallet.com/
-  - name: Coin Wallet
-    url: https://coin.space/
-  - name: Cake Wallet
-    url: https://cakewallet.com/
-  - name: Gem Wallet
-    url: https://gemwallet.com/
-- title: wallets.desktop.title
-  sub: wallets.desktop.sub
-  items:
-  - name: Electron Cash
-    url: https://electroncash.org
-  - name: Paytaca
-    url: https://chromewebstore.google.com/detail/paytaca/pakphhpnneopheifihmjcjnbdbhaaiaa
-    note: Chrome only
-  - name: Cashonize
-    url: https://about.cashonize.com/
-  - name: Melis
-    url: https://melis.io
-  - name: Coin Wallet
-    url: https://coin.space/
-  - name: Cake Wallet
-    url: https://cakewallet.com/
-- title: wallets.hardware.title
-  sub: wallets.hardware.sub
-  items:
-  - name: KeepKey
-    url: https://keepkey.com/
-  - name: Ledger
-    url: https://www.ledger.com
-  - name: Satochip
-    url: https://satochip.io
-  - name: Trezor
-    url: https://trezor.io
-- title: wallets.paper.title
-  sub: wallets.paper.sub
-  items:
-  - name: Bitcoin.com Paper Wallets
-    url: https://paperwallet.bitcoin.com/
-  - name: Cashaddress.org
-    url: https://cashaddress.org/
-- title: wallets.browser.title
-  sub: wallets.browser.sub
-  items:
-  - name: Cashonize
-    url: https://cashonize.com/
-  - name: Melis
-    url: https://wallet.melis.io/
-  - name: Coin Wallet
-    url: https://coin.space/
+# Wallets, shown on the wallets page in this order.
+#
+#   name
+#   url         the wallet's site
+#   devices     where the wallet runs: mobile, desktop, browser, hardware, paper.
+#               Each has a title and a line of text in lang/<language>/wallets.yaml.
+#   cashtokens  true when the wallet can hold and send CashTokens (optional)
+#   links       the wallet's address for one device, when it differs from "url";
+#               the page uses it when it is filtered on that device (optional)
+#   notes       a few words shown beside a device (optional)
+- name: Electron Cash
+  url: https://electroncash.org
+  devices: [mobile, desktop]
+  cashtokens: true
+- name: Paytaca
+  url: https://paytaca.com
+  devices: [mobile, desktop]
+  cashtokens: true
+  links:
+    desktop: https://chromewebstore.google.com/detail/paytaca/pakphhpnneopheifihmjcjnbdbhaaiaa
+  notes:
+    desktop: Chrome only
+- name: Selene Wallet
+  url: https://selene.cash/
+  devices: [mobile]
+  cashtokens: true
+- name: Bitcoin.com Wallet
+  url: https://wallet.bitcoin.com
+  devices: [mobile]
+- name: BitPay
+  url: https://bitpay.com/wallet
+  devices: [mobile]
+- name: Edge
+  url: https://edge.app
+  devices: [mobile]
+- name: Melis
+  url: https://melis.io
+  devices: [mobile, desktop, browser]
+  links:
+    browser: https://wallet.melis.io/
+- name: Stack Wallet
+  url: https://stackwallet.com/
+  devices: [mobile]
+- name: Coin Wallet
+  url: https://coin.space/
+  devices: [mobile, desktop, browser]
+- name: Cake Wallet
+  url: https://cakewallet.com/
+  devices: [mobile, desktop]
+- name: Gem Wallet
+  url: https://gemwallet.com/
+  devices: [mobile]
+- name: Cashonize
+  url: https://cashonize.com/
+  devices: [desktop, browser]
+  cashtokens: true
+  links:
+    desktop: https://about.cashonize.com/
+- name: KeepKey
+  url: https://keepkey.com/
+  devices: [hardware]
+- name: Ledger
+  url: https://www.ledger.com
+  devices: [hardware]
+- name: Satochip
+  url: https://satochip.io
+  devices: [hardware]
+  cashtokens: true
+  notes:
+    hardware: with Electron Cash
+- name: Trezor
+  url: https://trezor.io
+  devices: [hardware]
+- name: Bitcoin.com Paper Wallets
+  url: https://paperwallet.bitcoin.com/
+  devices: [paper]
+- name: Cashaddress.org
+  url: https://cashaddress.org/
+  devices: [paper]

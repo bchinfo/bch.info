@@ -58,6 +58,16 @@
 {{- end }}
 {{- end }}
 
+{{- /* Each wallet, with the kinds of device it runs on. */}}
+{{- if eq .Layout "wallets" }}
+{{- range hugo.Data.wallets }}
+{{- $kinds := slice }}
+{{- range .devices }}{{ $kinds = $kinds | append (partial "t.html" (printf "wallets.%s.title" .)) }}{{ end }}
+{{- if .cashtokens }}{{ $kinds = $kinds | append "CashTokens" }}{{ end }}
+{{- $entries = $entries | append (dict "t" .name "x" (delimit $kinds ", ") "s" $title "u" $url) }}
+{{- end }}
+{{- end }}
+
 {{- if eq .Layout "exchanges" }}
 {{- range hugo.Data.exchanges.recommended }}
 {{- $entries = $entries | append (dict "t" .name "s" $title "u" $url) }}

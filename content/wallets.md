@@ -1,7 +1,6 @@
 ---
-layout: groups
+layout: wallets
 titleKey: wallets.title
 subKey: wallets.sub
-data: wallets
 noteKey: footer.third-party-note
 ---

@@ -1,0 +1,57 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+{{- $devices := slice "mobile" "desktop" "browser" "hardware" "paper" }}
+{{- $wallets := hugo.Data.wallets }}
+<section class="section wallets">
+	{{- /* The filters only work with scripts (assets/js/wallets.js), which show
+       them. Without scripts, the page lists every wallet. */}}
+	<form class="wallets__filters" id="wallet-filters" hidden>
+		<fieldset>
+			<legend class="label">{{ partial "t.html" "wallets.device" }}</legend>
+			<label class="opt">
+				<input type="radio" name="device" value="" checked>
+				<span class="opt__text"><b>{{ partial "t.html" "wallets.all" }}</b></span>
+			</label>
+			{{- range $devices }}
+				<label class="opt">
+					<input type="radio" name="device" value="{{ . }}">
+					{{ partial "device-icon.html" . }}
+					<span class="opt__text"><b>{{ partial "t.html" (printf "wallets.%s.title" .) }}</b><small>{{ partial "t.html" (printf "wallets.%s.sub" .) }}</small></span>
+				</label>
+			{{- end }}
+		</fieldset>
+		<fieldset>
+			<legend class="label">CashTokens</legend>
+			<label class="opt opt--switch">
+				<input type="checkbox" name="cashtokens">
+				<span class="opt__text"><b>{{ partial "t.html" "wallets.cashtokens" }}</b></span>
+				<span class="switch" aria-hidden="true"></span>
+			</label>
+		</fieldset>
+	</form>
+	<div class="wallets__list" id="wallet-list">
+		<p class="wallets__count label">{{ partial "t.html" "wallets.title" }} <b id="wallet-count">{{ len $wallets }}</b> / {{ len $wallets }}</p>
+		{{- range $wallets }}
+			{{- $wallet := . }}
+			<a class="wallet-row" href="{{ .url }}" target="_blank" rel="noopener" data-url="{{ .url }}" data-devices="{{ delimit .devices " " }}" {{- range $device, $url := .links }} data-url-{{ $device }}="{{ $url }}"{{ end }}{{ if .cashtokens }} data-cashtokens{{ end }}>
+				<span class="wallet-row__name">{{ .name }}</span>
+				<span class="wallet-row__tags">
+					{{- if .cashtokens }}<span class="wallet-row__tokens">CashTokens</span>{{ end }}
+					{{- range $devices }}
+						{{- if in $wallet.devices . }}
+							<span class="wallet-row__device" title="{{ partial "t.html" (printf "wallets.%s.title" .) }}">{{ partial "device-icon.html" . }}<span class="visually-hidden">{{ partial "t.html" (printf "wallets.%s.title" .) }}</span>{{ with index ($wallet.notes | default dict) . }}<small>{{ . }}</small>{{ end }}</span>
+						{{- end }}
+					{{- end }}
+				</span>
+				<span class="wallet-row__go" aria-hidden="true">→</span>
+			</a>
+		{{- end }}
+		<div class="wallets__empty" id="wallet-empty" hidden>
+			<p>{{ partial "t.html" "wallets.none" }}</p>
+			<button class="btn btn--outline btn--small" type="reset" form="wallet-filters">{{ partial "t.html" "wallets.clear" }}</button>
+		</div>
+	</div>
+</section>
+{{ end }}
+
+{{ define "scripts" }}{{ partial "script.html" "js/wallets.js" }}{{ end }}
