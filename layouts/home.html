@@ -71,21 +71,10 @@
 {{- end }}
 
 <div class="hatch" aria-hidden="true"></div>
-<section class="section mission">
-	<div class="mission__text">
-		<span class="label"><b>02</b> / {{ site.Title }}</span>
-		<p class="lead">{{ partial "t.html" "index.desc" }}</p>
-	</div>
-	<div class="mission__art" aria-hidden="true">
-		{{ partial "chain.html" . }}
-	</div>
-</section>
-
-<div class="hatch" aria-hidden="true"></div>
 <section class="section" id="get-started">
 	<div class="section__head section__head--start">
 		<div class="section__title">
-			<span class="label"><b>03</b></span>
+			<span class="label"><b>02</b></span>
 			<h2>{{ partial "t.html" "index.get-started" }}</h2>
 		</div>
 		<svg class="stairs" aria-hidden="true" viewBox="20.4 12.5 243.6 145">
@@ -114,10 +103,9 @@
 			{{- end }}
 		</div>
 	</div>
-	<div class="start-links">
-		<span class="label">{{ partial "t.html" "index.more" }}</span>
+	<div class="link-cells">
 		{{- range $start.more }}
-			<a href="{{ partial "nav-href.html" . }}">{{ .name }}</a>
+			<a href="{{ partial "nav-href.html" . }}"><span>{{ .name }}</span><span aria-hidden="true">→</span></a>
 		{{- end }}
 	</div>
 </section>
@@ -129,11 +117,11 @@
 	<section class="section" id="developers">
 		<div class="section__head">
 			<div class="section__title">
-				<span class="label"><b>04</b> / {{ .heading }}</span>
+				<span class="label"><b>03</b> / {{ .heading }}</span>
 				<h2>{{ partial "t.html" "index.get-started-dev" }}</h2>
 			</div>
 		</div>
-		<div class="dev-cells">
+		<div class="link-cells">
 			{{- range .items }}
 				{{- if .url }}
 					<a href="{{ partial "nav-href.html" . }}"><span>{{ .name }}</span><span aria-hidden="true">→</span></a>
@@ -147,19 +135,12 @@
 <section class="section" id="nodes">
 	<div class="section__head">
 		<div class="section__title">
-			<span class="label"><b>05</b> / {{ partial "t.html" "nodes.title" }}</span>
+			<span class="label"><b>04</b> / {{ partial "t.html" "nodes.title" }}</span>
 			<h2>{{ partial "t.html" "nodes.sub" }}</h2>
 		</div>
 		<div class="btn-row">
 			<a class="btn btn--outline btn--small" href="{{ "nodes/" | relLangURL }}">{{ partial "t.html" "index.run" }} →</a>
 		</div>
 	</div>
-	{{- range partialCached "releases.html" . }}
-		<a class="news-row" href="{{ .url }}">
-			<time class="news-row__date" datetime="{{ .date.Format "2006-01-02" }}">{{ .date | time.Format ":date_medium" }}</time>
-			<span class="news-row__title">{{ .name }} {{ .version }}</span>
-			<span class="news-row__tag" aria-hidden="true">→</span>
-		</a>
-	{{- end }}
 </section>
 {{ end }}

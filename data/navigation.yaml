@@ -71,7 +71,7 @@
   - name: Whitepaper
     url: /bitcoin.pdf
     static: true
-  - name: Specifications
+  - name: Cashaddr specs
     url: /specifications/
   - name: News
     url: /news/

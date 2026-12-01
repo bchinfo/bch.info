@@ -1,7 +1,7 @@
 # The homepage's "Get started" section.
 #   cards  the large links of the "Get & Use" block. "subKey" is optional: the
 #          line of text under the name, as a key in lang/ ("<file>.<key>").
-#   more   the small links at the bottom.
+#   more   the smaller links under them.
 # The "Developers" section after it lists the "developers" group of
 # navigation.yaml.
 cards:
@@ -16,5 +16,3 @@ more:
     url: /explorers/
   - name: Community links
     url: /community/
-  - name: Nodes
-    url: /nodes/

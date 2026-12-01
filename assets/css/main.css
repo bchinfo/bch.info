@@ -1527,7 +1527,7 @@ a.box__row:hover {
 }
 
 /* One block for "Get & Use": its name once, then the large links side by
-   side, and the small links under them. */
+   side. */
 
 .start-use {
   display: flex;
@@ -1594,26 +1594,6 @@ a.box__row:hover {
   transform: translateX(4px);
 }
 
-.start-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 8px 26px;
-  padding: 22px var(--pad);
-  border-top: 1px solid var(--line);
-  font-size: 16px;
-}
-
-.start-links a {
-  color: var(--muted);
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.start-links a:hover {
-  color: var(--fg);
-}
-
 @media (max-width: 900px) {
   .start-use__items {
     grid-auto-flow: row;
@@ -1629,9 +1609,10 @@ a.box__row:hover {
   }
 }
 
-/* Developers: one short cell per link, in a row. */
+/* A row of short cells, one per link: the smaller links of "Get started" and
+   the developer links. */
 
-.dev-cells {
+.link-cells {
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: minmax(0, 1fr);
@@ -1640,7 +1621,7 @@ a.box__row:hover {
   background: var(--line);
 }
 
-.dev-cells a {
+.link-cells a {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1655,28 +1636,28 @@ a.box__row:hover {
   text-decoration: none;
 }
 
-.dev-cells a:first-child {
+.link-cells a:first-child {
   padding-left: var(--pad);
 }
 
-.dev-cells a:last-child {
+.link-cells a:last-child {
   padding-right: var(--pad);
 }
 
-.dev-cells a:hover {
+.link-cells a:hover {
   background: var(--hover);
 }
 
-.dev-cells a span:last-child {
+.link-cells a span:last-child {
   color: var(--green-text);
 }
 
 @media (max-width: 900px) {
-  .dev-cells {
+  .link-cells {
     grid-auto-flow: row;
   }
 
-  .dev-cells a {
+  .link-cells a {
     padding-right: var(--pad);
     padding-left: var(--pad);
   }

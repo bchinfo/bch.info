@@ -59,10 +59,6 @@ The news posts are in `data/news.json`, one entry per post with its `date`, `tex
 
 The search box (the magnifier in the header, `/` or `Ctrl+K`) runs in the browser. When the site is built, `layouts/home.searchindex.json` writes one index per language (for example `/en/search.json`) from the pages and the lists in `/data/`, so new pages and new entries become searchable without any extra step. The matching is done by [Fuse.js](https://www.fusejs.io/), kept in `/assets/js/vendor/`.
 
-##### Node releases
-
-The homepage lists the latest release of each node. They are read from the projects' release feeds when the site is built. The feeds are listed under `params.releases` in `hugo.toml`.
-
 ##### Formatting
 
 The templates in `/layouts/` are formatted with [gotmplfmt](https://github.com/gohugoio/gotmplfmt), the Hugo project's template formatter. Install it from its releases page, then run:

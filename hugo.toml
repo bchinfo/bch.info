@@ -44,22 +44,6 @@ disableKinds = ["taxonomy", "term"]
   github = "https://github.com/bchinfo/bch.info"
   image = "/img/thumbnail.png"
 
-# The latest release of each of these nodes is listed on the homepage.
-# The feeds are fetched when the site is built.
-[[params.releases]]
-  name = "Bitcoin Cash Node"
-  url = "https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node/-/releases.atom"
-[[params.releases]]
-  name = "Knuth"
-  url = "https://github.com/k-nuth/kth/releases.atom"
-[[params.releases]]
-  name = "BCHD"
-  url = "https://github.com/gcash/bchd/releases.atom"
-
-# Refetch feeds at most once an hour during local development.
-[caches.getresource]
-  maxAge = "1h"
-
 # The specifications and upgrade pages are written as HTML files in content/.
 [security]
   allowContent = ["! ^text/org$"]
