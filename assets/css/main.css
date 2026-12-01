@@ -2488,9 +2488,10 @@ td:last-child {
 }
 
 .wallet-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) auto auto;
   align-items: center;
-  gap: 12px 24px;
+  gap: 10px 20px;
   padding: 20px var(--pad);
   border-top: 1px solid var(--line);
   color: var(--fg);
@@ -2502,13 +2503,51 @@ td:last-child {
   color: var(--fg);
 }
 
-.wallet-row__name {
-  flex: 1;
+/* The wallet's logo on a light tile, or the first letter of its name. */
+
+.wallet-row__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--mono);
+  font-size: 18px;
+  color: var(--dim);
+}
+
+.wallet-row__logo:has(img) {
+  background: #f8fdff;
+}
+
+.wallet-row__logo img {
+  display: block;
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.wallet-row__text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
   min-width: 0;
+}
+
+.wallet-row__name {
   font-weight: 500;
   font-size: 20px;
   letter-spacing: -0.02em;
   line-height: 1.25;
+}
+
+.wallet-row__desc {
+  max-width: 520px;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--muted);
 }
 
 .wallet-row__tags {
@@ -2593,6 +2632,25 @@ td:last-child {
 
   .wallets__count {
     padding-top: 24px;
+  }
+
+  /* The devices move under the text. */
+
+  .wallet-row {
+    grid-template-columns: 48px minmax(0, 1fr) auto;
+    align-items: start;
+  }
+
+  .wallet-row__tags {
+    grid-row: 2;
+    grid-column: 2;
+    justify-content: flex-start;
+  }
+
+  .wallet-row__go {
+    grid-row: 1;
+    grid-column: 3;
+    align-self: center;
   }
 
   .wallet-row__name {

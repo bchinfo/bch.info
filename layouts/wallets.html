@@ -34,7 +34,19 @@
 		{{- range $wallets }}
 			{{- $wallet := . }}
 			<a class="wallet-row" href="{{ .url }}" target="_blank" rel="noopener" data-url="{{ .url }}" data-devices="{{ delimit .devices " " }}" {{- range $device, $url := .links }} data-url-{{ $device }}="{{ $url }}"{{ end }}{{ if .cashtokens }} data-cashtokens{{ end }}>
-				<span class="wallet-row__name">{{ .name }}</span>
+				<span class="wallet-row__logo">
+					{{- with .logo }}
+						<img src="{{ printf "img/wallets/%s" . | relURL }}" alt="" width="28" height="28" loading="lazy">
+					{{- else }}
+						<span aria-hidden="true">{{ substr .name 0 1 }}</span>
+					{{- end }}
+				</span>
+				<span class="wallet-row__text">
+					<span class="wallet-row__name">{{ .name }}</span>
+					{{- with .desc }}
+						<span class="wallet-row__desc">{{ . }}</span>
+					{{- end }}
+				</span>
 				<span class="wallet-row__tags">
 					{{- if .cashtokens }}<span class="wallet-row__tokens">CashTokens</span>{{ end }}
 					{{- range $devices }}

@@ -1,6 +1,9 @@
 # Wallets, shown on the wallets page in this order.
 #
 #   name
+#   desc        a sentence or two about the wallet
+#   logo        the file name of its logo in static/img/wallets/ (optional);
+#               without one, the page shows the first letter of the name
 #   url         the wallet's site
 #   devices     where the wallet runs: mobile, desktop, browser, hardware, paper.
 #               Each has a title and a line of text in lang/<language>/wallets.yaml.
@@ -9,10 +12,14 @@
 #               the page uses it when it is filtered on that device (optional)
 #   notes       a few words shown beside a device (optional)
 - name: Electron Cash
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: electron-cash.svg
   url: https://electroncash.org
   devices: [mobile, desktop]
   cashtokens: true
 - name: Paytaca
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: paytaca.png
   url: https://paytaca.com
   devices: [mobile, desktop]
   cashtokens: true
@@ -21,59 +28,90 @@
   notes:
     desktop: Chrome only
 - name: Selene Wallet
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: selene.svg
   url: https://selene.cash/
   devices: [mobile]
   cashtokens: true
 - name: Bitcoin.com Wallet
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: bitcoin-com.svg
   url: https://wallet.bitcoin.com
   devices: [mobile]
 - name: BitPay
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: bitpay.png
   url: https://bitpay.com/wallet
   devices: [mobile]
 - name: Edge
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: edge.png
   url: https://edge.app
   devices: [mobile]
 - name: Melis
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: melis.png
   url: https://melis.io
   devices: [mobile, desktop, browser]
   links:
     browser: https://wallet.melis.io/
 - name: Stack Wallet
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: stack-wallet.png
   url: https://stackwallet.com/
   devices: [mobile]
 - name: Coin Wallet
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: coin-wallet.svg
   url: https://coin.space/
   devices: [mobile, desktop, browser]
 - name: Cake Wallet
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: cake-wallet.png
   url: https://cakewallet.com/
   devices: [mobile, desktop]
 - name: Gem Wallet
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: gem-wallet.svg
   url: https://gemwallet.com/
   devices: [mobile]
 - name: Cashonize
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: cashonize.png
   url: https://cashonize.com/
   devices: [desktop, browser]
   cashtokens: true
   links:
     desktop: https://about.cashonize.com/
 - name: KeepKey
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: keepkey.png
   url: https://keepkey.com/
   devices: [hardware]
 - name: Ledger
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: ledger.png
   url: https://www.ledger.com
   devices: [hardware]
 - name: Satochip
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: satochip.png
   url: https://satochip.io
   devices: [hardware]
   cashtokens: true
   notes:
     hardware: with Electron Cash
 - name: Trezor
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: trezor.png
   url: https://trezor.io
   devices: [hardware]
 - name: Bitcoin.com Paper Wallets
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: bitcoin-com-paper.png
   url: https://paperwallet.bitcoin.com/
   devices: [paper]
 - name: Cashaddress.org
+  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
   url: https://cashaddress.org/
   devices: [paper]
