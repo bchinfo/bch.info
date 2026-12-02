@@ -63,6 +63,26 @@
 	</div>
 </section>
 
+{{- with site.GetPage "/news" }}
+	{{- with first 5 .Pages.ByDate.Reverse }}
+		<div class="hatch" aria-hidden="true"></div>
+		<section class="section" id="news">
+			<div class="section__head">
+				<div class="section__title">
+
+					<h2>{{ partial "t.html" "news.title" }}</h2>
+				</div>
+				<div class="btn-row">
+					<a class="btn btn--outline btn--small" href="{{ (site.GetPage "/news").RelPermalink }}">{{ partial "t.html" "news.all" }} →</a>
+				</div>
+			</div>
+			{{- range . }}
+				{{ partial "post-row.html" . }}
+			{{- end }}
+		</section>
+	{{- end }}
+{{- end }}
+
 <div class="hatch" aria-hidden="true"></div>
 <section class="home-heritage" id="heritage-title" aria-label="{{ partial "t.html" "index.heritage.title" }}">
 	{{ range slice "genesis" "operation" "exchanges" }}
@@ -87,26 +107,6 @@
 		{{ end }}
 	</div>
 </section>
-
-{{- with site.GetPage "/news" }}
-	{{- with first 5 .Pages.ByDate.Reverse }}
-		<div class="hatch" aria-hidden="true"></div>
-		<section class="section" id="news">
-			<div class="section__head">
-				<div class="section__title">
-
-					<h2>{{ partial "t.html" "news.title" }}</h2>
-				</div>
-				<div class="btn-row">
-					<a class="btn btn--outline btn--small" href="{{ (site.GetPage "/news").RelPermalink }}">{{ partial "t.html" "news.all" }} →</a>
-				</div>
-			</div>
-			{{- range . }}
-				{{ partial "post-row.html" . }}
-			{{- end }}
-		</section>
-	{{- end }}
-{{- end }}
 
 <div class="hatch" aria-hidden="true"></div>
 <section class="section home-timeline" aria-labelledby="home-timeline-title">
