@@ -1,0 +1,57 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<section class="section">
+	<div class="padded prose">
+		{{ range split (partial "t.html" "comparison.intro") "\n\n" }}<p>{{ . }}</p>{{ end }}
+		{{ range slice "payments" "channels" "capacity" "contracts" "tokens" "development" }}
+		<h2 id="{{ . }}">{{ partial "t.html" (printf "comparison.%s.title" .) }}</h2>
+		{{ range split (partial "t.html" (printf "comparison.%s.text" .)) "\n\n" }}<p>{{ . }}</p>{{ end }}
+		{{ end }}
+		<h2 id="overview">{{ partial "t.html" "comparison.overview.title" }}</h2>
+		<div class="table-wrap" tabindex="0" role="region" aria-labelledby="overview">
+			{{- /* Keep scrolling on the labelled, keyboard-focusable region. */ -}}
+			{{ replace (partial "t.html" "comparison.overview.text" | markdownify) "<table>" `<table style="display: table; min-width: 680px; max-width: none;">` | safeHTML }}
+		</div>
+	</div>
+	<div class="padded padded--flush">
+		<div class="btn-row">
+			<a class="btn btn--primary" href="{{ "use/" | relLangURL }}">{{ partial "name.html" "Use Bitcoin Cash" }} →</a>
+			<a class="btn btn--outline" href="{{ "ecosystem/" | relLangURL }}">{{ partial "name.html" "Explore Applications" }} →</a>
+			<a class="btn btn--outline" href="{{ "developers/" | relLangURL }}">{{ partial "name.html" "Developer Resources" }} →</a>
+		</div>
+		<div class="link-cells">
+			<a href="{{ "about-bitcoin-cash/" | relLangURL }}">{{ partial "name.html" "About Bitcoin Cash" }} →</a>
+			<a href="{{ "technology-stack/" | relLangURL }}">{{ partial "name.html" "Bitcoin Cash Technology Stack" }} →</a>
+		</div>
+	</div>
+</section>
+<section class="section">
+	<div class="padded prose">
+		<h2 id="sources">{{ partial "t.html" "comparison.sources" }}</h2>
+		{{ range slice
+			(dict "name" "Bitcoin Cash" "links" (slice
+				(dict "name" "Adaptive Blocksize Limit Algorithm" "url" "https://gitlab.com/0353F40E/ebaa/-/blob/main/README.md")
+				(dict "name" "CashScript: BCH contract design" "url" "https://cashscript.org/docs/basics/about-bch")
+				(dict "name" "CashScript: contract concurrency" "url" "https://cashscript.org/docs/design/concurrency")
+				(dict "name" "CashScript: transaction lifecycle" "url" "https://cashscript.org/docs/guides/lifecycle")
+				(dict "name" "CashScript: modular contract design" "url" "https://cashscript.org/docs/design/modular")
+				(dict "name" "Double-spend proofs" "url" "https://upgradespecs.bitcoincashnode.org/dsproof/")
+				(dict "name" "CashTokens specification" "url" "https://cashtokens.org/docs/spec/chip/")))
+			(dict "name" "Bitcoin and Lightning" "links" (slice
+				(dict "name" "BIP 141: block weight" "url" "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki")
+				(dict "name" "BIP 342: Tapscript" "url" "https://github.com/bitcoin/bips/blob/master/bip-0342.mediawiki")
+				(dict "name" "Bitcoin Core: mempool replacement policy" "url" "https://github.com/bitcoin/bitcoin/blob/master/doc/policy/mempool-replacements.md")
+				(dict "name" "Lightning: BOLT introduction" "url" "https://github.com/lightning/bolts/blob/master/00-introduction.md")))
+			(dict "name" "Ethereum" "links" (slice
+				(dict "name" "Scaling and rollups" "url" "https://ethereum.org/developers/docs/scaling/")
+				(dict "name" "Smart contracts" "url" "https://ethereum.org/developers/docs/smart-contracts/")
+				(dict "name" "Gas and fees" "url" "https://ethereum.org/developers/docs/gas/")
+				(dict "name" "Proof of stake and finality" "url" "https://ethereum.org/developers/docs/consensus-mechanisms/pos/")
+				(dict "name" "ERC-20 token standard" "url" "https://eips.ethereum.org/EIPS/eip-20")))
+		}}
+		<h3>{{ partial "name.html" .name }}</h3>
+		<ul>{{ range .links }}<li><a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a></li>{{ end }}</ul>
+		{{ end }}
+	</div>
+</section>
+{{ end }}

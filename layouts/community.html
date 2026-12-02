@@ -1,0 +1,14 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<nav class="link-cells" aria-label="{{ partial "title.html" . }}">
+	{{ range hugo.Data.community_categories }}<a href="#{{ .id }}">{{ partial "name.html" .name }}</a>{{ end }}
+</nav>
+{{ range hugo.Data.community_categories }}
+<section class="section" id="{{ .id }}">
+	<div class="section__head"><div class="section__title"><h2>{{ partial "name.html" .name }}</h2><p class="section__text">{{ partial "t.html" (printf "community.%s" .id) }}</p></div></div>
+	<div class="padded padded--flush link-list link-list--grid">
+		{{ range where hugo.Data.community "category" .id }}{{ if ne .review "needs-review" }}{{ partial "resource-link.html" . }}{{ end }}{{ end }}
+	</div>
+</section>
+{{ end }}
+{{ end }}

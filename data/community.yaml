@@ -1,25 +1,134 @@
-# Community pages and groups, shown on the community page.
+# Community initiatives and human groups. Technical resources are reused by Ecosystem; unresolved links remain in source only.
+---
 - name: helpme.cash
   url: https://helpme.cash/
+  desc: A community-maintained directory of BCH applications, tools and resources.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://helpme.cash/
+  category: resources
 - name: Bitcoin Cash 'Foundation'
   url: https://bitcoincashfoundation.org/
+  desc: Community media and information initiative; destination currently requires
+    review.
+  checked: '2026-12-02'
+  review: needs-review
+  sources:
+  - https://bitcoincashfoundation.org/
+  category: organizations
+  review_note: 'TLS certificate verification failed: expired certificate. No bypass
+    attempted.'
 - name: The Bitcoin Cash Podcast
   url: https://bitcoincashpodcast.com/
+  desc: Interviews, news discussions and educational resources from the BCH community.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://bitcoincashpodcast.com/
+  category: media
 - name: minisatoshi.cash
   url: https://minisatoshi.cash
+  desc: Educational articles and a directory of Bitcoin Cash resources.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://minisatoshi.cash
+  category: media
 - name: WhyBitcoinCash
   url: https://whybitcoincash.com/
-- name: Bitcoincash.org
-  url: https://bitcoincash.org/
-- name: Cashtokens.org
+  desc: An educational and advocacy site explaining the case for Bitcoin Cash.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://whybitcoincash.com/
+  category: media
+- name: CashTokens
   url: https://cashtokens.org/
+  desc: Technical introduction and specifications for native BCH tokens.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://cashtokens.org/
+  category: resources
 - name: Reddit /r/btc
   url: https://www.reddit.com/r/btc/
+  desc: An independent discussion forum covering Bitcoin and Bitcoin Cash.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://www.reddit.com/r/btc/
+  category: social
 - name: Reddit /r/bitcoincash
   url: https://www.reddit.com/r/bitcoincash/
+  desc: An independent Reddit community discussing Bitcoin Cash.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://www.reddit.com/r/bitcoincash/
+  category: social
 - name: Reddit /r/cashtokens
   url: https://www.reddit.com/r/cashtokens/
+  desc: An independent discussion forum for CashTokens users and builders.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://www.reddit.com/r/cashtokens/
+  category: social
 - name: Telegram bchchannel
   url: https://t.me/bchchannel
+  desc: An independent Telegram discussion group for BCH topics.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://t.me/bchchannel
+  category: social
 - name: Discord Bitcoincashers
   url: https://discord.gg/Bgq457hvtj
+  desc: An independent Discord community for Bitcoin Cash discussion.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://discord.gg/Bgq457hvtj
+  category: social
+- name: BCH-1
+  url: https://www.bch-1.org/
+  category: organizations
+  desc: Bitcoin Cash ecosystem intelligence and a small Core Fund.
+  checked: '2026-12-03'
+  review: source-checked
+  sources:
+  - https://www.bch-1.org/
+  - https://dashboard.bch-1.org/
+- name: BCH BLAZE
+  url: https://bchblaze.com/
+  category: funding
+  desc: A community hackathon programme for Bitcoin Cash builders, with workshops
+    and project showcases. Check its site for each edition.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://bchblaze.com/
+- name: Flipstarter
+  url: https://flipstarter.cash/
+  category: funding
+  desc: Non-custodial BCH crowdfunding tools and guidance for campaign creators and
+    supporters.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://flipstarter.cash/
+- name: Awesome Bitcoin Cash
+  url: https://awesomebitcoin.cash/
+  desc: A curated collection of Bitcoin Cash projects and developer resources.
+  category: resources
+  review: source-checked
+  sources:
+  - https://awesomebitcoin.cash/
+- name: 1KBCH Ecosystem
+  url: https://1kbch.com/ecosystem/
+  desc: An independently maintained directory of Bitcoin Cash ecosystem projects.
+  category: resources
+  review: source-checked
+  sources:
+  - https://1kbch.com/ecosystem/

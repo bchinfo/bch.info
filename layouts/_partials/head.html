@@ -11,9 +11,11 @@
 {{- with resources.Get "js/theme.js" | minify }}
 <script>{{ .Content | safeJS }}</script>
 {{- end }}
-<link rel="canonical" href="{{ .Permalink }}">
+{{- $canonical := .Permalink }}
+{{- with .Params.canonical }}{{ $canonical = . | relLangURL | absURL }}{{ end }}
+<link rel="canonical" href="{{ $canonical }}">
 {{- /* Tell search engines about the same page in the other languages. */}}
-{{- if and .IsTranslated (ne .Kind "404") }}
+{{- if and .IsTranslated (ne .Kind "404") (not .Params.redirectTo) }}
 	{{- range .AllTranslations }}
 		<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
 		{{- if eq .Language.Lang hugo.Sites.Default.Language.Lang }}

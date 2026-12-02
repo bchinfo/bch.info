@@ -21,3 +21,6 @@ paper:
 web:
   title: Web wallets
   sub: Get started quickly
+
+search: Search wallets by name
+filter-help: Select any platforms you use. Leave all platforms unchecked to show every platform.

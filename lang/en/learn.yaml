@@ -1,0 +1,17 @@
+title: Learn about Bitcoin Cash
+sub: Understand peer-to-peer electronic cash, its history and its technology.
+what:
+  title: What is Bitcoin Cash?
+  text: Bitcoin Cash (BCH) is a digital currency for peer-to-peer payments. A wallet lets you receive, hold and send it without needing an account with a central operator. Transactions are recorded on a public blockchain and confirmed by proof-of-work miners. BCH has operated as a separate network since August 2017 and shares Bitcoin's earlier transaction history.
+different:
+  title: Why is Bitcoin Cash Different?
+  text: Compare how Bitcoin Cash, Bitcoin and Ethereum handle payments, scaling and programmable money. Understand the differences between on-chain transactions, Lightning channels and Ethereum rollups—and what they mean for fees, application design and settlement.
+mission:
+  title: Satoshi's Mission
+  text: The Bitcoin whitepaper describes electronic cash that can be sent directly between parties without a financial institution processing the payment. Its proof-of-work chain addresses double spending without a central transaction authority. Read the original paper to understand that design, then explore how the BCH community carries the cash mission forward.
+history:
+  title: Full Upgrade Timeline History
+  text: Bitcoin Cash shares Bitcoin's history before the 2017 split and has developed through subsequent network upgrades. Explore the existing chronology for dates, consensus changes and relay-policy changes. The timeline keeps those categories distinct and links technical detail where available.
+stack:
+  title: Full Technology Stack
+  text: "Bitcoin Cash combines a payment network with native tokens, programmable contracts and optional privacy tools. Its technology has developed well beyond the Bitcoin code it inherited: applications can now exchange assets, enforce financial agreements and verify complex proofs directly on BCH."

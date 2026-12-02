@@ -11,57 +11,81 @@
   items:
   - name: Choose a Wallet
     url: /wallets/
-  # - name: Send & Receive
+  - name: Send & Receive
+    url: /send-receive/
   - name: Buy or Sell BCH
-    url: /exchanges/
-  # - name: Spend Bitcoin Cash
-  # - name: Explore DeFi
-  # - name: Explore Tokens
+    url: /buy-sell/
+  - name: Use Bitcoin Cash
+    url: /use-bitcoin-cash/
+  - name: Tokens & DeFi
+    url: /tokens-defi/
 - heading: Learn
   items:
-  - name: About Bitcoin Cash
+  - name: The Case for Bitcoin Cash
     url: /about/
-  # - name: What is Bitcoin Cash?
-  # - name: Why is Bitcoin Cash Different?
-  # - name: Satoshi's Mission
+  - name: About Bitcoin Cash
+    url: /about-bitcoin-cash/
+  - name: Why is Bitcoin Cash Different?
+    url: /why-bitcoin-cash/
+  - name: Satoshi's Mission
+    url: /satoshis-mission/
   - name: Full Upgrade Timeline History
     url: /upgrade-history/
-  # - name: Full Technology Stack
-  - name: FAQ
-    url: /faq/
+  - name: Bitcoin Cash Technology Stack
+    url: /technology-stack/
 - heading: Ecosystem
+  id: ecosystem
   items:
-  # - name: All Projects
+  - name: Ecosystem
+    url: /ecosystem/
   - name: Nodes
-    url: /nodes/
+    url: /ecosystem/#nodes
   - name: Block Explorers
-    url: /explorers/
+    url: /ecosystem/#explorers
   - name: Exchanges
-    url: /exchanges/
-  # - name: Payments & Commerce
-  # - name: DeFi & CashTokens
-  # - name: Games & Other Apps
+    url: /ecosystem/#exchanges
+  footerItems:
+  - name: Nodes
+    url: /ecosystem/#nodes
+  - name: Block Explorers
+    url: /ecosystem/#explorers
+  - name: Exchanges
+    url: /ecosystem/#exchanges
+  - name: Ecosystem
+    url: /ecosystem/
+  - name: Payments & Commerce
+    url: /ecosystem/#payments
+  - name: DeFi & CashTokens
+    url: /ecosystem/#defi
+  - name: Tools & Infrastructure
+    url: /ecosystem/#tools
+  - name: Games & Social
+    url: /ecosystem/#games
 - heading: Developers
   id: developers
   items:
-  # - name: Getting Started
-  - name: Libraries
-    url: /developers/
+  - name: Getting Started
+    url: /developers/#getting-started
+  - name: Libraries & Documentation
+    url: /developers/#libraries
   - name: Smart Contracts
     url: /developers/#smart-contracts
   - name: Node Software
-    url: /nodes/
+    url: /developers/#node-software
   - name: Protocol & CHIPs
-    url: /chips/
+    url: /developers/#protocol
 - heading: Community
   items:
-  - name: All community links
-    url: /community/
-  # - name: Organizations & Initiatives
-  # - name: Podcasts & Media
-  # - name: Funding & Hackathons
-  # - name: Social Channels & Meetups
+  - name: Organizations & Initiatives
+    url: /community/#organizations
+  - name: Social Channels & Meetups
+    url: /community/#social
+  - name: Podcasts & Media
+    url: /community/#media
+  - name: Funding & Hackathons
+    url: /community/#funding
 - heading: Tools & Resources
+  footerOnly: true
   items:
   - name: All Tools
     url: /tools/
@@ -78,3 +102,7 @@
     url: /news/
   - name: Website GitHub
     url: https://github.com/bchinfo/bch.info
+  - name: The Case for Bitcoin Cash
+    url: /about/
+  - name: FAQ
+    url: /faq/

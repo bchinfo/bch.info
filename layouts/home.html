@@ -27,16 +27,19 @@
 </section>
 
 <section class="strip">
-	<span><b>/</b> {{ partial "t.html" "index.overdraft" }}</span>
-	<span><b>/</b> {{ partial "t.html" "index.border" }}</span>
-	<span><b>/</b> {{ partial "t.html" "index.chargeback" }}</span>
-	<span><b>/</b> {{ partial "t.html" "index.frozen" }}</span>
+	<span><b>/</b> {{ partial "t.html" "index.permissionless" }}</span>
+	<span><b>/</b> {{ partial "t.html" "index.programmable" }}</span>
+	<span><b>/</b> {{ partial "t.html" "index.scalable" }}</span>
+	<span><b>/</b> {{ partial "t.html" "index.bitcoin-design" }}</span>
 </section>
 
 {{- $box := hugo.Data.home_box }}
 <div class="hatch" aria-hidden="true"></div>
-<section class="section box">
-	<p class="box__intro">{{ partial "t.html" "index.box.intro" }}</p>
+<section class="section box home-mission" aria-label="{{ partial "t.html" "index.mission" }}">
+	<div class="home-mission__lead">
+		<p class="box__intro">{{ partial "t.html" "index.box.intro" | markdownify }}</p>
+		<div class="home-mission__art" aria-hidden="true">{{ partial "mission-chain.html" . }}</div>
+	</div>
 	<div class="box__rows">
 		{{- range $box.rows }}
 			{{- $label := partial "t.html" (printf "index.box.%s-link" .key) }}
@@ -54,6 +57,35 @@
 		{{- $closing = replaceRE `\[([^\]]+)\]` (partial "box-link.html" (dict "text" "$1" "url" .) | string) $closing 1 }}
 	{{- end }}
 	<p class="box__closing">{{ replaceRE `\*([^*]+)\*` "<strong>$1</strong>" $closing | safeHTML }}</p>
+	<div class="btn-row">
+		<a class="btn btn--outline" href="{{ "about/" | relLangURL }}">{{ partial "t.html" "about.title" }}</a>
+		<a class="btn btn--outline" href="{{ "about-bitcoin-cash/" | relLangURL }}">{{ partial "t.html" "index.what-is-bch" }}</a>
+	</div>
+</section>
+
+<div class="hatch" aria-hidden="true"></div>
+<section class="home-heritage" id="heritage-title" aria-label="{{ partial "t.html" "index.heritage.title" }}">
+	{{ range slice "genesis" "operation" "exchanges" }}
+		<p><strong>{{ partial "t.html" (printf "index.heritage.%s.value" .) }}</strong>
+			{{ if eq . "exchanges" }}<a href="https://www.coingecko.com/en/coins/bitcoin-cash#markets">{{ partial "t.html" "index.heritage.exchanges.caption" }}</a>{{ else }}{{ partial "t.html" (printf "index.heritage.%s.caption" .) }}{{ end }}
+		</p>
+	{{ end }}
+</section>
+
+<section class="section home-features" aria-labelledby="features-title">
+	<div class="section__head">
+		<h2 id="features-title">{{ partial "t.html" "index.features.title" }}</h2>
+		<a class="jump-link" href="{{ "technology-stack/" | relLangURL }}">{{ partial "t.html" "index.features.cta" }} →</a>
+	</div>
+	<div class="home-features__grid">
+		{{ range slice "bitcoin" "privacy" "contracts" "payments" "one-chain" "decentralized" }}
+			<article class="home-features__card">
+				{{ partial "home-feature-art.html" . }}
+				<h3>{{ partial "t.html" (printf "index.features.%s.title" .) }}</h3>
+				<p>{{ partial "t.html" (printf "index.features.%s.text" .) }}</p>
+			</article>
+		{{ end }}
+	</div>
 </section>
 
 {{- with site.GetPage "/news" }}
@@ -62,7 +94,7 @@
 		<section class="section" id="news">
 			<div class="section__head">
 				<div class="section__title">
-					<span class="label"><b>01</b> / {{ partial "t.html" "news.title" }}</span>
+
 					<h2>{{ partial "t.html" "news.title" }}</h2>
 				</div>
 				<div class="btn-row">
@@ -77,17 +109,44 @@
 {{- end }}
 
 <div class="hatch" aria-hidden="true"></div>
+<section class="section home-timeline" aria-labelledby="home-timeline-title">
+	<div class="section__head">
+		<div class="section__title">
+			<span class="label">{{ partial "t.html" "index.timeline.title" }}</span>
+			<h2 id="home-timeline-title">{{ partial "t.html" "index.timeline.headline" }}</h2>
+		</div>
+		<a class="jump-link" href="{{ "upgrade-history/" | relLangURL }}">{{ partial "t.html" "index.timeline.cta" }} →</a>
+	</div>
+	<ol class="home-timeline__track" aria-labelledby="home-timeline-title">
+		{{- $milestones := dict "2009-01-03" "genesis" "2017-08-01" "fork" "2018-05-15" "monolith" "2023-05-15" "tokens" "2024-05-15" "adaptive" "2025-05-15" "vm" "2026-05-15" "loops" }}
+		{{- range collections.Reverse (partial "upgrade-entries.html" .) }}
+			{{- $entry := . }}
+			{{- with index $milestones (.date | default "") }}
+				<li><a class="home-timeline__stop" href="{{ printf "upgrade-history/#%s" $entry.anchor | relLangURL }}">
+					{{ partial "timeline-block.html" "past" }}
+					<time datetime="{{ $entry.date }}">{{ substr $entry.date 0 4 }}</time>
+					<span>{{ partial "t.html" (printf "index.timeline.%s" .) }}</span>
+				</a></li>
+			{{- end }}
+		{{- end }}
+		{{- range slice (dict "stage" "now" "url" "use-bitcoin-cash/" "caption" "payment") (dict "stage" "next" "url" "chips/" "caption" "proposals") }}
+			<li><a class="home-timeline__stop home-timeline__stop--{{ .stage }}" href="{{ .url | relLangURL }}">
+				{{ partial "timeline-block.html" .stage }}
+				<strong>{{ partial "t.html" (printf "index.timeline.%s" .stage) }}</strong>
+				<span>{{ partial "t.html" (printf "index.timeline.%s" .caption) }}</span>
+			</a></li>
+		{{- end }}
+	</ol>
+</section>
+
+<div class="hatch" aria-hidden="true"></div>
 <section class="section" id="get-started">
 	<div class="section__head section__head--start">
 		<div class="section__title">
-			<span class="label"><b>02</b></span>
+
 			<h2>{{ partial "t.html" "index.get-started" }}</h2>
 		</div>
-		<svg class="stairs" aria-hidden="true" viewBox="20.4 12.5 243.6 145">
-			{{ partial "cube.html" (dict "x" 60 "y" 86 "dx" 38.1 "dy" 22 "h" 26) }}
-			{{ partial "cube.html" (dict "x" 142.2 "y" 50 "dx" 38.1 "dy" 22 "h" 62) }}
-			{{ partial "cube.html" (dict "x" 224.4 "y" 14 "dx" 38.1 "dy" 22 "h" 98 "class" "cube--green") }}
-		</svg>
+		<img class="get-started-art" src="{{ "img/get-started-banknote.svg" | relURL }}" alt="" width="76" height="76">
 	</div>
 	{{- /* The cards and the small links are listed in data/home_start.yaml. */}}
 	{{- $nav := dict }}
@@ -109,45 +168,41 @@
 			{{- end }}
 		</div>
 	</div>
-	<div class="link-cells">
-		{{- range $start.more }}
-			<a href="{{ partial "nav-href.html" . }}"><span>{{ partial "name.html" .name }}</span><span aria-hidden="true">→</span></a>
-		{{- end }}
-	</div>
 </section>
 
-{{- /* The links follow the "developers" group of the navigation
-       (data/navigation.yaml). */}}
-{{- with index $nav "developers" }}
-	<div class="hatch" aria-hidden="true"></div>
-	<section class="section" id="developers">
-		<div class="section__head">
-			<div class="section__title">
-				<span class="label"><b>03</b> / {{ partial "name.html" .heading }}</span>
-				<h2>{{ partial "t.html" "index.get-started-dev" }}</h2>
-			</div>
-		</div>
-		<div class="link-cells">
-			{{- range .items }}
-				{{- if .url }}
-					<a href="{{ partial "nav-href.html" . }}"><span>{{ partial "name.html" .name }}</span><span aria-hidden="true">→</span></a>
-				{{- end }}
-			{{- end }}
-		</div>
-	</section>
-{{- end }}
+<div class="hatch" aria-hidden="true"></div>
+<section class="section home-directory home-ecosystem" aria-labelledby="home-ecosystem-title">
+	<div class="section__head"><h2 id="home-ecosystem-title">{{ partial "t.html" "index.ecosystem.title" }}</h2></div>
+	<nav class="home-directory__links" aria-label="{{ partial "t.html" "index.ecosystem.title" }}">
+		<a class="home-directory__link" href="{{ "ecosystem/" | relLangURL }}"><span>{{ partial "t.html" "index.ecosystem.cta" }}</span><span aria-hidden="true">→</span></a>
+		{{ range slice (dict "key" "wallets" "url" "ecosystem/#wallets") (dict "key" "exchanges" "url" "ecosystem/#exchanges") (dict "key" "nodes" "url" "ecosystem/#nodes") (dict "key" "explorers" "url" "ecosystem/#explorers") (dict "key" "defi" "url" "ecosystem/#defi") (dict "key" "apps" "url" "ecosystem/#games") (dict "key" "tools" "url" "ecosystem/#tools") (dict "key" "community" "url" "community/") }}
+		<a class="home-directory__link" href="{{ .url | relLangURL }}"><span>{{ partial "t.html" (printf "index.ecosystem.%s" .key) }}</span><span aria-hidden="true">→</span></a>
+		{{ end }}
+		<a class="home-directory__link" href="{{ "why-bitcoin-cash/" | relLangURL }}"><span>{{ partial "t.html" "index.hero-why" }}</span><span aria-hidden="true">→</span></a>
+	</nav>
+	{{ with index $nav "developers" }}
+	<details class="home-directory__detail" id="developers">
+		<summary>{{ partial "t.html" "index.get-started-dev" }}</summary>
+		<nav class="home-directory__links" aria-label="{{ partial "name.html" .heading }}">
+			<a class="home-directory__link" href="{{ "developers/" | relLangURL }}"><span>{{ partial "name.html" .heading }}</span><span aria-hidden="true">→</span></a>
+			{{ range .items }}{{ if .url }}<a class="home-directory__link" href="{{ partial "nav-href.html" . }}"><span>{{ partial "name.html" .name }}</span><span aria-hidden="true">→</span></a>{{ end }}{{ end }}
+		</nav>
+	</details>
+	{{ end }}
+	<details class="home-directory__detail" id="nodes">
+		<summary>{{ partial "t.html" "index.run" }}</summary>
+		<p>{{ partial "t.html" "nodes.sub" }}</p><p>{{ partial "t.html" "nodes.who" }}</p>
+		<a href="{{ "ecosystem/#nodes" | relLangURL }}">{{ partial "t.html" "index.run" }} →</a>
+	</details>
+</section>
 
 <div class="hatch" aria-hidden="true"></div>
-<section class="section" id="nodes">
-	<div class="section__head">
-		<div class="section__title">
-			<span class="label"><b>04</b> / {{ partial "t.html" "nodes.title" }}</span>
-			<h2>{{ partial "t.html" "nodes.sub" }}</h2>
-			<p class="section__text">{{ partial "t.html" "nodes.who" }}</p>
-		</div>
-		<div class="btn-row">
-			<a class="btn btn--outline btn--small" href="{{ "nodes/" | relLangURL }}">{{ partial "t.html" "index.run" }} →</a>
-		</div>
+<section class="section home-finale home-finale--quiet" aria-labelledby="home-finale-title">
+	<h2 id="home-finale-title">{{ partial "t.html" "index.finale.title" }}</h2>
+	<div class="home-finale__links">
+		{{ range slice (dict "key" "wallet" "url" "wallets/") (dict "key" "spend" "url" "use-bitcoin-cash/") (dict "key" "defi" "url" "tokens-defi/") (dict "key" "community" "url" "community/") }}
+		<a class="home-finale__link" href="{{ .url | relLangURL }}">{{ partial "t.html" (printf "index.finale.%s" .key) }} →</a>
+		{{ end }}
 	</div>
 </section>
 {{ end }}
