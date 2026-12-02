@@ -1,5 +1,6 @@
 title: Full nodes
 sub: Be part of the network by running a full node
+who: "Miner? Pool? Developer looking for blockchain data? Exchange looking for full control? Payment processor wanting first hand relay? Smart Contract service watching the chain? If you have a use, you can run a node. If you don't, you don't have to!"
 
 recommended:
   title: Recommended node for miners

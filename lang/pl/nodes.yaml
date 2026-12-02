@@ -1,6 +1,7 @@
 ---
 title: Pełne węzły
 sub: Bądź częścią sieci uruchamiając pełny węzeł
+who: "Górnik? Pula? Programista szukający danych z łańcucha bloków? Giełda, która chce pełnej kontroli? Operator płatności, który chce przekazywania z pierwszej ręki? Usługa inteligentnych kontraktów obserwująca łańcuch? Jeśli masz dla niego zastosowanie, możesz uruchomić węzeł. Jeśli nie, nie musisz!"
 recommended:
   title: Zalecany węzeł dla górników
   bchn: <b>Bitcoin Cash Node (BCHN)</b> jest profesjonalnym i przyjaznym dla górników węzłem.

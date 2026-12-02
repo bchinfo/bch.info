@@ -958,6 +958,16 @@ svg {
   gap: 8px;
 }
 
+/* A few lines of text under a section's title. */
+
+.section__text {
+  max-width: 760px;
+  margin: 8px 0 0;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
 .label {
   font-family: var(--mono);
   font-size: 13px;

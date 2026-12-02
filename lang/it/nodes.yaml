@@ -1,6 +1,7 @@
 ---
 title: Nodi
 sub: Fai parte della rete gestendo un nodo
+who: "Miner? Pool? Sviluppatore in cerca di dati della blockchain? Exchange che vuole il pieno controllo? Processore di pagamenti che vuole un relay di prima mano? Servizio di smart contract che osserva la chain? Se ti serve, puoi gestire un nodo. Se non ti serve, non sei obbligato!"
 recommended:
   title: Nodi raccomandati per i miner
   bchn: <b>Bitcoin Cash Node (BCHN)</b> è un nodo professionale e miner-friendly.

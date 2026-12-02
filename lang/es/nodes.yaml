@@ -1,6 +1,7 @@
 ---
 title: Nodos completos
 sub: Sé parte de la red corriendo un nodo completo
+who: "¿Minero? ¿Pool? ¿Desarrollador en busca de datos de la cadena de bloques? ¿Sitio de cambio que quiere el control total? ¿Procesador de pagos que quiere retransmisión de primera mano? ¿Servicio de contratos inteligentes que vigila la cadena? Si le vas a dar uso, puedes correr un nodo. Si no, ¡no hace falta!"
 recommended:
   title: Nodos recomendados para mineros
   bchn: <b>Bitcoin Cash Node (BCHN)</b> es un nodo profesional y amigable para los mineros.
