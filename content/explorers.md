@@ -1,7 +1,6 @@
 ---
-layout: links
+layout: ecosystem-redirect
 titleKey: footer.explorers
-subKey: explorers.sub
-data: explorers
-noteKey: footer.third-party-note
+redirectTo: /ecosystem/#explorers
+canonical: /ecosystem/
 ---

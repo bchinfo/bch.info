@@ -1,0 +1,43 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+{{ $entries := partial "ecosystem-entries.html" . }}
+<section class="section directory">
+	<form id="ecosystem-filters" class="directory__filters needs-js">
+		<label class="wallets__search">{{ partial "t.html" "ecosystem.search" }}<input type="search" name="query" aria-controls="ecosystem-list" autocomplete="off"></label>
+		<fieldset><legend class="label">{{ partial "t.html" "ecosystem.category" }}</legend>
+		{{ range hugo.Data.ecosystem_categories }}
+			{{ $categoryCount := len $entries }}
+			{{ if ne .id "all" }}{{ $categoryCount = len (where $entries "categories" "intersect" (slice .id)) }}{{ end }}
+			<label id="{{ .id }}" class="opt"><input type="radio" name="category" value="{{ .id }}"{{ if eq .id "all" }} checked{{ end }}><span class="opt__text"><b>{{ partial "name.html" .name }}</b> <span class="muted">{{ $categoryCount }}</span></span></label>
+		{{ end }}
+		</fieldset>
+		<button class="btn btn--outline btn--small" type="reset">{{ partial "t.html" "ecosystem.clear" }}</button>
+	</form>
+	<div id="ecosystem-list" class="directory__list">
+		<p class="wallets__count label" role="status" aria-live="polite" aria-atomic="true">{{ partial "t.html" "ecosystem.count" }} <b id="ecosystem-count">{{ len $entries }}</b> / {{ len $entries }}</p>
+		<aside id="ecosystem-exchange-notice" class="directory__notice" aria-label="{{ partial "name.html" "Exchanges" }}" hidden>
+			<p>{{ partial "t.html" "ecosystem.exchanges-notice-start" }} <a href="https://coinmarketcap.com/currencies/bitcoin-cash/#Markets" target="_blank" rel="noopener noreferrer">{{ partial "t.html" "ecosystem.exchanges-notice-link" }}{{ partial "ext-icon.html" . }}</a> {{ partial "t.html" "ecosystem.exchanges-notice-end" }}</p>
+		</aside>
+		{{ range $entries }}
+		{{ $entry := . }}
+		<article id="entry-{{ .id }}" class="directory-row" data-entry-id="{{ .id }}" data-categories="{{ delimit .categories " " }}" data-search="{{ .name }} {{ .desc }} {{ .kind }} {{ .status_note | default "" }}">
+			{{ $logo := "" }}
+			{{ with hugo.Data.ecosystem_logos }}{{ $logo = index . $entry.logo_key }}{{ end }}
+			{{ if not $logo }}{{ errorf "Missing Ecosystem logo: %s" .logo_key }}{{ end }}
+			{{ $logoLabel := printf "%s logo" .name }}
+			{{ with hugo.Data.ecosystem_logo_labels }}{{ with index . $entry.logo_key }}{{ $logoLabel = . }}{{ end }}{{ end }}
+			<img class="directory-row__logo{{ if in (slice "knuth" "flowee-pay") .logo_key }} directory-row__logo--dark{{ end }}" src="{{ $logo | relURL }}" alt="{{ $logoLabel }}" width="56" height="56" loading="lazy" decoding="async">
+			<div class="directory-row__content">
+				<span id="{{ printf "%s-%s" .kind .name | anchorize }}" aria-hidden="true"></span>
+				<p class="label">{{ partial "name.html" .kind }}</p>
+				<h2><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}{{ partial "ext-icon.html" . }}</a></h2>
+				<p class="muted">{{ .desc }}</p>
+				{{ with .status_note }}<p class="directory-row__status">{{ . }}</p>{{ end }}
+			</div>
+		</article>
+		{{ end }}
+		<div class="wallets__empty" id="ecosystem-empty" data-default-text="{{ partial "t.html" "ecosystem.none" }}" data-services-text="{{ partial "t.html" "ecosystem.services-empty" }}" hidden><p>{{ partial "t.html" "ecosystem.none" }}</p></div>
+	</div>
+</section>
+{{ end }}
+{{ define "scripts" }}{{ partial "script.html" "js/ecosystem.js" }}{{ end }}

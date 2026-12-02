@@ -10,10 +10,13 @@ cards:
     url: /wallets/
     subKey: wallets.sub
   - name: Buy Bitcoin Cash
-    url: /exchanges/
+    url: /buy-sell/
     subKey: index.buy-sub
+  - name: Use Bitcoin Cash
+    url: /use-bitcoin-cash/
+    subKey: index.use-sub
 more:
   - name: Block Explorers
-    url: /explorers/
+    url: /ecosystem/#explorers
   - name: Community links
     url: /community/

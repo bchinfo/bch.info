@@ -1,0 +1,37 @@
+# Additional app/product records. Existing inventories are combined at build time,
+# not copied here. Source checks establish identity/description, not security.
+- name: Cauldron
+  url: https://www.cauldron.quest/about
+  desc: A BCH CashTokens automated market maker for token swaps and liquidity pools.
+  kind: DeFi application
+  categories: [defi]
+  checked: '2026-12-02'
+  sources: [https://www.cauldron.quest/about]
+- name: AnyHedge
+  url: https://anyhedge.com/
+  desc: A BCH smart-contract protocol for hedging and leveraged positions. Check the availability of applications using it.
+  kind: DeFi protocol
+  categories: [defi]
+  checked: '2026-12-02'
+  sources: [https://anyhedge.com/]
+- name: Memo
+  url: https://memo.cash/
+  desc: A BCH-based social application with on-chain messages and native tipping.
+  kind: Social application
+  categories: [games]
+  checked: '2026-12-02'
+  sources: [https://memo.cash/]
+- name: CashFusion
+  url: https://cashfusion.org/
+  desc: Optional transaction privacy software for compatible Bitcoin Cash wallets.
+  kind: Privacy tool
+  categories: [tools]
+  checked: '2026-12-02'
+  sources: [https://cashfusion.org/]
+- name: BitPay merchant directory
+  url: https://www.bitpay.com/directory
+  desc: Merchant and gift-card discovery. Confirm BCH payment support and availability at checkout.
+  kind: Commerce directory
+  categories: [payments]
+  checked: '2026-12-02'
+  sources: [https://www.bitpay.com/directory]

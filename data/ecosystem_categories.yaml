@@ -1,0 +1,20 @@
+- id: all
+  name: All categories
+- id: nodes
+  name: Nodes
+- id: explorers
+  name: Block Explorers
+- id: exchanges
+  name: Exchanges
+- id: wallets
+  name: Wallets
+- id: payments
+  name: Payments & Commerce
+- id: services
+  name: Services
+- id: defi
+  name: DeFi & CashTokens
+- id: tools
+  name: Tools & Infrastructure
+- id: games
+  name: Games & Social

@@ -1,0 +1,32 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+{{ $catalog := partial "ecosystem-entries.html" . }}
+{{ range where hugo.Data.use_actions "id" .Params.action }}
+<section class="section" id="token-projects">
+  <div class="section__head"><h2>{{ partial "t.html" "use.tokens-defi.projects" }}</h2></div>
+  <div class="token-projects">
+    {{ range .projects }}
+    {{ $project := index (where $catalog "id" .) 0 }}
+    <a class="token-project" href="{{ $project.url }}">
+      <img src="{{ index hugo.Data.ecosystem_logos $project.logo_key | relURL }}" width="48" height="48" alt="">
+      <span><strong>{{ $project.name }}</strong><small>{{ partial "t.html" (printf "use.tokens-defi.%s" .) }}</small></span>
+      <span aria-hidden="true">↗</span>
+    </a>
+    {{ end }}
+  </div>
+</section>
+<section class="section">
+  <div class="section__head"><h2>{{ partial "t.html" "use.tokens-defi.receive" }}</h2></div>
+  <div class="cells">
+    {{ range slice (slice "choose" "wallet") (slice "address" "address") (slice "transfer" "transfer") }}
+    <article class="cell"><h3 class="cell__title">{{ partial "t.html" (printf "use.tokens-defi.%s" (index . 0)) }}</h3>
+      <p>{{ partial "t.html" (printf "use.token-guidance.%s" (index . 1)) }}</p></article>
+    {{ end }}
+  </div>
+</section>
+<section class="section">
+  <div class="section__head"><h2>{{ partial "t.html" "use.discover" }}</h2></div>
+  <div class="padded padded--flush link-list link-list--grid">{{ range .links }}{{ partial "resource-link.html" (dict "url" .url "name" (partial "name.html" .name)) }}{{ end }}</div>
+</section>
+{{ end }}
+{{ end }}

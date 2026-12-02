@@ -1,0 +1,44 @@
+{{ define "main" }}
+{{ with resources.Get "css/satoshis-mission.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{ end }}
+<div class="satoshis-mission">
+{{ partial "page-head.html" . }}
+<section class="section">
+	<div class="padded prose">
+		{{ range split (partial "t.html" "mission.intro") "\n\n" }}<p>{{ . }}</p>{{ end }}
+		{{ range slice "money" "scaling" "fees" "participation" "independence" "freedom" }}
+		{{ $key := printf "mission.%s" . }}
+		{{ $source := "https://dplusplus.me/Book_of_Satoshi.pdf" }}
+		{{ if eq . "money" }}{{ $source = "bitcoin.pdf" | relURL }}{{ else if in (slice "scaling" "fees") . }}{{ $source = "https://plan99.net/~mike/satoshi-emails/thread1.html" }}{{ end }}
+		<h2 id="{{ . }}">{{ partial "t.html" (printf "%s.title" $key) }}</h2>
+		<figure class="vision-quotation">
+			<blockquote cite="{{ $source }}"><p>“{{ partial "t.html" (printf "%s.quote" $key) }}”</p></blockquote>
+			<figcaption><a href="{{ $source }}" target="_blank" rel="noopener">{{ partial "t.html" (printf "%s.attribution" $key) }} {{ partial "ext-icon.html" . }}</a></figcaption>
+		</figure>
+		{{ range split (partial "t.html" (printf "%s.text" $key)) "\n\n" }}<p>{{ . }}</p>{{ end }}
+		{{ if eq . "scaling" }}
+		<figure class="vision-quotation">
+			<blockquote cite="{{ $source }}"><p>“{{ partial "t.html" "mission.scaling.secondQuote" }}”</p></blockquote>
+			<figcaption><a href="{{ $source }}" target="_blank" rel="noopener">{{ partial "t.html" "mission.scaling.attribution" }} {{ partial "ext-icon.html" . }}</a></figcaption>
+		</figure>
+		<p>{{ partial "t.html" "mission.scaling.conclusion" }}</p>
+		{{ end }}
+		{{ end }}
+		<h2 id="bch">{{ partial "t.html" "mission.bch.title" }}</h2>
+		{{ range split (partial "t.html" "mission.bch.text") "\n\n" }}<p>{{ . }}</p>{{ end }}
+		<h2 id="sources">{{ partial "t.html" "mission.sources" }}</h2>
+		<ul>
+			<li><a href="{{ "bitcoin.pdf" | relURL }}">{{ partial "t.html" "mission.whitepaper" }}</a></li>
+			<li><a href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">{{ partial "t.html" "mission.email" }} {{ partial "ext-icon.html" . }}</a></li>
+			<li><a href="https://www.bookofsatoshi.com/" target="_blank" rel="noopener">{{ partial "t.html" "mission.book" }} {{ partial "ext-icon.html" . }}</a></li>
+		</ul>
+	</div>
+</section>
+<nav class="link-cells" aria-label="{{ partial "t.html" "mission.further" }}">
+	<a href="{{ "about/" | relLangURL }}">{{ partial "name.html" "The Case for Bitcoin Cash" }} →</a>
+	<a href="{{ "technology-stack/" | relLangURL }}">{{ partial "name.html" "Bitcoin Cash Technology Stack" }} →</a>
+	<a href="{{ "upgrade-history/" | relLangURL }}">{{ partial "name.html" "Full Upgrade Timeline" }} →</a>
+</nav>
+</div>
+{{ end }}

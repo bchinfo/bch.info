@@ -1,6 +1,6 @@
 ---
-layout: groups
-titleKey: footer.libraries
+layout: developers
+titleKey: footer.developers
 subKey: developers.sub
 data: developers
 noteKey: footer.third-party-note-projects

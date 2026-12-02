@@ -7,7 +7,7 @@
 	<div class="cells cells--top">
 		{{- /* "key" names the exchange's logo (static/img/exchanges/) and its texts
        in lang/ ("exchanges.<key>.desc" and ".btn"). */}}
-		{{- range hugo.Data.exchanges.recommended }}
+		{{- range where hugo.Data.exchanges.recommended "review" "ne" "needs-review" }}
 			<div class="cell">
 				<span class="logo-tile"><img src="{{ printf "img/exchanges/%s.svg" .key | relURL }}" alt="{{ .name }}" height="32"></span>
 				<p class="muted">{{ partial "t.html" (printf "exchanges.%s.desc" .key) }}</p>
@@ -24,7 +24,7 @@
 	</div>
 	<div class="padded padded--flush">
 		<div class="link-list link-list--grid">
-			{{- range hugo.Data.exchanges.exchanges }}
+			{{- range where hugo.Data.exchanges.exchanges "review" "ne" "needs-review" }}
 				<a href="{{ .link }}" target="_blank" rel="noopener"><span>{{ .name }}</span><span aria-hidden="true">→</span></a>
 			{{- end }}
 		</div>

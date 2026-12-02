@@ -1,0 +1,24 @@
+/* Quote treatment scoped to this Learn article; shared prose styles stay unchanged. */
+.satoshis-mission .vision-quotation {
+  margin: 28px 0;
+  padding: 8px 0 8px 24px;
+  border-left: 2px solid var(--green);
+}
+.satoshis-mission .vision-quotation blockquote { margin: 0; }
+.satoshis-mission .vision-quotation blockquote p {
+  margin: 0;
+  font-size: clamp(20px, 2.5vw, 26px);
+  line-height: 1.45;
+  color: var(--fg-strong);
+  letter-spacing: -.3px;
+}
+.satoshis-mission .vision-quotation figcaption {
+  margin-top: 14px;
+  font: 12px/1.7 var(--mono);
+}
+.satoshis-mission .vision-quotation figcaption a { color: var(--muted); text-underline-offset: 4px; }
+.satoshis-mission .vision-quotation figcaption a:hover { color: var(--green-text); }
+.satoshis-mission .vision-quotation svg { display: inline-block; width: 12px; height: 12px; vertical-align: middle; }
+@media (max-width: 480px) {
+  .satoshis-mission .vision-quotation { padding-left: 16px; }
+}
