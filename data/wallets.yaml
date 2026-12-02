@@ -113,5 +113,6 @@
   devices: [paper]
 - name: Cashaddress.org
   desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  logo: cashaddress-org.svg
   url: https://cashaddress.org/
   devices: [paper]
