@@ -4,6 +4,7 @@ sub: Invia, ricevi e conserva Bitcoin Cash con un portafoglio
 device: Dispositivo
 all: Tutti i dispositivi
 cashtokens: Supporta CashTokens
+known: Molto conosciuti
 none: Nessun portafoglio corrisponde a questi filtri.
 clear: Azzera i filtri
 mobile:

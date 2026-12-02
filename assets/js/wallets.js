@@ -1,5 +1,5 @@
 // Wallets page: show only the wallets for the chosen device, and optionally
-// only the ones that support CashTokens.
+// only the ones that support CashTokens or that are well known.
 (function () {
   const form = document.getElementById("wallet-filters");
   if (!form) return;
@@ -10,9 +10,16 @@
   function update() {
     const device = form.elements.device.value;
     const tokens = form.elements.cashtokens.checked;
+    // This switch is only on the page when a wallet is marked as well known.
+    const known = form.elements.known && form.elements.known.checked;
     let shown = 0;
     rows.forEach((row) => {
-      const match = (!device || row.dataset.devices.split(" ").includes(device)) && (!tokens || "cashtokens" in row.dataset);
+      // A wallet may support CashTokens on some of its devices only.
+      const tokenDevices = (row.dataset.cashtokens || "").split(" ").filter(Boolean);
+      const hasTokens = device ? tokenDevices.includes(device) : tokenDevices.length > 0;
+      const match = (!device || row.dataset.devices.split(" ").includes(device)) && (!tokens || hasTokens) && (!known || "known" in row.dataset);
+      const badge = row.querySelector(".wallet-row__tokens");
+      if (badge) badge.hidden = !hasTokens;
       row.hidden = !match;
       if (match) shown += 1;
       // A wallet can have its own address for a device.
@@ -23,7 +30,6 @@
     empty.hidden = shown > 0;
   }
 
-  form.hidden = false;
   form.addEventListener("change", update);
   // The form's values are reset after the "reset" event.
   form.addEventListener("reset", () => setTimeout(update));

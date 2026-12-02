@@ -4,6 +4,7 @@ sub: Wysyłaj, odbieraj i oszczędzaj Bitcoin Cash za pomocą portfela
 device: Urządzenie
 all: Wszystkie urządzenia
 cashtokens: Obsługuje CashTokens
+known: Dobrze znane
 none: Żaden portfel nie pasuje do tych filtrów.
 clear: Wyczyść filtry
 mobile:

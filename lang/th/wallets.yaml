@@ -4,6 +4,7 @@ sub: ส่ง รับ และถือ Bitcoin Cash ด้วยกระ�
 device: อุปกรณ์
 all: ทุกอุปกรณ์
 cashtokens: รองรับ CashTokens
+known: เป็นที่รู้จัก
 none: ไม่มีกระเป๋าที่ตรงกับตัวกรองเหล่านี้
 clear: ล้างตัวกรอง
 mobile:

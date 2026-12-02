@@ -4,6 +4,7 @@ sub: Envie, receba e guarde Bitcoin Cash com uma carteira
 device: Dispositivo
 all: Todos os dispositivos
 cashtokens: Compatível com CashTokens
+known: Bem conhecidas
 none: Nenhuma carteira corresponde a estes filtros.
 clear: Limpar filtros
 mobile:

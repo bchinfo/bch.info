@@ -7,7 +7,10 @@
 #   url         the wallet's site
 #   devices     where the wallet runs: mobile, desktop, web, hardware, paper.
 #               Each has a title and a line of text in lang/<language>/wallets.yaml.
-#   cashtokens  true when the wallet can hold and send CashTokens (optional)
+#   cashtokens  true when the wallet can hold and send CashTokens, or the list of
+#               its devices where it can, for example [desktop] (optional)
+#   known       true for a well-known wallet (optional). The "Well known" filter
+#               appears on the page once a wallet has it.
 #   links       the wallet's address for one device, when it differs from "url";
 #               the page uses it when it is filtered on that device (optional)
 #   notes       a few words shown beside a device (optional)
@@ -16,7 +19,8 @@
   logo: electron-cash.svg
   url: https://electroncash.org
   devices: [mobile, desktop]
-  cashtokens: true
+  known: true
+  cashtokens: [desktop]
 - name: Paytaca
   desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
   logo: paytaca.png
@@ -38,6 +42,7 @@
   logo: bitcoin-com.svg
   url: https://wallet.bitcoin.com
   devices: [mobile]
+  known: true
 - name: BitPay
   desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
   logo: bitpay.png
@@ -93,6 +98,7 @@
   logo: ledger.png
   url: https://www.ledger.com
   devices: [hardware]
+  known: true
 - name: Satochip
   desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
   logo: satochip.png
@@ -106,6 +112,7 @@
   logo: trezor.png
   url: https://trezor.io
   devices: [hardware]
+  known: true
 - name: Bitcoin.com Paper Wallets
   desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
   logo: bitcoin-com-paper.png

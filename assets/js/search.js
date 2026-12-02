@@ -6,19 +6,24 @@
 // Up and Down move through the results, Enter opens one, Escape closes the box.
 (function () {
   var dialog = document.getElementById("search");
-  if (!dialog || !dialog.showModal) return;
+  var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-search-open]"));
+  if (!dialog || !dialog.showModal) {
+    // No search box in this browser: no button to open it.
+    buttons.forEach(function (button) {
+      button.hidden = true;
+    });
+    return;
+  }
 
   var input = document.getElementById("search-input");
   var list = document.getElementById("search-results");
   var empty = document.getElementById("search-empty");
-  var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-search-open]"));
   var limit = 12;
   var loading = null;
   var fuse = null;
   var active = -1;
 
   buttons.forEach(function (button) {
-    button.hidden = false;
     button.addEventListener("click", function () {
       // The button in the menu panel closes the panel first.
       var panel = button.closest(".menu-toggle");

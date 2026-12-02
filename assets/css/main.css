@@ -198,13 +198,21 @@ svg {
 
 /* Buttons */
 
+/* Used on links and on button elements: the latter lose the browser's own
+   border, background and font. */
+
 .btn {
   display: inline-block;
   padding: 13px 24px;
+  border: 0;
   border-radius: 6px;
+  background: none;
+  color: inherit;
+  font: inherit;
   font-weight: 500;
   text-decoration: none;
   white-space: nowrap;
+  cursor: pointer;
 }
 
 .btn--primary {
@@ -2415,6 +2423,14 @@ td:last-child {
   display: none !important;
 }
 
+/* What only works with scripts is hidden without them. assets/js/theme.js,
+   which runs before the page is drawn, sets "js" on the page, so these parts
+   are in place from the first frame. */
+
+html:not(.js) .needs-js {
+  display: none !important;
+}
+
 /* Wallets page: the filters on the left, the wallets on the right. */
 
 .wallets {
@@ -2432,15 +2448,16 @@ td:last-child {
   padding: 36px var(--pad) 40px;
 }
 
-.wallets__filters:not([hidden]) + .wallets__list {
+.wallets__list {
   align-self: stretch;
   border-left: 1px solid var(--line);
 }
 
-/* Without the filters, the list takes the whole width. */
+/* Without scripts there are no filters: the list takes the whole width. */
 
-.wallets__filters[hidden] + .wallets__list {
+html:not(.js) .wallets__list {
   grid-column: 1 / -1;
+  border: 0;
 }
 
 .wallets fieldset {
@@ -2686,10 +2703,19 @@ td:last-child {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 16px;
-  padding: 28px var(--pad) 48px;
+  gap: 18px;
+  padding: 36px var(--pad) 56px;
   border-top: 1px solid var(--line);
+  font-size: 18px;
   color: var(--muted);
+}
+
+.wallets__empty p {
+  margin: 0;
+}
+
+.wallets__empty .btn {
+  color: var(--fg);
 }
 
 @media (max-width: 900px) {
@@ -2703,7 +2729,7 @@ td:last-child {
     padding-bottom: 28px;
   }
 
-  .wallets__filters:not([hidden]) + .wallets__list {
+  .wallets__list {
     border-top: 1px solid var(--line);
     border-left: 0;
   }

@@ -3,6 +3,7 @@ sub: Send, receive and hold Bitcoin Cash with a wallet
 device: Device
 all: All devices
 cashtokens: Supports CashTokens
+known: Well known
 none: No wallets match these filters.
 clear: Clear filters
 mobile:

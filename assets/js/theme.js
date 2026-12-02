@@ -1,6 +1,9 @@
 // Theme: follow the device unless the visitor picked one with the button.
 (function () {
   var root = document.documentElement;
+  // Lets the styles show what only works with scripts (the "needs-js" class)
+  // before the page is drawn, so nothing appears late and moves the page.
+  root.classList.add("js");
   var device = window.matchMedia("(prefers-color-scheme: light)");
   var saved = null;
   try {
@@ -23,7 +26,6 @@
   document.addEventListener("DOMContentLoaded", function () {
     var button = document.getElementById("theme-toggle");
     if (!button) return;
-    button.hidden = false;
     button.addEventListener("click", function () {
       var next = current() === "light" ? "dark" : "light";
       // Picking what the device already asks for goes back to following it.
