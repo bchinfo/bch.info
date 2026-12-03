@@ -80,6 +80,22 @@
   logo: gem-wallet.svg
   url: https://gemwallet.com/
   devices: [mobile]
+- name: OPTN Wallet
+  desc: An Android wallet for Bitcoin Cash and CashTokens.
+  logo: optn-wallet.png
+  url: https://www.optnlabs.com/wallet
+  devices: [mobile]
+  cashtokens: true
+- name: Freedom Wallet
+  desc: A multi-asset mobile wallet with Bitcoin Cash support on iPhone and Android.
+  logo: freedom-wallet.png
+  url: https://www.freedomwallet.com/
+  devices: [mobile]
+- name: Flowee Pay
+  desc: A Bitcoin Cash wallet for payments on Android and Linux.
+  logo: flowee-pay.png
+  url: https://flowee.org/products/pay/
+  devices: [mobile, desktop]
 - name: Cashonize
   desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
   logo: cashonize.png
