@@ -91,6 +91,15 @@
   sources:
   - https://discord.gg/Bgq457hvtj
   category: social
+- name: BCH Bliss
+  url: https://bliss.cash/
+  desc: An annual conference in Ljubljana, Slovenia, celebrating the Bitcoin Cash
+    network upgrade with talks on current and upcoming projects.
+  checked: '2026-12-06'
+  review: source-checked
+  sources:
+  - https://bliss.cash/2026
+  category: social
 - name: BCH-1
   url: https://www.bch-1.org/
   category: organizations
