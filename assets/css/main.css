@@ -2106,6 +2106,68 @@ a.box__row:hover {
   gap: 8px;
 }
 
+/* A resource as a card in a grid of cells: its name, a line about it and an
+   arrow on the right (layouts/_partials/resource-card.html). */
+
+.resource-card {
+  position: relative;
+  gap: 10px;
+  padding-right: calc(var(--pad) + 36px);
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.resource-card:hover {
+  background: var(--hover);
+  color: var(--fg);
+}
+
+.resource-card .cell__title {
+  margin: 0;
+  font-size: 22px;
+}
+
+.resource-card__desc {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.resource-card__go {
+  position: absolute;
+  top: 50%;
+  right: var(--pad);
+  margin-top: -11px;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--green-text);
+  transition: transform 0.15s;
+}
+
+.resource-card:hover .resource-card__go {
+  transform: translateX(4px);
+}
+
+/* A grid of cards that something follows is closed by a line. */
+
+.cells:has(> .resource-card):not(:last-child) {
+  border-bottom: 1px solid var(--line);
+}
+
+/* The name of a group of cells, above them. */
+
+.cells-label {
+  padding: 30px var(--pad) 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+/* Text that follows a grid of cells keeps its distance from it. */
+
+.cells + .padded--flush {
+  padding-top: clamp(28px, 3.4vw, 44px);
+}
+
 .link-list--grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
@@ -3495,7 +3557,7 @@ a.opt {
 .filter-search::placeholder { color: var(--dim); opacity: 1; }
 
 /* Shared descriptions for resource and community links. */
-.link-list .resource__text { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; }
+.link-list a > .resource__text { display: flex; flex: 1; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 6px; min-width: 0; }
 .resource__text strong { font-weight: 500; }
 .link-list .resource__desc { display: block; font-size: 15px; line-height: 1.5; color: var(--muted); }
 

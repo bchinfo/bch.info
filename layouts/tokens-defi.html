@@ -26,7 +26,7 @@
 </section>
 <section class="section">
   <div class="section__head"><h2>{{ partial "t.html" "use.discover" }}</h2></div>
-  <div class="padded padded--flush link-list link-list--grid">{{ range .links }}{{ partial "resource-link.html" (dict "url" .url "name" (partial "name.html" .name)) }}{{ end }}</div>
+  <div class="cells cells--top">{{ range .links }}{{ partial "resource-card.html" (dict "url" .url "name" (partial "name.html" .name)) }}{{ end }}</div>
 </section>
 {{ end }}
 {{ end }}

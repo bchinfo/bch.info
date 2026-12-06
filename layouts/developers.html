@@ -15,11 +15,11 @@
 		<p>{{ partial "t.html" "developers.start-text" }}</p>
 		<p>{{ partial "t.html" "developers.start-practice" }}</p>
 	</div>
-	<div class="padded padded--flush link-list link-list--grid">
-		{{ partial "resource-link.html" (dict "name" (partial "t.html" "developers.start-cashscript") "url" "https://cashscript.org/docs/") }}
-		{{ partial "resource-link.html" (dict "name" (partial "t.html" "developers.start-lab") "url" "https://bch.ninja/docs/lab/") }}
-		{{ partial "resource-link.html" (dict "name" (partial "t.html" "developers.start-tools") "url" "/tools/") }}
-		{{ partial "resource-link.html" (dict "name" (partial "t.html" "developers.start-glossary") "url" "https://bch.ninja/docs/glossary/") }}
+	<div class="cells cells--top">
+		{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.start-cashscript") "url" "https://cashscript.org/docs/") }}
+		{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.start-lab") "url" "https://bch.ninja/docs/lab/") }}
+		{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.start-tools") "url" "/tools/") }}
+		{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.start-glossary") "url" "https://bch.ninja/docs/glossary/") }}
 	</div>
 	<div class="padded padded--flush prose">
 		<h3>{{ partial "t.html" "developers.start-essentials" }}</h3>
@@ -50,25 +50,23 @@
 	<div class="section__head"><h2>{{ partial "t.html" "developers.libraries-title" }}</h2></div>
 	<div class="padded prose"><p>{{ partial "t.html" "developers.libraries-text" }}</p></div>
 	{{ range $group := slice (dict "key" "libraries" "names" (slice "Mainnet" "libauth" "electrum-cash")) (dict "key" "middleware" "names" (slice "fulcrum (C++ electrumx)" "Chaingraph")) (dict "key" "reference" "names" (slice "Bitauth IDE" "Documentation.cash")) }}
-	<div class="padded padded--flush">
-		<h3>{{ partial "t.html" (printf "developers.libraries-group-%s" $group.key) }}</h3>
-		<div class="link-list link-list--grid">
+	<h3 class="label cells-label">{{ partial "t.html" (printf "developers.libraries-group-%s" $group.key) }}</h3>
+	<div class="cells cells--top">
 		{{ range $name := $group.names }}
 			{{ $resource := index $resources $name }}
 			{{ $display := index $displayNames $name | default $name }}
 			{{ $url := index $guideURLs $name | default $resource.url }}
-			{{ partial "resource-link.html" (merge $resource (dict "name" $display "url" $url)) }}
+			{{ partial "resource-card.html" (merge $resource (dict "name" $display "url" $url)) }}
 		{{ end }}
 		{{ if eq $group.key "reference" }}
-			{{ partial "resource-link.html" (dict "name" (partial "t.html" "developers.reference-opcodes") "url" "https://bch.ninja/docs/opcodes/" "desc" (partial "t.html" "developers.reference-opcodes-desc")) }}
-			{{ partial "resource-link.html" (index $resources "vm.cash") }}
-			{{ partial "resource-link.html" (dict "name" (partial "t.html" "developers.reference-tokens") "url" "https://cashtokens.org/" "desc" (partial "t.html" "developers.reference-tokens-desc")) }}
-		{{ end }}
-		</div>
-		{{ if eq $group.key "middleware" }}
-		<p>{{ partial "t.html" "developers.libraries-infrastructure" }} <a href="https://bch.ninja/docs/infrastructure/">{{ partial "t.html" "developers.libraries-infrastructure-link" }}</a></p>
+			{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.reference-opcodes") "url" "https://bch.ninja/docs/opcodes/" "desc" (partial "t.html" "developers.reference-opcodes-desc")) }}
+			{{ partial "resource-card.html" (index $resources "vm.cash") }}
+			{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.reference-tokens") "url" "https://cashtokens.org/" "desc" (partial "t.html" "developers.reference-tokens-desc")) }}
 		{{ end }}
 	</div>
+	{{ if eq $group.key "middleware" }}
+	<div class="padded padded--flush prose"><p>{{ partial "t.html" "developers.libraries-infrastructure" }} <a href="https://bch.ninja/docs/infrastructure/">{{ partial "t.html" "developers.libraries-infrastructure-link" }}</a></p></div>
+	{{ end }}
 	{{ end }}
 	<div class="padded padded--flush prose">
 		<h3>{{ partial "t.html" "developers.libraries-group-wallets" }}</h3>
@@ -81,20 +79,20 @@
 </section>
 <section class="section" id="smart-contracts">
 	<div class="section__head"><div class="section__title"><h2>{{ partial "t.html" "developers.smart-contracts" }}</h2><p class="section__text">{{ partial "t.html" "developers.contracts-text" }}</p></div></div>
-	<div class="padded padded--flush link-list link-list--grid">
+	<div class="cells cells--top">
 		{{ range $name := slice "cashscript" "CashScript Playground" "SolidCash" }}
 			{{ $resource := index $resources $name }}
 			{{ $display := index $displayNames $name | default $name }}
 			{{ $url := index $guideURLs $name | default $resource.url }}
-			{{ partial "resource-link.html" (merge $resource (dict "name" $display "url" $url)) }}
+			{{ partial "resource-card.html" (merge $resource (dict "name" $display "url" $url)) }}
 		{{ end }}
-		{{ partial "resource-link.html" (dict "name" (partial "t.html" "developers.contracts-limitations") "url" "https://github.com/solidcash/solidcash") }}
+		{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.contracts-limitations") "url" "https://github.com/solidcash/solidcash") }}
 	</div>
 	<div class="padded padded--flush prose"><p>{{ partial "t.html" "developers.contracts-testing" }}</p></div>
-	<div class="padded padded--flush link-list link-list--grid">
-		{{ partial "resource-link.html" (dict "name" (partial "t.html" "developers.contracts-script") "url" "https://bch.ninja/docs/script/") }}
-		{{ partial "resource-link.html" (dict "name" (partial "t.html" "developers.contracts-examples") "url" "https://bch.ninja/docs/cashscript/") }}
-		{{ partial "resource-link.html" (dict "name" (partial "t.html" "developers.contracts-vm-limits") "url" "https://bch.ninja/docs/opcodes/") }}
+	<div class="cells cells--top">
+		{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.contracts-script") "url" "https://bch.ninja/docs/script/") }}
+		{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.contracts-examples") "url" "https://bch.ninja/docs/cashscript/") }}
+		{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.contracts-vm-limits") "url" "https://bch.ninja/docs/opcodes/") }}
 	</div>
 	<details class="padded">
 		<summary>{{ partial "t.html" "developers.contracts-more" }}</summary>
@@ -105,14 +103,14 @@
 </section>
 <section class="section" id="node-software">
 	<div class="section__head"><div class="section__title"><h2>{{ partial "t.html" "developers.nodes-title" }}</h2><p class="section__text">{{ partial "t.html" "developers.nodes-text" }}</p></div></div>
-	<div class="padded padded--flush link-list link-list--grid">{{ range hugo.Data.nodes }}{{ range where .items "review" "ne" "needs-review" }}{{ partial "resource-link.html" . }}{{ end }}{{ end }}</div>
+	<div class="cells cells--top">{{ range hugo.Data.nodes }}{{ range where .items "review" "ne" "needs-review" }}{{ partial "resource-card.html" . }}{{ end }}{{ end }}</div>
 </section>
 <section class="section" id="protocol">
 	<div class="section__head"><div class="section__title"><h2>{{ partial "t.html" "developers.protocol-title" }}</h2><p class="section__text">{{ partial "t.html" "developers.protocol-text" }}</p></div></div>
-	<div class="padded padded--flush link-list link-list--grid">
-		{{ partial "resource-link.html" (dict "name" "CHIPs and the upgrade process" "url" "/chips/") }}
-		{{ partial "resource-link.html" (dict "name" "CashTokens specifications" "url" "https://cashtokens.org/") }}
-		{{ partial "resource-link.html" (dict "name" "CashAddr specification" "url" "/specifications/") }}
+	<div class="cells cells--top">
+		{{ partial "resource-card.html" (dict "name" "CHIPs and the upgrade process" "url" "/chips/") }}
+		{{ partial "resource-card.html" (dict "name" "CashTokens specifications" "url" "https://cashtokens.org/") }}
+		{{ partial "resource-card.html" (dict "name" "CashAddr specification" "url" "/specifications/") }}
 	</div>
 </section>
 <p class="credit">{{ partial "t.html" "developers.thanks-prefix" }} <a href="https://bch.ninja/docs/">BCH Ninja</a>, <a href="https://documentation.cash/">Documentation.cash</a>, <a href="https://ethereum.org/en/developers/docs/evm/">Ethereum.org</a> {{ partial "t.html" "developers.thanks-suffix" }}</p>
