@@ -1084,6 +1084,7 @@ svg {
 
 .strip span {
   padding: 16px 8px;
+  padding-inline-start: clamp(16px, 4vw, 40px);
   text-align: center;
 }
 
