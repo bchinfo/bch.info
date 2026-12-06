@@ -3482,9 +3482,9 @@ a.opt {
   }
 }
 
-/* Wallet name search shares the existing filter column. */
-.wallets__search { display: flex; flex-direction: column; gap: 8px; font-size: 16px; }
-.wallets__search input { width: 100%; min-width: 0; padding: 12px; border: 1px solid var(--outline); border-radius: 6px; background: var(--bg); color: var(--fg); font: inherit; }
+/* The search box of a filtered list (layouts/_partials/filter-search.html). */
+.filter-search { width: 100%; min-width: 0; padding: 12px; border: 1px solid var(--outline); border-radius: 6px; background: var(--bg); color: var(--fg); font: inherit; font-size: 16px; }
+.filter-search::placeholder { color: var(--dim); opacity: 1; }
 
 /* Shared descriptions for resource and community links. */
 .link-list .resource__text { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; }

@@ -4,7 +4,7 @@
 	{{- /* The filters only work with scripts (assets/js/wallets.js): without
 	       scripts they are hidden and the page lists every wallet. */}}
 	<form class="wallets__filters needs-js" id="wallet-filters">
-		<label class="wallets__search">{{ partial "t.html" "wallets.search" }}<input type="search" name="query" aria-controls="wallet-list" autocomplete="off"></label>
+		{{ partial "filter-search.html" (dict "key" "wallets.search" "list" "wallet-list") }}
 		<p class="muted">{{ partial "t.html" "wallets.filter-help" }}</p>
 		<fieldset>
 			<legend class="label">{{ partial "t.html" "wallets.device" }}</legend>

@@ -3,7 +3,7 @@
 {{ $entries := partial "ecosystem-entries.html" . }}
 <section class="section directory">
 	<form id="ecosystem-filters" class="directory__filters needs-js">
-		<label class="wallets__search">{{ partial "t.html" "ecosystem.search" }}<input type="search" name="query" aria-controls="ecosystem-list" autocomplete="off"></label>
+		{{ partial "filter-search.html" (dict "key" "ecosystem.search" "list" "ecosystem-list") }}
 		<fieldset><legend class="label">{{ partial "t.html" "ecosystem.category" }}</legend>
 		{{ range hugo.Data.ecosystem_categories }}
 			{{ $categoryCount := len $entries }}
