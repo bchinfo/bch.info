@@ -3535,3 +3535,7 @@ html:not(.js) .directory__list { grid-column: 1 / -1; border: 0; }
   aspect-ratio: 3 / 2;
   border-radius: 8px;
 }
+
+/* Approved mint coin markers in the homepage principles strip. */
+.strip > span { display: flex; align-items: center; gap: 10px; }
+.strip .principle-mint-coin { display: block; flex: 0 0 24px; width: 24px; height: 24px; }
