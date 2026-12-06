@@ -39,5 +39,6 @@
 		<div class="wallets__empty" id="ecosystem-empty" data-default-text="{{ partial "t.html" "ecosystem.none" }}" data-services-text="{{ partial "t.html" "ecosystem.services-empty" }}" hidden><p>{{ partial "t.html" "ecosystem.none" }}</p></div>
 	</div>
 </section>
+{{ partial "ecosystem-criteria.html" . }}
 {{ end }}
 {{ define "scripts" }}{{ partial "script.html" "js/ecosystem.js" }}{{ end }}

@@ -14,3 +14,16 @@ more-title: Explore further
 more-text: For a wider inventory and additional perspectives, browse these independently maintained directories. Their listings and rankings are their own.
 curated-notice: This is a curated selection. For more projects, check out
 community-links: Community links
+selection-purpose: This page highlights a selective set of Bitcoin Cash projects. It is not a complete directory of every BCH project or every product in production.
+criteria-title: Listing criteria
+criteria-team-title: Active team.
+criteria-team: The team actively maintains the product.
+criteria-live-title: Live and usable.
+criteria-live: At least in public beta, with a product an individual can try today and complete a useful, tangible action.
+criteria-recent-title: Recent evidence.
+criteria-recent: The website shows dated evidence of product activity within the past 12 months.
+criteria-quality-title: Production-quality experience.
+criteria-quality: A polished, functional interface, clear instructions and working core features.
+criteria-exclusions: Landing pages, waitlists, private previews and local builds do not qualify.
+criteria-date-note: A current-year copyright stamp can support the activity check, but does not prove the product works.
+criteria-editorial: These criteria guide our manual review. Meeting them does not guarantee inclusion; listings remain an editorial selection, not an endorsement.

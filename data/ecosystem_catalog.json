@@ -59,22 +59,6 @@
     "url": "https://kth.cash/"
   },
   {
-    "id": "bitcoin-verde",
-    "category": "nodes",
-    "logo_key": "bitcoin-verde",
-    "source_refs": [
-      "source-row-0785",
-      "source-row-0786",
-      "source-row-0787",
-      "source-row-1038"
-    ],
-    "source_entity_id": "proposed-bitcoin-verde",
-    "name": "Bitcoin Verde",
-    "url": "https://bitcoinverde.org/",
-    "description": "An alternative Bitcoin Cash full-node implementation.",
-    "status_note": "Availability and current release compatibility unverified."
-  },
-  {
     "id": "3xpl",
     "category": "explorers",
     "logo_key": "3xpl",
@@ -196,22 +180,6 @@
     },
     "description": "A BCH explorer with transaction and CashTokens lookup routes.",
     "status_note": "Current lookup availability unverified."
-  },
-  {
-    "id": "tokenview",
-    "category": "explorers",
-    "logo_key": "tokenview",
-    "source_refs": [
-      "source-row-0012",
-      "source-row-1064"
-    ],
-    "source_entity_id": "existing-explorers-tokenview",
-    "canonical_ref": {
-      "inventory": "explorers",
-      "name": "Tokenview"
-    },
-    "description": "The Bitcoin Cash explorer from the multi-chain Tokenview service.",
-    "status_note": "Recent BCH block data did not load during verification."
   },
   {
     "id": "binance",

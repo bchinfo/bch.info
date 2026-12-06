@@ -1,11 +1,11 @@
 {{ define "main" }}
 {{ partial "page-head.html" . }}
 <section class="section">
-	<div class="padded prose">
+	<div class="padded prose comparison-article">
 		{{ range split (partial "t.html" "comparison.intro") "\n\n" }}<p>{{ . }}</p>{{ end }}
 		{{ range slice "payments" "channels" "capacity" "contracts" "tokens" "development" }}
 		<h2 id="{{ . }}">{{ partial "t.html" (printf "comparison.%s.title" .) }}</h2>
-		{{ range split (partial "t.html" (printf "comparison.%s.text" .)) "\n\n" }}<p>{{ . }}</p>{{ end }}
+		{{ partial "t.html" (printf "comparison.%s.text" .) | markdownify }}
 		{{ end }}
 		<h2 id="overview">{{ partial "t.html" "comparison.overview.title" }}</h2>
 		<div class="table-wrap" tabindex="0" role="region" aria-labelledby="overview">

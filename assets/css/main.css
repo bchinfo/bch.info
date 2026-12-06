@@ -3527,7 +3527,8 @@ html:not(.js) .directory__list { grid-column: 1 / -1; border: 0; }
 .token-project small { display: block; margin-top: .35rem; line-height: 1.5; }
 .token-project:hover strong, .token-project:focus-visible strong { text-decoration: underline; }
 
-.introduction-article img {
+.introduction-article img,
+.comparison-article img {
   display: block;
   width: min(100%, 36rem);
   height: auto;
