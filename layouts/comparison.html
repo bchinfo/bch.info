@@ -19,11 +19,12 @@
 			<a class="btn btn--outline" href="{{ "ecosystem/" | relLangURL }}">{{ partial "name.html" "Explore Applications" }} →</a>
 			<a class="btn btn--outline" href="{{ "developers/" | relLangURL }}">{{ partial "name.html" "Developer Resources" }} →</a>
 		</div>
-		<div class="link-cells">
-			<a href="{{ "about-bitcoin-cash/" | relLangURL }}">{{ partial "name.html" "About Bitcoin Cash" }} →</a>
-			<a href="{{ "technology-stack/" | relLangURL }}">{{ partial "name.html" "Bitcoin Cash Technology Stack" }} →</a>
-		</div>
 	</div>
+	{{- /* Further reading: full-width cells closing the section, like on the other pages. */}}
+	<nav class="link-cells" aria-label="{{ partial "t.html" "mission.further" }}">
+		<a href="{{ "about-bitcoin-cash/" | relLangURL }}"><span>{{ partial "name.html" "About Bitcoin Cash" }}</span><span aria-hidden="true">→</span></a>
+		<a href="{{ "technology-stack/" | relLangURL }}"><span>{{ partial "name.html" "Bitcoin Cash Technology Stack" }}</span><span aria-hidden="true">→</span></a>
+	</nav>
 </section>
 <section class="section">
 	<div class="padded prose">

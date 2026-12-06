@@ -7,18 +7,18 @@
 		<h2 id="{{ . }}">{{ partial "t.html" (printf "introduction.%s.title" .) }}</h2>
 		{{ partial "t.html" (printf "introduction.%s.text" .) | markdownify }}
 		{{ end }}
+		{{- /* The next steps, as the end of the last section ("Using Bitcoin Cash"). */}}
+		<ul>
+			<li><a href="{{ "wallets/" | relLangURL }}">{{ partial "name.html" "Choose a Wallet" }}</a></li>
+			<li><a href="{{ "buy-sell/" | relLangURL }}">{{ partial "name.html" "Get BCH" }}</a></li>
+			<li><a href="{{ "ecosystem/" | relLangURL }}">{{ partial "name.html" "Explore Applications" }}</a></li>
+		</ul>
 	</div>
-	<div class="padded padded--flush">
-		<div class="btn-row">
-			<a class="btn btn--primary" href="{{ "wallets/" | relLangURL }}">{{ partial "name.html" "Choose a Wallet" }} →</a>
-			<a class="btn btn--outline" href="{{ "buy-sell/" | relLangURL }}">{{ partial "name.html" "Get BCH" }} →</a>
-			<a class="btn btn--outline" href="{{ "ecosystem/" | relLangURL }}">{{ partial "name.html" "Explore Applications" }} →</a>
-		</div>
-		<div class="link-cells">
-			<a href="{{ "about/" | relLangURL }}">{{ partial "name.html" "The Case for Bitcoin Cash" }} →</a>
-			<a href="{{ "upgrade-history/" | relLangURL }}">{{ partial "name.html" "Full Upgrade Timeline" }} →</a>
-			<a href="{{ "technology-stack/" | relLangURL }}">{{ partial "name.html" "Bitcoin Cash Technology Stack" }} →</a>
-		</div>
-	</div>
+	{{- /* Further reading: full-width cells closing the section, like on the other pages. */}}
+	<nav class="link-cells" aria-label="{{ partial "t.html" "mission.further" }}">
+		<a href="{{ "about/" | relLangURL }}"><span>{{ partial "name.html" "The Case for Bitcoin Cash" }}</span><span aria-hidden="true">→</span></a>
+		<a href="{{ "upgrade-history/" | relLangURL }}"><span>{{ partial "name.html" "Full Upgrade Timeline" }}</span><span aria-hidden="true">→</span></a>
+		<a href="{{ "technology-stack/" | relLangURL }}"><span>{{ partial "name.html" "Bitcoin Cash Technology Stack" }}</span><span aria-hidden="true">→</span></a>
+	</nav>
 </section>
 {{ end }}
