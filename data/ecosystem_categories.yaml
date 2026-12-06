@@ -6,8 +6,6 @@
   name: Block Explorers
 - id: exchanges
   name: Exchanges
-- id: wallets
-  name: Wallets
 - id: payments
   name: Payments & Commerce
 - id: places-to-spend

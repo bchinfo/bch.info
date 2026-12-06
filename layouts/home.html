@@ -175,7 +175,7 @@
 	<div class="section__head"><h2 id="home-ecosystem-title">{{ partial "t.html" "index.ecosystem.title" }}</h2></div>
 	<nav class="home-directory__links" aria-label="{{ partial "t.html" "index.ecosystem.title" }}">
 		<a class="home-directory__link" href="{{ "ecosystem/" | relLangURL }}"><span>{{ partial "t.html" "index.ecosystem.cta" }}</span><span aria-hidden="true">→</span></a>
-		{{ range slice (dict "key" "wallets" "url" "ecosystem/#wallets") (dict "key" "exchanges" "url" "ecosystem/#exchanges") (dict "key" "nodes" "url" "ecosystem/#nodes") (dict "key" "explorers" "url" "ecosystem/#explorers") (dict "key" "defi" "url" "ecosystem/#defi") (dict "key" "apps" "url" "ecosystem/#games") (dict "key" "tools" "url" "ecosystem/#tools") (dict "key" "community" "url" "community/") }}
+		{{ range slice (dict "key" "wallets" "url" "wallets/") (dict "key" "exchanges" "url" "ecosystem/#exchanges") (dict "key" "nodes" "url" "ecosystem/#nodes") (dict "key" "explorers" "url" "ecosystem/#explorers") (dict "key" "defi" "url" "ecosystem/#defi") (dict "key" "apps" "url" "ecosystem/#games") (dict "key" "tools" "url" "ecosystem/#tools") (dict "key" "community" "url" "community/") }}
 		<a class="home-directory__link" href="{{ .url | relLangURL }}"><span>{{ partial "t.html" (printf "index.ecosystem.%s" .key) }}</span><span aria-hidden="true">→</span></a>
 		{{ end }}
 		<a class="home-directory__link" href="{{ "why-bitcoin-cash/" | relLangURL }}"><span>{{ partial "t.html" "index.hero-why" }}</span><span aria-hidden="true">→</span></a>

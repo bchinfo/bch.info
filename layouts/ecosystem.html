@@ -10,6 +10,9 @@
 			{{ if ne .id "all" }}{{ $categoryCount = len (where $entries "categories" "intersect" (slice .id)) }}{{ end }}
 			<label id="{{ .id }}" class="opt"><input type="radio" name="category" value="{{ .id }}"{{ if eq .id "all" }} checked{{ end }}><span class="opt__text"><b>{{ partial "name.html" .name }}</b> <span class="muted">{{ $categoryCount }}</span></span></label>
 		{{ end }}
+		{{- /* Wallets are not listed here: they have their own page, which is the
+		       one place they are kept (data/wallets.yaml). */}}
+		<a class="opt" href="{{ "wallets/" | relLangURL }}"><span class="opt__text"><b>{{ partial "t.html" "index.ecosystem.wallets" }}</b></span><span aria-hidden="true">→</span></a>
 		</fieldset>
 		<button class="btn btn--outline btn--small" type="reset">{{ partial "t.html" "ecosystem.clear" }}</button>
 	</form>

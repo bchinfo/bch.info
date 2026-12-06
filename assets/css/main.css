@@ -2628,6 +2628,12 @@ html:not(.js) .wallets__list {
   pointer-events: none;
 }
 
+/* A choice that is a link to another page. */
+
+a.opt {
+  text-decoration: none;
+}
+
 .opt:hover {
   background: var(--hover);
   color: var(--fg);

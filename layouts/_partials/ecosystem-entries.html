@@ -1,6 +1,6 @@
 {{- /* Ecosystem presentation overlay. Canonical inventories remain owned by their existing journeys. */ -}}
 {{- $entries := slice -}}
-{{- $kinds := dict "nodes" "Node implementation" "explorers" "Block explorer" "exchanges" "Exchange" "wallets" "Wallet" "payments" "Payments & Commerce" "places-to-spend" "Merchant map" "defi" "DeFi & CashTokens" "tools" "Tools & Infrastructure" "games" "Games & Social" -}}
+{{- $kinds := dict "nodes" "Node implementation" "explorers" "Block explorer" "exchanges" "Exchange" "payments" "Payments & Commerce" "places-to-spend" "Merchant map" "defi" "DeFi & CashTokens" "tools" "Tools & Infrastructure" "games" "Games & Social" -}}
 {{- range hugo.Data.ecosystem_catalog -}}
 	{{- $overlay := . -}}
 	{{- $base := dict -}}
