@@ -14,7 +14,7 @@
   - name: Send & Receive
     url: /send-receive/
   - name: Buy or Sell BCH
-    url: /buy-sell/
+    url: /exchanges/
   - name: Use Bitcoin Cash
     url: /use-bitcoin-cash/
   - name: Tokens & DeFi
@@ -43,14 +43,14 @@
   - name: Block Explorers
     url: /ecosystem/#explorers
   - name: Exchanges
-    url: /ecosystem/#exchanges
+    url: /exchanges/
   footerItems:
   - name: Nodes
     url: /ecosystem/#nodes
   - name: Block Explorers
     url: /ecosystem/#explorers
   - name: Exchanges
-    url: /ecosystem/#exchanges
+    url: /exchanges/
   - name: Ecosystem
     url: /ecosystem/
   - name: Payments & Commerce

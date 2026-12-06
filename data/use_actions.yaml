@@ -6,12 +6,8 @@
       url: /tools/cashaddr/
     - name: Block explorers
       url: /ecosystem/#explorers
-- id: buy-sell
-  links:
-    - name: Browse exchanges
-      url: /ecosystem/#exchanges
-    - name: Paytaca peer-to-peer exchange
-      url: https://www.paytaca.com/applications/wallet
+- id: exchanges
+  links: []
 - id: use-bitcoin-cash
   activities:
     - id: spend

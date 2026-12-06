@@ -1,0 +1,10 @@
+{{- /* The logo tile of a row in a finder (wallets, exchanges): the picture at
+       "src" (a path under static/), or the first letter of "name" when there is
+       none. "lazy" loads the picture only when the row comes near the screen. */ -}}
+<span class="wallet-row__logo">
+	{{- with .src }}
+		<img src="{{ . | relURL }}" alt="" width="28" height="28"{{ if $.lazy }} loading="lazy"{{ end }}>
+	{{- else }}
+		<span aria-hidden="true">{{ substr .name 0 1 }}</span>
+	{{- end }}
+</span>

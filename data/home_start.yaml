@@ -10,7 +10,7 @@ cards:
     url: /wallets/
     subKey: wallets.sub
   - name: Buy Bitcoin Cash
-    url: /buy-sell/
+    url: /exchanges/
     subKey: index.buy-sub
   - name: Use Bitcoin Cash
     url: /use-bitcoin-cash/

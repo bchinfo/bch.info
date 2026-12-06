@@ -6,9 +6,8 @@ wallets:
 send-receive:
   title: Send & Receive
   text: Find your BCH receiving address, share it with the sender and check the payment in your wallet.
-buy-sell:
+exchanges:
   title: Buy or Sell BCH
-  text: More than 100 exchanges worldwide support Bitcoin Cash. Our exchange list is a curated selection and is not exhaustive. Compare services available in your country, their fees, payment methods and withdrawal rules. When withdrawing, choose native Bitcoin Cash (BCH) and verify the receiving address. An exchange account and a wallet where you hold the keys have different custody arrangements.
 spend:
   title: Spend Bitcoin Cash
   text: Find a merchant, confirm that it currently accepts BCH, and follow its invoice or checkout instructions. Check the amount, currency conversion and payment expiry before sending. Keep your transaction ID for payment support.

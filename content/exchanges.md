@@ -1,6 +1,6 @@
 ---
-layout: ecosystem-redirect
+layout: exchanges
 titleKey: exchanges.title
-redirectTo: /ecosystem/#exchanges
-canonical: /ecosystem/
+subKey: exchanges.sub
+noteKey: footer.third-party-note
 ---

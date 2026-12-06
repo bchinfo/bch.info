@@ -72,11 +72,8 @@
 {{- end }}
 
 {{- if eq .Layout "exchanges" }}
-{{- range where hugo.Data.exchanges.recommended "review" "ne" "needs-review" }}
-{{- $entries = $entries | append (dict "t" .name "s" $title "u" $url) }}
-{{- end }}
-{{- range where hugo.Data.exchanges.exchanges "review" "ne" "needs-review" }}
-{{- $entries = $entries | append (dict "t" .name "s" $title "u" $url) }}
+{{- range where hugo.Data.exchanges "review" "ne" "needs-review" }}
+{{- $entries = $entries | append (dict "t" .name "x" (.desc | default "") "k" (partial "t.html" (printf "exchanges.%s.title" .type)) "s" $title "u" $url) }}
 {{- end }}
 {{- end }}
 

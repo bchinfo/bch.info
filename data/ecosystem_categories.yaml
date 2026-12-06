@@ -4,8 +4,6 @@
   name: Nodes
 - id: explorers
   name: Block Explorers
-- id: exchanges
-  name: Exchanges
 - id: payments
   name: Payments & Commerce
 - id: places-to-spend

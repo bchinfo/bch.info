@@ -5,7 +5,6 @@
   const rows = Array.from(document.querySelectorAll("#ecosystem-list .directory-row"));
   const count = document.getElementById("ecosystem-count");
   const empty = document.getElementById("ecosystem-empty");
-  const exchangeNotice = document.getElementById("ecosystem-exchange-notice");
 
   function update() {
     const query = form.elements.query.value.trim().toLocaleLowerCase();
@@ -19,7 +18,6 @@
     });
     count.textContent = shown;
     empty.hidden = shown > 0;
-    if (exchangeNotice) exchangeNotice.hidden = category !== "exchanges";
   }
 
   function fromHash() {

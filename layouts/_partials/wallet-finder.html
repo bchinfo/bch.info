@@ -1,9 +1,9 @@
 {{- $devices := slice "mobile" "desktop" "web" "hardware" "paper" }}
 {{- $wallets := hugo.Data.wallets }}
 <section class="section wallets">
-	{{- /* The filters only work with scripts (assets/js/wallets.js): without
+	{{- /* The filters only work with scripts (assets/js/finder.js): without
 	       scripts they are hidden and the page lists every wallet. */}}
-	<form class="wallets__filters needs-js" id="wallet-filters">
+	<form class="wallets__filters needs-js" id="wallet-filters" data-field="device">
 		{{ partial "filter-search.html" (dict "key" "wallets.search" "list" "wallet-list") }}
 		<p class="muted">{{ partial "t.html" "wallets.filter-help" }}</p>
 		<fieldset>
@@ -42,13 +42,9 @@
 			{{- $tokens := slice }}
 			{{- if reflect.IsSlice .cashtokens }}{{ $tokens = .cashtokens }}{{ else if .cashtokens }}{{ $tokens = .devices }}{{ end }}
 			<a class="wallet-row" href="{{ .url }}" target="_blank" rel="noopener" data-name="{{ .name }}" data-url="{{ .url }}" data-devices="{{ delimit .devices " " }}" {{- range $device, $url := .links }} data-url-{{ $device }}="{{ $url }}"{{ end }}{{ with $tokens }} data-cashtokens="{{ delimit . " " }}"{{ end }}{{ if .known }} data-known{{ end }}>
-				<span class="wallet-row__logo">
-					{{- with .logo }}
-						<img src="{{ printf "img/wallets/%s" . | relURL }}" alt="" width="28" height="28"{{ if ge $i 8 }} loading="lazy"{{ end }}>
-					{{- else }}
-						<span aria-hidden="true">{{ substr .name 0 1 }}</span>
-					{{- end }}
-				</span>
+				{{- $logo := "" }}
+				{{- with .logo }}{{ $logo = printf "img/wallets/%s" . }}{{ end }}
+				{{ partial "finder-logo.html" (dict "src" $logo "name" .name "lazy" (ge $i 8)) }}
 				<span class="wallet-row__text">
 					<span class="wallet-row__name">{{ .name }}</span>
 					{{- with .desc }}
