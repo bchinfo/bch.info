@@ -509,6 +509,7 @@ svg {
 }
 
 .ext-icon {
+  display: inline-block;
   flex: none;
   fill: none;
   stroke: currentColor;
@@ -519,6 +520,13 @@ svg {
 
 .nav-ext .ext-icon {
   opacity: 0.7;
+}
+
+/* In running text the arrow follows the link's last word, on the same line. */
+
+p .ext-icon,
+li .ext-icon {
+  margin-left: 4px;
 }
 
 /* In a button the arrow sits just after the label. */
