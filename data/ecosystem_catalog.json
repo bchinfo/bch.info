@@ -523,19 +523,269 @@
     ]
   },
   {
-    "id": "bitcoin-com-paper-wallets",
-    "category": "wallets",
-    "logo_key": "bitcoin-com-paper-wallets",
+    "id": "thorswap",
+    "name": "THORSwap",
+    "url": "https://thorswap.finance/",
+    "description": "A self-custodial interface for swapping native BCH across blockchains.",
+    "kind": "Swap interface",
     "source_refs": [
-      "source-row-0053",
-      "source-row-0459",
-      "source-row-0460",
-      "source-row-0916"
+      "source-row-0199",
+      "source-row-0338",
+      "source-row-0532"
     ],
-    "source_entity_id": "existing-wallets-bitcoin-com-paper-wallets",
+    "source_entity_id": "proposed-thorswap",
+    "category": "exchanges",
+    "logo_key": "thorswap"
+  },
+  {
+    "id": "buda",
+    "name": "Buda",
+    "url": "https://www.buda.com/chile",
+    "description": "A cryptocurrency exchange with a BCH market priced in Chilean pesos.",
+    "kind": "Spot exchange",
+    "source_refs": [
+      "source-row-0209",
+      "source-row-0348"
+    ],
+    "source_entity_id": "proposed-buda",
+    "category": "exchanges",
+    "logo_key": "buda"
+  },
+  {
+    "id": "shapeshift",
+    "name": "ShapeShift",
+    "url": "https://app.shapeshift.com/",
+    "description": "A self-custodial swap interface that routes native BCH trades across chains.",
+    "kind": "Swap interface",
+    "source_refs": [
+      "source-row-0018",
+      "source-row-0213",
+      "source-row-0352"
+    ],
+    "source_entity_id": "existing-exchanges-shapeshift",
+    "category": "exchanges",
+    "logo_key": "shapeshift"
+  },
+  {
+    "id": "cex-io",
+    "name": "CEX.IO",
+    "url": "https://cex.io/buy-bitcoin-cash",
+    "description": "A cryptocurrency exchange with a BCH/USD spot market.",
+    "kind": "Spot exchange",
+    "source_refs": [
+      "source-row-0015",
+      "source-row-0214",
+      "source-row-0353"
+    ],
+    "source_entity_id": "existing-exchanges-cex-io",
+    "category": "exchanges",
+    "logo_key": "cex-io"
+  },
+  {
+    "id": "korbit",
+    "name": "Digital X (formerly Korbit)",
+    "url": "https://digitalx.miraeasset.com/",
+    "description": "A South Korean cryptocurrency exchange with a BCH/KRW spot market.",
+    "kind": "Spot exchange",
+    "source_refs": [
+      "source-row-0215",
+      "source-row-0354"
+    ],
+    "source_entity_id": "proposed-korbit",
+    "category": "exchanges",
+    "logo_key": "korbit"
+  },
+  {
+    "id": "changelly",
+    "name": "Changelly",
+    "url": "https://changelly.com/exchange/btc/bch",
+    "description": "A crypto swap service for exchanging native BCH with other cryptocurrencies.",
+    "kind": "Swap service",
+    "source_refs": [
+      "source-row-0217",
+      "source-row-0356",
+      "source-row-0937"
+    ],
+    "source_entity_id": "proposed-changelly",
+    "category": "exchanges",
+    "logo_key": "changelly"
+  },
+  {
+    "id": "paribu",
+    "name": "Paribu",
+    "url": "https://www.paribu.com/en/markets/bch_usdt",
+    "description": "A Turkish cryptocurrency exchange with BCH markets in Turkish lira and USDT.",
+    "kind": "Spot exchange",
+    "source_refs": [
+      "source-row-0221",
+      "source-row-0360"
+    ],
+    "source_entity_id": "proposed-paribu",
+    "category": "exchanges",
+    "logo_key": "paribu"
+  },
+  {
+    "id": "bitcoinvn",
+    "name": "BitcoinVN",
+    "url": "https://bitcoinvn.io/?deposit=bch&settle=btc",
+    "description": "A Vietnam-based crypto swap service with native BCH support.",
+    "kind": "Swap service",
+    "source_refs": [
+      "source-row-0034",
+      "source-row-0222",
+      "source-row-0361",
+      "source-row-0531",
+      "source-row-0936"
+    ],
+    "source_entity_id": "existing-exchanges-bitcoinvn",
+    "category": "exchanges",
+    "logo_key": "bitcoinvn"
+  },
+  {
+    "id": "poloniex",
+    "name": "Poloniex",
+    "url": "https://www.poloniex.com/trade/BCH_USDT",
+    "description": "A cryptocurrency exchange with a BCH/USDT spot market.",
+    "kind": "Spot exchange",
+    "source_refs": [
+      "source-row-0226",
+      "source-row-0365"
+    ],
+    "source_entity_id": "proposed-poloniex",
+    "category": "exchanges",
+    "logo_key": "poloniex"
+  },
+  {
+    "id": "independent-reserve",
+    "name": "Independent Reserve",
+    "url": "https://www.independentreserve.com/au/markets",
+    "description": "A cryptocurrency exchange with a BCH market priced in Australian dollars.",
+    "kind": "Spot exchange",
+    "source_refs": [
+      "source-row-0229",
+      "source-row-0368"
+    ],
+    "source_entity_id": "proposed-independent-reserve",
+    "category": "exchanges",
+    "logo_key": "independent-reserve"
+  },
+  {
+    "id": "changenow",
+    "name": "ChangeNOW",
+    "url": "https://changenow.io/currencies/bitcoin-cash/bitcoin",
+    "description": "A crypto swap service with quotes for native BCH pairs.",
+    "kind": "Swap service",
+    "source_refs": [
+      "source-row-0028",
+      "source-row-0230",
+      "source-row-0369"
+    ],
+    "source_entity_id": "existing-exchanges-changenow",
+    "category": "exchanges",
+    "logo_key": "changenow"
+  },
+  {
+    "id": "stealthex",
+    "name": "StealthEX",
+    "url": "https://stealthex.io/coin/bitcoin-cash/",
+    "description": "A crypto swap service for exchanging native BCH with other cryptocurrencies.",
+    "kind": "Swap service",
+    "source_refs": [
+      "source-row-0238",
+      "source-row-0377"
+    ],
+    "source_entity_id": "proposed-stealthex",
+    "category": "exchanges",
+    "logo_key": "stealthex"
+  },
+  {
+    "id": "simpleswap",
+    "name": "SimpleSwap",
+    "url": "https://simpleswap.io/crypto-to-crypto/btc-bch",
+    "description": "A crypto swap service with native BCH pairs.",
+    "kind": "Swap service",
+    "source_refs": [
+      "source-row-0242",
+      "source-row-0381"
+    ],
+    "source_entity_id": "proposed-simpleswap",
+    "category": "exchanges",
+    "logo_key": "simpleswap"
+  },
+  {
+    "id": "secureshift",
+    "name": "SecureShift",
+    "url": "https://secureshift.io/exchange/btc-to-bch",
+    "description": "A crypto swap service that quotes exchanges into native Bitcoin Cash.",
+    "kind": "Swap service",
+    "source_refs": [
+      "source-row-0245",
+      "source-row-0384"
+    ],
+    "source_entity_id": "proposed-secureshift",
+    "category": "exchanges",
+    "logo_key": "secureshift"
+  },
+  {
+    "id": "electron-cash",
+    "category": "wallets",
+    "logo_key": "electron-cash",
+    "source_refs": [
+      "source-row-0037",
+      "source-row-0109",
+      "source-row-0248",
+      "source-row-0405",
+      "source-row-0406",
+      "source-row-0407",
+      "source-row-0427",
+      "source-row-0428",
+      "source-row-0429",
+      "source-row-0898"
+    ],
+    "source_entity_id": "existing-wallets-electron-cash",
     "canonical_ref": {
       "inventory": "wallets",
-      "name": "Bitcoin.com Paper Wallets"
+      "name": "Electron Cash"
+    }
+  },
+  {
+    "id": "paytaca",
+    "category": "wallets",
+    "logo_key": "paytaca",
+    "source_refs": [
+      "source-row-0038",
+      "source-row-0111",
+      "source-row-0250",
+      "source-row-0408",
+      "source-row-0409",
+      "source-row-0410",
+      "source-row-0636",
+      "source-row-0637",
+      "source-row-0638",
+      "source-row-0900"
+    ],
+    "source_entity_id": "existing-wallets-paytaca",
+    "canonical_ref": {
+      "inventory": "wallets",
+      "name": "Paytaca"
+    }
+  },
+  {
+    "id": "selene-wallet",
+    "category": "wallets",
+    "logo_key": "selene-wallet",
+    "source_refs": [
+      "source-row-0039",
+      "source-row-0113",
+      "source-row-0252",
+      "source-row-0411",
+      "source-row-0412",
+      "source-row-0901"
+    ],
+    "source_entity_id": "existing-wallets-selene-wallet",
+    "canonical_ref": {
+      "inventory": "wallets",
+      "name": "Selene Wallet"
     }
   },
   {
@@ -552,8 +802,7 @@
     "canonical_ref": {
       "inventory": "wallets",
       "name": "Bitcoin.com Wallet"
-    },
-    "url": "https://wallet.bitcoin.com/"
+    }
   },
   {
     "id": "bitpay",
@@ -571,62 +820,49 @@
     }
   },
   {
-    "id": "cake-wallet",
+    "id": "edge",
     "category": "wallets",
-    "logo_key": "cake-wallet",
+    "logo_key": "edge",
     "source_refs": [
-      "source-row-0046",
-      "source-row-0116",
-      "source-row-0255",
-      "source-row-0422",
-      "source-row-0423",
-      "source-row-0424",
-      "source-row-0907"
+      "source-row-0042",
+      "source-row-0114",
+      "source-row-0253"
     ],
-    "source_entity_id": "existing-wallets-cake-wallet",
+    "source_entity_id": "existing-wallets-edge",
     "canonical_ref": {
       "inventory": "wallets",
-      "name": "Cake Wallet"
+      "name": "Edge"
     }
   },
   {
-    "id": "cashaddress-org",
+    "id": "melis",
     "category": "wallets",
-    "logo_key": "cashaddress-org",
+    "logo_key": "melis",
     "source_refs": [
-      "source-row-0054",
-      "source-row-0133",
-      "source-row-0272",
-      "source-row-0455",
-      "source-row-0456",
-      "source-row-0915"
+      "source-row-0043"
     ],
-    "source_entity_id": "existing-wallets-cashaddress-org",
+    "source_entity_id": "existing-wallets-melis",
     "canonical_ref": {
       "inventory": "wallets",
-      "name": "Cashaddress.org"
+      "name": "Melis"
     }
   },
   {
-    "id": "cashonize",
+    "id": "stack-wallet",
     "category": "wallets",
-    "logo_key": "cashonize",
+    "logo_key": "stack-wallet",
     "source_refs": [
-      "source-row-0048",
-      "source-row-0110",
-      "source-row-0249",
-      "source-row-0414",
-      "source-row-0415",
-      "source-row-0432",
-      "source-row-0433",
-      "source-row-0445",
-      "source-row-0446",
-      "source-row-0902"
+      "source-row-0044",
+      "source-row-0115",
+      "source-row-0254",
+      "source-row-0420",
+      "source-row-0421",
+      "source-row-0910"
     ],
-    "source_entity_id": "existing-wallets-cashonize",
+    "source_entity_id": "existing-wallets-stack-wallet",
     "canonical_ref": {
       "inventory": "wallets",
-      "name": "Cashonize"
+      "name": "Stack Wallet"
     }
   },
   {
@@ -651,43 +887,23 @@
     }
   },
   {
-    "id": "edge",
+    "id": "cake-wallet",
     "category": "wallets",
-    "logo_key": "edge",
+    "logo_key": "cake-wallet",
     "source_refs": [
-      "source-row-0042",
-      "source-row-0114",
-      "source-row-0253"
+      "source-row-0046",
+      "source-row-0116",
+      "source-row-0255",
+      "source-row-0422",
+      "source-row-0423",
+      "source-row-0424",
+      "source-row-0907"
     ],
-    "source_entity_id": "existing-wallets-edge",
+    "source_entity_id": "existing-wallets-cake-wallet",
     "canonical_ref": {
       "inventory": "wallets",
-      "name": "Edge"
-    },
-    "url": "https://edge.app/"
-  },
-  {
-    "id": "electron-cash",
-    "category": "wallets",
-    "logo_key": "electron-cash",
-    "source_refs": [
-      "source-row-0037",
-      "source-row-0109",
-      "source-row-0248",
-      "source-row-0405",
-      "source-row-0406",
-      "source-row-0407",
-      "source-row-0427",
-      "source-row-0428",
-      "source-row-0429",
-      "source-row-0898"
-    ],
-    "source_entity_id": "existing-wallets-electron-cash",
-    "canonical_ref": {
-      "inventory": "wallets",
-      "name": "Electron Cash"
-    },
-    "url": "https://electroncash.org/"
+      "name": "Cake Wallet"
+    }
   },
   {
     "id": "gem-wallet",
@@ -703,6 +919,28 @@
     "canonical_ref": {
       "inventory": "wallets",
       "name": "Gem Wallet"
+    }
+  },
+  {
+    "id": "cashonize",
+    "category": "wallets",
+    "logo_key": "cashonize",
+    "source_refs": [
+      "source-row-0048",
+      "source-row-0110",
+      "source-row-0249",
+      "source-row-0414",
+      "source-row-0415",
+      "source-row-0432",
+      "source-row-0433",
+      "source-row-0445",
+      "source-row-0446",
+      "source-row-0902"
+    ],
+    "source_entity_id": "existing-wallets-cashonize",
+    "canonical_ref": {
+      "inventory": "wallets",
+      "name": "Cashonize"
     }
   },
   {
@@ -734,31 +972,7 @@
     "canonical_ref": {
       "inventory": "wallets",
       "name": "Ledger"
-    },
-    "url": "https://www.ledger.com/"
-  },
-  {
-    "id": "paytaca",
-    "category": "wallets",
-    "logo_key": "paytaca",
-    "source_refs": [
-      "source-row-0038",
-      "source-row-0111",
-      "source-row-0250",
-      "source-row-0408",
-      "source-row-0409",
-      "source-row-0410",
-      "source-row-0636",
-      "source-row-0637",
-      "source-row-0638",
-      "source-row-0900"
-    ],
-    "source_entity_id": "existing-wallets-paytaca",
-    "canonical_ref": {
-      "inventory": "wallets",
-      "name": "Paytaca"
-    },
-    "url": "https://paytaca.com/"
+    }
   },
   {
     "id": "satochip",
@@ -774,45 +988,7 @@
       "inventory": "wallets",
       "name": "Satochip"
     },
-    "url": "https://satochip.io/",
-    "description": "A smart-card hardware wallet with Bitcoin Cash support.",
     "status_note": "CashTokens capability remains unverified."
-  },
-  {
-    "id": "selene-wallet",
-    "category": "wallets",
-    "logo_key": "selene-wallet",
-    "source_refs": [
-      "source-row-0039",
-      "source-row-0113",
-      "source-row-0252",
-      "source-row-0411",
-      "source-row-0412",
-      "source-row-0901"
-    ],
-    "source_entity_id": "existing-wallets-selene-wallet",
-    "canonical_ref": {
-      "inventory": "wallets",
-      "name": "Selene Wallet"
-    }
-  },
-  {
-    "id": "stack-wallet",
-    "category": "wallets",
-    "logo_key": "stack-wallet",
-    "source_refs": [
-      "source-row-0044",
-      "source-row-0115",
-      "source-row-0254",
-      "source-row-0420",
-      "source-row-0421",
-      "source-row-0910"
-    ],
-    "source_entity_id": "existing-wallets-stack-wallet",
-    "canonical_ref": {
-      "inventory": "wallets",
-      "name": "Stack Wallet"
-    }
   },
   {
     "id": "trezor",
@@ -828,8 +1004,68 @@
     "canonical_ref": {
       "inventory": "wallets",
       "name": "Trezor"
-    },
-    "url": "https://trezor.io/"
+    }
+  },
+  {
+    "id": "bitcoin-com-paper-wallets",
+    "category": "wallets",
+    "logo_key": "bitcoin-com-paper-wallets",
+    "source_refs": [
+      "source-row-0053",
+      "source-row-0459",
+      "source-row-0460",
+      "source-row-0916"
+    ],
+    "source_entity_id": "existing-wallets-bitcoin-com-paper-wallets",
+    "canonical_ref": {
+      "inventory": "wallets",
+      "name": "Bitcoin.com Paper Wallets"
+    }
+  },
+  {
+    "id": "cashaddress-org",
+    "category": "wallets",
+    "logo_key": "cashaddress-org",
+    "source_refs": [
+      "source-row-0054",
+      "source-row-0133",
+      "source-row-0272",
+      "source-row-0455",
+      "source-row-0456",
+      "source-row-0915"
+    ],
+    "source_entity_id": "existing-wallets-cashaddress-org",
+    "canonical_ref": {
+      "inventory": "wallets",
+      "name": "Cashaddress.org"
+    }
+  },
+  {
+    "id": "freedom-wallet",
+    "category": "wallets",
+    "logo_key": "freedom-wallet",
+    "source_refs": [
+      "source-row-0132",
+      "source-row-0271"
+    ],
+    "source_entity_id": "proposed-freedom-wallet",
+    "name": "Freedom Wallet",
+    "url": "https://www.freedomwallet.com/",
+    "description": "A multi-asset mobile wallet with Bitcoin Cash support on iPhone and Android."
+  },
+  {
+    "id": "optn-wallet",
+    "category": "wallets",
+    "logo_key": "optn-wallet",
+    "source_refs": [
+      "source-row-0131",
+      "source-row-0270",
+      "source-row-0903"
+    ],
+    "source_entity_id": "proposed-optn-wallet",
+    "name": "OPTN Wallet",
+    "url": "https://www.optnlabs.com/wallet",
+    "description": "An Android wallet for Bitcoin Cash and CashTokens."
   },
   {
     "id": "flowee-pay",
@@ -850,110 +1086,6 @@
     "name": "Flowee Pay",
     "url": "https://flowee.org/products/pay/",
     "description": "A Bitcoin Cash wallet for payments on Android and Linux."
-  },
-  {
-    "id": "freedom-wallet",
-    "category": "wallets",
-    "logo_key": "freedom-wallet",
-    "source_refs": [
-      "source-row-0132",
-      "source-row-0271"
-    ],
-    "source_entity_id": "proposed-freedom-wallet",
-    "name": "Freedom Wallet",
-    "url": "https://www.freedomwallet.com/",
-    "description": "A multi-asset mobile wallet with Bitcoin Cash support on iPhone and Android."
-  },
-  {
-    "id": "guarda-wallet",
-    "category": "wallets",
-    "logo_key": "guarda-wallet",
-    "source_refs": [
-      "source-row-0127",
-      "source-row-0266"
-    ],
-    "source_entity_id": "proposed-guarda-wallet",
-    "name": "Guarda Wallet",
-    "url": "https://guarda.com/",
-    "description": "A multi-asset wallet with BCH listed among its supported currencies."
-  },
-  {
-    "id": "moca-wallet",
-    "category": "wallets",
-    "logo_key": "moca-wallet",
-    "source_refs": [
-      "source-row-0911"
-    ],
-    "source_entity_id": "proposed-moca-wallet",
-    "name": "Moca Wallet",
-    "url": "https://moca.app/wallet",
-    "description": "A wallet with Bitcoin Cash support and published Windows and Android downloads."
-  },
-  {
-    "id": "onekey-wallet",
-    "category": "wallets",
-    "logo_key": "onekey-wallet",
-    "source_refs": [
-      "source-row-0909",
-      "source-row-0924"
-    ],
-    "source_entity_id": "proposed-onekey-wallet",
-    "name": "OneKey Wallet",
-    "url": "https://onekey.so/shop/",
-    "description": "A hardware and software wallet product family with BCH in its supported-asset list."
-  },
-  {
-    "id": "optn-wallet",
-    "category": "wallets",
-    "logo_key": "optn-wallet",
-    "source_refs": [
-      "source-row-0131",
-      "source-row-0270",
-      "source-row-0903"
-    ],
-    "source_entity_id": "proposed-optn-wallet",
-    "name": "OPTN Wallet",
-    "url": "https://www.optnlabs.com/wallet",
-    "description": "An Android wallet for Bitcoin Cash and CashTokens."
-  },
-  {
-    "id": "paytaca-paper-wallet",
-    "category": "wallets",
-    "logo_key": "paytaca-paper-wallet",
-    "source_refs": [
-      "source-row-0457",
-      "source-row-0458",
-      "source-row-0917"
-    ],
-    "source_entity_id": "proposed-paytaca-paper-wallet",
-    "name": "Paytaca Paper Wallet",
-    "url": "https://paperwallet.paytaca.com/",
-    "description": "An open-source generator for BCH and CashTokens paper wallets."
-  },
-  {
-    "id": "safepal-wallet",
-    "category": "wallets",
-    "logo_key": "safepal-wallet",
-    "source_refs": [
-      "source-row-0908",
-      "source-row-0922"
-    ],
-    "source_entity_id": "proposed-safepal-wallet",
-    "name": "Safepal Wallet",
-    "url": "https://www.safepal.com/",
-    "description": "A hardware and software wallet product family with BCH in its supported-asset list."
-  },
-  {
-    "id": "1kbch-map",
-    "category": "payments",
-    "logo_key": "1kbch-map",
-    "source_refs": [
-      "source-row-1011"
-    ],
-    "source_entity_id": "proposed-1kbch-map",
-    "name": "1KBCH Map",
-    "url": "https://1kbch.com/map",
-    "description": "A map for discovering Bitcoin Cash merchants in Taiwan."
   },
   {
     "id": "agentmarket",
@@ -993,31 +1125,6 @@
     "name": "Dance.cash",
     "url": "https://www.dance.cash/",
     "description": "An event-booking and dance-ticketing application with BCH payments."
-  },
-  {
-    "id": "mapa-bch-argentina",
-    "category": "payments",
-    "logo_key": "mapa-bch-argentina",
-    "source_refs": [
-      "source-row-1010"
-    ],
-    "source_entity_id": "proposed-mapa-bch-argentina",
-    "name": "Mapa BCH Argentina",
-    "url": "https://mapa.bcharg.com/",
-    "description": "A map of Bitcoin Cash merchants in Argentina."
-  },
-  {
-    "id": "paytaca-map",
-    "category": "payments",
-    "logo_key": "paytaca-map",
-    "source_refs": [
-      "source-row-0619",
-      "source-row-1008"
-    ],
-    "source_entity_id": "proposed-paytaca-map",
-    "name": "Paytaca Map",
-    "url": "https://map.paytaca.com/",
-    "description": "A merchant map for finding places to use Bitcoin Cash."
   },
   {
     "id": "paytaca-payment-hub",
@@ -1087,6 +1194,83 @@
       "source-row-0454",
       "source-row-0918"
     ]
+  },
+  {
+    "id": "1kbch-map",
+    "category": "places-to-spend",
+    "logo_key": "1kbch-map",
+    "source_refs": [
+      "source-row-1011"
+    ],
+    "source_entity_id": "proposed-1kbch-map",
+    "name": "1KBCH Map",
+    "url": "https://1kbch.com/map",
+    "description": "A map for discovering Bitcoin Cash merchants in Taiwan."
+  },
+  {
+    "id": "paytaca-map",
+    "category": "places-to-spend",
+    "logo_key": "paytaca-map",
+    "source_refs": [
+      "source-row-0619",
+      "source-row-1008"
+    ],
+    "source_entity_id": "proposed-paytaca-map",
+    "name": "Paytaca Map",
+    "url": "https://map.paytaca.com/",
+    "description": "A merchant map for finding places to use Bitcoin Cash."
+  },
+  {
+    "id": "mapa-bch-argentina",
+    "category": "places-to-spend",
+    "logo_key": "mapa-bch-argentina",
+    "source_refs": [
+      "source-row-1010"
+    ],
+    "source_entity_id": "proposed-mapa-bch-argentina",
+    "name": "Mapa BCH Argentina",
+    "url": "https://mapa.bcharg.com/",
+    "description": "A map of Bitcoin Cash merchants in Argentina."
+  },
+  {
+    "id": "cryptwerk-spain-map",
+    "name": "Cryptwerk Spain Merchant Map",
+    "url": "https://cryptwerk.com/coinmap/country/spain",
+    "description": "Browse businesses in Spain and check which ones list Bitcoin Cash as a payment option.",
+    "kind": "Merchant map",
+    "source_refs": [
+      "get-use:use-bitcoin-cash:merchant-maps:cryptwerk-spain-map"
+    ],
+    "source_entity_id": "get-use-cryptwerk-spain-map",
+    "category": "places-to-spend",
+    "logo_key": "cryptwerk-spain-map"
+  },
+  {
+    "id": "bitpay-merchant-directory",
+    "name": "BitPay Merchant Directory",
+    "url": "https://www.bitpay.com/directory",
+    "description": "Browse stores and gift cards in BitPay’s merchant directory.",
+    "kind": "Spending directory",
+    "source_refs": [
+      "get-use:use-bitcoin-cash:spending-directories:bitpay-merchant-directory",
+      "source-row-0105"
+    ],
+    "source_entity_id": "existing-payments-bitpay-merchant-directory",
+    "category": "places-to-spend",
+    "logo_key": "bitpay-merchant-directory"
+  },
+  {
+    "id": "cryptwerk-bch-directory",
+    "name": "Cryptwerk Bitcoin Cash Directory",
+    "url": "https://cryptwerk.com/pay-with/bch/",
+    "description": "Browse Cryptwerk’s Bitcoin Cash merchant listings by category.",
+    "kind": "Spending directory",
+    "source_refs": [
+      "get-use:use-bitcoin-cash:spending-directories:cryptwerk-bch-directory"
+    ],
+    "source_entity_id": "get-use-cryptwerk-bch-directory",
+    "category": "places-to-spend",
+    "logo_key": "cryptwerk-bch-directory"
   },
   {
     "id": "anyhedge",
@@ -1203,10 +1387,10 @@
       "source-row-0967"
     ],
     "source_entity_id": "proposed-fundtokens-chipnet",
-    "name": "FundTokens (Chipnet)",
-    "url": "https://chipnet.fundtokens.cash/",
-    "description": "The FundTokens application on the BCH Chipnet test network.",
-    "status_note": "Chipnet test network; mainnet availability unverified."
+    "name": "FundTokens",
+    "url": "https://fundtokens.cash/",
+    "description": "A Bitcoin Cash project for holding a basket of assets as a single CashToken.",
+    "status_note": "The project documents a mainnet registry and lists the public mainnet app as coming soon."
   },
   {
     "id": "future-bitcoin-cash",
@@ -1295,19 +1479,6 @@
     "name": "SolidSwap DEX",
     "url": "https://solidswap.cash/",
     "description": "A Bitcoin Cash token-exchange application with swaps and liquidity pools."
-  },
-  {
-    "id": "stickers-cash",
-    "category": "defi",
-    "logo_key": "stickers-cash",
-    "source_refs": [
-      "source-row-0981"
-    ],
-    "source_entity_id": "proposed-stickers-cash",
-    "name": "Stickers.cash",
-    "url": "https://stickers.cash/",
-    "description": "A Bitcoin Cash-only shop for physical vinyl stickers.",
-    "kind": "BCH-only sticker shop"
   },
   {
     "id": "the-reapers",
@@ -1416,19 +1587,6 @@
     "canonical_ref": {
       "inventory": "developers",
       "name": "bchutil"
-    }
-  },
-  {
-    "id": "bitbox-flutter",
-    "category": "tools",
-    "logo_key": "bitbox-flutter",
-    "source_refs": [
-      "source-row-0061"
-    ],
-    "source_entity_id": "existing-tools-bitbox-flutter",
-    "canonical_ref": {
-      "inventory": "developers",
-      "name": "bitbox-flutter"
     }
   },
   {
@@ -1821,18 +1979,6 @@
     "url": "https://dashboard.bch-1.org/"
   },
   {
-    "id": "bch-1-atlas",
-    "category": "tools",
-    "logo_key": "bch-1-atlas",
-    "source_refs": [
-      "source-row-1071"
-    ],
-    "source_entity_id": "proposed-bch-1-atlas",
-    "name": "BCH-1 Atlas",
-    "url": "https://atlas.bch-1.org/",
-    "description": "A directory and research resource for Bitcoin Cash ecosystem projects."
-  },
-  {
     "id": "bcmr-generator",
     "category": "tools",
     "logo_key": "bcmr-generator",
@@ -2155,19 +2301,6 @@
     "description": "A resource for developing and comparing zero-knowledge verifiers on Bitcoin Cash."
   },
   {
-    "id": "vox-cash",
-    "category": "tools",
-    "logo_key": "vox-cash",
-    "source_refs": [
-      "source-row-0473",
-      "source-row-0964"
-    ],
-    "source_entity_id": "proposed-vox-cash",
-    "name": "VOX.CASH app collection",
-    "url": "https://vox.cash/",
-    "description": "A collection of small Bitcoin Cash web applications."
-  },
-  {
     "id": "watchtower-cash",
     "category": "tools",
     "logo_key": "watchtower-cash",
@@ -2193,6 +2326,19 @@
     "url": "https://stack.xo.cash/",
     "description": "A developer framework for building applications on the BCH UTXO network.",
     "status_note": "In development; distinct from XO Wallet."
+  },
+  {
+    "id": "stickers-cash",
+    "category": "games",
+    "logo_key": "stickers-cash",
+    "source_refs": [
+      "source-row-0981"
+    ],
+    "source_entity_id": "proposed-stickers-cash",
+    "name": "Stickers.cash",
+    "url": "https://stickers.cash/",
+    "description": "A Bitcoin Cash-only shop for physical vinyl stickers.",
+    "kind": "BCH-only sticker shop"
   },
   {
     "id": "memo",
@@ -2222,18 +2368,6 @@
     "name": "A Fifth of Gaming",
     "url": "https://afifthofgaming.com/Session",
     "description": "A platform for organizing gaming sessions and competitions with BCH integration."
-  },
-  {
-    "id": "bch-tip-bot",
-    "category": "games",
-    "logo_key": "bch-tip-bot",
-    "source_refs": [
-      "source-row-1164"
-    ],
-    "source_entity_id": "proposed-bch-tip-bot",
-    "name": "BCH Tip Bot",
-    "url": "https://tipbot.cash/",
-    "description": "A BCH tipping service that connects to accounts on X."
   },
   {
     "id": "bch-games",
@@ -2290,33 +2424,6 @@
     "description": "An online multiplayer browser game with Bitcoin Cash integration."
   },
   {
-    "id": "issues-cash",
-    "category": "services",
-    "logo_key": "issues-cash",
-    "source_refs": [
-      "source-row-0475",
-      "source-row-0476",
-      "source-row-1193"
-    ],
-    "source_entity_id": "proposed-issues-cash",
-    "name": "Issues.cash",
-    "url": "https://issues.cash/",
-    "description": "A Bitcoin Cash application for funding and claiming project bounties."
-  },
-  {
-    "id": "noise-app",
-    "category": "games",
-    "logo_key": "noise-app",
-    "source_refs": [
-      "source-row-0480"
-    ],
-    "source_entity_id": "hold-noise-app-closure-notice",
-    "name": "noise.app",
-    "url": "https://noise.app/",
-    "description": "A social publishing application associated with Bitcoin Cash; retained as an archived listing.",
-    "status_note": "Archived: captured HTTP 410 and closure notice on 2 December 2026."
-  },
-  {
     "id": "purelypeer",
     "category": "games",
     "logo_key": "purelypeer",
@@ -2343,18 +2450,6 @@
     "name": "read.cash",
     "url": "https://read.cash/",
     "description": "A publishing platform for articles, discussion and Bitcoin Cash tips."
-  },
-  {
-    "id": "satoshi-s-coins",
-    "category": "games",
-    "logo_key": "satoshi-s-coins",
-    "source_refs": [
-      "source-row-1145"
-    ],
-    "source_entity_id": "proposed-satoshi-s-coins",
-    "name": "Satoshi's Coins",
-    "url": "https://satoshi.txlab.cash/",
-    "description": "A BCH-only publishing experiment where payments support posts."
   },
   {
     "id": "topics-cash",

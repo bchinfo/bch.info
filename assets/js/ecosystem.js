@@ -19,7 +19,6 @@
     });
     count.textContent = shown;
     empty.hidden = shown > 0;
-    empty.querySelector("p").textContent = category === "services" ? empty.dataset.servicesText : empty.dataset.defaultText;
     if (exchangeNotice) exchangeNotice.hidden = category !== "exchanges";
   }
 

@@ -6,7 +6,6 @@ category: Category
 count: Results
 clear: Clear filters
 none: No resources match these filters.
-services-empty: No services are currently listed.
 exchanges-notice-start: Over 100 exchanges support Bitcoin Cash. For a full list,
 exchanges-notice-link: click here
 exchanges-notice-end: (unverified by this website). This selection includes major exchanges and BCH swap services.

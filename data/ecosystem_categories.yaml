@@ -10,8 +10,8 @@
   name: Wallets
 - id: payments
   name: Payments & Commerce
-- id: services
-  name: Services
+- id: places-to-spend
+  name: Places to Spend
 - id: defi
   name: DeFi & CashTokens
 - id: tools

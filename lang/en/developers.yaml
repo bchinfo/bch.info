@@ -1,5 +1,8 @@
 sub: Start building applications and studying Bitcoin Cash.
 title: Developers
+thanks-prefix: With thanks to
+thanks-suffix: and the contributors to the tools linked above.
+resource-notice: Check current documentation, maintenance status and compatibility before using any tool or library. Resources may be outdated or deprecated. Follow secure development practices, review dependencies and test thoroughly before using real funds.
 start-title: Getting Started
 start-text: Start with a simple payment. A BCH transaction spends existing unspent transaction outputs (UTXOs) and creates new ones for the recipient and any change. The difference between the input and output amounts pays the transaction fee.
 start-practice: >-
