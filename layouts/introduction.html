@@ -1,11 +1,11 @@
 {{ define "main" }}
 {{ partial "page-head.html" . }}
 <section class="section">
-	<div class="padded prose">
+	<div class="padded prose introduction-article">
 		<p>{{ partial "t.html" "introduction.intro" }}</p>
 		{{ range slice "monetary" "scaling" "programmable" "privacy" "upgrades" "fasterblocks" "using" }}
 		<h2 id="{{ . }}">{{ partial "t.html" (printf "introduction.%s.title" .) }}</h2>
-		{{ range split (partial "t.html" (printf "introduction.%s.text" .)) "\n\n" }}<p>{{ . }}</p>{{ end }}
+		{{ partial "t.html" (printf "introduction.%s.text" .) | markdownify }}
 		{{ end }}
 	</div>
 	<div class="padded padded--flush">
