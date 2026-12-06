@@ -6,7 +6,7 @@ sources: "Sources and further reading"
 payments:
   title: "Pay without waiting for a block"
   text: |-
-    A shop can see an incoming BCH payment and accept it before a miner includes it in a block. This is called a zero-confirmation (0-conf) payment.
+    You can pay for a coffee in seconds, typically with a sub-cent fee. A shop can accept the payment before it’s included in a block. This is called a zero-confirmation (0-conf) payment.
 
     ![A barista hands over a coffee while the checkout shows BCH accepted at zero confirmations.](/img/comparison/coffee-payment.jpg)
 

@@ -62,7 +62,7 @@ features:
     text: Smart contracts can release funds on agreed terms. CashTokens lets those contracts work with tokens and NFTs.
   payments:
     title: Fast payments that scale
-    text: Wallets can see a payment before its first confirmation. Block capacity adjusts as network use grows.
+    text: Pay in seconds with fees typically under a cent. Block capacity adjusts as network use grows.
   one-chain:
     title: One chain for cash and tokens
     text: A single transaction can move BCH, transfer tokens and enforce the rules of a trade.
