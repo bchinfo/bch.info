@@ -3557,7 +3557,8 @@ a.opt {
 .filter-search::placeholder { color: var(--dim); opacity: 1; }
 
 /* Shared descriptions for resource and community links. */
-.link-list a > .resource__text { display: flex; flex: 1; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 6px; min-width: 0; }
+/* ":first-child" lets this win over the rule for a row's first span above. */
+.link-list a > .resource__text:first-child { display: flex; flex: 1; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 6px; min-width: 0; }
 .resource__text strong { font-weight: 500; }
 .link-list .resource__desc { display: block; font-size: 15px; line-height: 1.5; color: var(--muted); }
 

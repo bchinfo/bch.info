@@ -299,7 +299,7 @@
     "source_entity_id": "proposed-1kbch-map",
     "name": "1KBCH Map",
     "url": "https://1kbch.com/map",
-    "description": "A map for discovering Bitcoin Cash merchants in Taiwan."
+    "description": "A map for discovering Bitcoin Cash merchants."
   },
   {
     "id": "paytaca-map",
@@ -322,15 +322,15 @@
       "source-row-1010"
     ],
     "source_entity_id": "proposed-mapa-bch-argentina",
-    "name": "Mapa BCH Argentina",
+    "name": "Map Bitcoin Cash",
     "url": "https://mapa.bcharg.com/",
-    "description": "A map of Bitcoin Cash merchants in Argentina."
+    "description": "A map of Bitcoin Cash merchants."
   },
   {
     "id": "cryptwerk-spain-map",
-    "name": "Cryptwerk Spain Merchant Map",
-    "url": "https://cryptwerk.com/coinmap/country/spain",
-    "description": "Browse businesses in Spain and check which ones list Bitcoin Cash as a payment option.",
+    "name": "Cryptwerk Merchant Map",
+    "url": "https://cryptwerk.com/coinmap/",
+    "description": "Browse businesses on a worldwide map and check which ones list Bitcoin Cash as a payment option.",
     "kind": "Merchant map",
     "source_refs": [
       "get-use:use-bitcoin-cash:merchant-maps:cryptwerk-spain-map"

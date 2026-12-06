@@ -28,11 +28,11 @@
       links:
         - name: Paytaca merchant map
           url: https://map.paytaca.com/
-        - name: Spain · Cryptwerk merchant map
-          url: https://cryptwerk.com/coinmap/country/spain
-        - name: Argentina · Mapa BCH Argentina
+        - name: Cryptwerk merchant map
+          url: https://cryptwerk.com/coinmap/
+        - name: Map Bitcoin Cash
           url: https://mapa.bcharg.com/
-        - name: Taiwan · 1KBCH Map
+        - name: 1KBCH Map
           url: https://1kbch.com/map
     - id: spending-directories
       links:
