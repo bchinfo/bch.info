@@ -1,4 +1,4 @@
-title: Get & Use Bitcoin Cash
+title: Get & Use
 sub: Choose a wallet, get some BCH, and put it to use.
 wallets:
   title: Choose a Wallet
@@ -18,7 +18,7 @@ tokens:
   title: Explore Tokens
   text: CashTokens are native digital assets on Bitcoin Cash, including fungible tokens and NFTs. Use a compatible wallet and its token-aware receiving address. Check the token category ID and issuer information; a token's name or logo does not prove its identity, backing or value. Keep some BCH for transaction fees.
 use-bitcoin-cash:
-  title: Use Bitcoin Cash
+  title: Spend
   text: Find places to spend your BCH on everyday goods and services.
 activities:
   spend:
@@ -40,7 +40,7 @@ token-guidance:
   address: In your wallet’s Receive screen, choose the CashTokens receiving address or QR code. The ordinary BCH address and its token-aware equivalent point to the same destination on Bitcoin Cash. The token-aware format tells the sender that the recipient can handle tokens. A wallet following the CashTokens standard will refuse to send tokens to an ordinary BCH address.
   transfer: If a transaction did deliver tokens to an ordinary BCH address, the address format alone does not destroy them. Check the transaction ID in a CashTokens-aware explorer. If the tokens are still there, spending them requires software that supports CashTokens and control of that address. For an exchange deposit, contact the exchange with the transaction ID. Only the exchange controls the address and can say whether it can credit the tokens.
 tokens-defi:
-  title: Explore BCH DeFi & Tokens
+  title: Tokens & DeFi
   text: Bitcoin Cash has a small but growing DeFi ecosystem. CashTokens and newer smart contract features let developers build exchanges, marketplaces and lending apps directly on BCH. Here are four places to start.
   projects: Trade, collect or borrow
   receive: Receive CashTokens in your wallet
