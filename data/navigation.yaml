@@ -4,8 +4,8 @@
 # Those items are commented out for now, so the menus only show pages that exist.
 # "static: true" marks a file that is not under a language prefix.
 # A group with a single item is shown as one link in the header, without a menu.
-# The homepage's "Get started" section (data/home_start.yaml) finds the "use"
-# and "developers" groups by their "id".
+# The homepage (data/home_start.yaml) finds the "use", "ecosystem",
+# "developers" and "community" groups by their "id".
 - heading: Get & Use
   id: use
   items:
@@ -69,6 +69,7 @@
   - name: Protocol & CHIPs
     url: /developers/#protocol
 - heading: Community
+  id: community
   items:
   - name: Organizations & Initiatives
     url: /community/#organizations

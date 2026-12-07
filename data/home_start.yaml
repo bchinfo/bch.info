@@ -2,9 +2,10 @@
 # translations are in lang/<language>/names.yaml.
 #   cards  the large links of the "Get & Use" block. "subKey" is optional: the
 #          line of text under the name, as a key in lang/ ("<file>.<key>").
-#   more   the smaller links under them.
-# The "Developers" section after it lists the "developers" group of
-# navigation.yaml.
+# "ecosystem" lists the links of the "Ecosystem" group in the "Explore the
+# ecosystem" section. The two groups beside it list the "developers" and
+# "community" groups of navigation.yaml. Wallets and exchanges are left out
+# there: the cards above already lead to them.
 cards:
   - name: Choose a Wallet
     url: /wallets/
@@ -15,8 +16,14 @@ cards:
   - name: Use Bitcoin Cash
     url: /use-bitcoin-cash/
     subKey: index.use-sub
-more:
+ecosystem:
   - name: Block Explorers
     url: /ecosystem/#explorers
-  - name: Community links
-    url: /community/
+  - name: Payments & Commerce
+    url: /ecosystem/#payments
+  - name: DeFi & CashTokens
+    url: /ecosystem/#defi
+  - name: Games & Social
+    url: /ecosystem/#games
+  - name: Tools & Infrastructure
+    url: /ecosystem/#tools

@@ -160,21 +160,26 @@
 <div class="hatch" aria-hidden="true"></div>
 <section class="section home-directory home-ecosystem" aria-labelledby="home-ecosystem-title">
 	<div class="section__head"><h2 id="home-ecosystem-title">{{ partial "t.html" "index.ecosystem.title" }}</h2></div>
-	<nav class="home-directory__links" aria-label="{{ partial "t.html" "index.ecosystem.title" }}">
-		<a class="home-directory__link" href="{{ "ecosystem/" | relLangURL }}"><span>{{ partial "t.html" "index.ecosystem.cta" }}</span><span aria-hidden="true">→</span></a>
-		{{ range slice (dict "key" "wallets" "url" "wallets/") (dict "key" "exchanges" "url" "exchanges/") (dict "key" "nodes" "url" "ecosystem/#nodes") (dict "key" "explorers" "url" "ecosystem/#explorers") (dict "key" "defi" "url" "ecosystem/#defi") (dict "key" "apps" "url" "ecosystem/#games") (dict "key" "tools" "url" "ecosystem/#tools") (dict "key" "community" "url" "community/") }}
-		<a class="home-directory__link" href="{{ .url | relLangURL }}"><span>{{ partial "t.html" (printf "index.ecosystem.%s" .key) }}</span><span aria-hidden="true">→</span></a>
-		{{ end }}
-	</nav>
-	{{ with index $nav "developers" }}
-	<details class="home-directory__detail" id="developers">
-		<summary>{{ partial "t.html" "index.get-started-dev" }}</summary>
-		<nav class="home-directory__links" aria-label="{{ partial "name.html" .heading }}">
-			<a class="home-directory__link" href="{{ "developers/" | relLangURL }}"><span>{{ partial "name.html" .heading }}</span><span aria-hidden="true">→</span></a>
-			{{ range .items }}{{ if .url }}<a class="home-directory__link" href="{{ partial "nav-href.html" . }}"><span>{{ partial "name.html" .name }}</span><span aria-hidden="true">→</span></a>{{ end }}{{ end }}
-		</nav>
-	</details>
-	{{ end }}
+	{{- /* Three groups of links, each under a link to its own page. The lists
+       are in data/home_start.yaml and data/navigation.yaml. */}}
+	<div class="home-directory__groups">
+		{{- range slice
+			(dict "id" "ecosystem" "url" "ecosystem/" "items" $start.ecosystem)
+			(dict "id" "developers" "url" "developers/")
+			(dict "id" "community" "url" "community/")
+		}}
+			{{- $group := index $nav .id }}
+			{{- $heading := partial "name.html" $group.heading }}
+			<nav class="home-directory__group" aria-label="{{ $heading }}">
+				<a class="home-directory__head" href="{{ .url | relLangURL }}"><span>{{ $heading }}</span><span aria-hidden="true">→</span></a>
+				{{- range .items | default $group.items }}
+					{{- if .url }}
+						<a href="{{ partial "nav-href.html" . }}">{{ partial "name.html" .name }}</a>
+					{{- end }}
+				{{- end }}
+			</nav>
+		{{- end }}
+	</div>
 	<details class="home-directory__detail" id="nodes">
 		<summary>{{ partial "t.html" "index.run" }}</summary>
 		<p>{{ partial "t.html" "nodes.sub" }}</p><p>{{ partial "t.html" "nodes.who" }}</p>
