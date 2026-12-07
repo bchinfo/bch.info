@@ -1721,20 +1721,6 @@ a.box__row:hover {
   }
 }
 
-/* Get started. The illustration is as tall as the title beside them, so it does
-   not make the heading taller. */
-
-.get-started-art {
-  width: auto;
-  height: 76px;
-}
-
-@media (max-width: 640px) {
-  .get-started-art {
-    height: 56px;
-  }
-}
-
 /* One block for "Get & Use": its name once, then the large links side by
    side. */
 
