@@ -29,8 +29,6 @@
       url: /chips/
 - id: stack
   links:
-    - name: Bitcoin Cash Technology Stack
-      url: /technology-stack/
     - name: Base layer - node software
       url: /nodes/
     - name: Data access - libraries and indexers

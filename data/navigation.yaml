@@ -29,8 +29,6 @@
     url: /why-bitcoin-cash/
   - name: Full Upgrade Timeline History
     url: /upgrade-history/
-  - name: Bitcoin Cash Technology Stack
-    url: /technology-stack/
 - heading: Ecosystem
   id: ecosystem
   items:

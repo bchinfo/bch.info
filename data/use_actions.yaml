@@ -49,8 +49,6 @@
 - id: tokens-defi
   projects: [cauldron, cashmint, guanaco-dex, paryonusd]
   links:
-    - name: Learn how CashTokens work
-      url: /technology-stack/#cashtokens
     - name: Community links
       url: /community/#resources
     - name: Ecosystem
