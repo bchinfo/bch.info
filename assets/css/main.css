@@ -1195,7 +1195,6 @@ li .ext-icon {
 .home-timeline__track li:last-child .timeline-out { display: none; }
 .timeline-etch { fill: none; stroke: var(--cube-line); }
 .home-timeline__stop--now .timeline-etch { stroke: var(--green-deep); }
-.timeline-packets { fill: none; stroke: var(--green); stroke-width: 1.4; }
 
 .home-directory { padding-bottom: 28px; }
 .home-directory__links, .home-directory__detail { margin-inline: var(--pad); }

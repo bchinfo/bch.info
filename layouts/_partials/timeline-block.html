@@ -4,6 +4,4 @@
 	<path class="timeline-join timeline-out" d="M109 112h11"/>
 	{{ partial "cube.html" (dict "x" 60 "y" 49 "dx" 50 "dy" 28 "h" 59 "class" $style) }}
 	{{ if ne . "next" }}<path class="timeline-etch" d="m45 59 38 22m-49-16 38 22m-49-16 38 22"/>{{ end }}
-	{{ if eq . "now" }}<path class="timeline-packets" d="m62 19 14-8 14 8-14 8z m33 12 11-6 11 6-11 6z"/>{{ end }}
-	{{ if eq . "next" }}<path class="timeline-packets" d="m34 5 15-4 15 4-15 5z" transform="translate(0 2) scale(1 1.4)"/>{{ end }}
 </svg>
