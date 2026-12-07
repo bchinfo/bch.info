@@ -96,11 +96,5 @@ ecosystem:
   apps: Games & Social
   tools: Tools & Infrastructure
   community: Community
-finale:
-  title: Money is meant to move.
-  wallet: Get a Wallet
-  spend: Spend BCH
-  defi: Explore DeFi
-  community: Join the Community
 
 exchange-evidence: View market listings

@@ -195,14 +195,4 @@
 		<a href="{{ "ecosystem/#nodes" | relLangURL }}">{{ partial "t.html" "index.run" }} →</a>
 	</details>
 </section>
-
-<div class="hatch" aria-hidden="true"></div>
-<section class="section home-finale home-finale--quiet" aria-labelledby="home-finale-title">
-	<h2 id="home-finale-title">{{ partial "t.html" "index.finale.title" }}</h2>
-	<div class="home-finale__links">
-		{{ range slice (dict "key" "wallet" "url" "wallets/") (dict "key" "spend" "url" "use-bitcoin-cash/") (dict "key" "defi" "url" "tokens-defi/") (dict "key" "community" "url" "community/") }}
-		<a class="home-finale__link" href="{{ .url | relLangURL }}">{{ partial "t.html" (printf "index.finale.%s" .key) }} →</a>
-		{{ end }}
-	</div>
-</section>
 {{ end }}

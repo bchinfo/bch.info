@@ -1211,17 +1211,6 @@ li .ext-icon {
 }
 .home-directory__link span:last-child { color: var(--green-text); }
 .home-directory__detail > summary { cursor: pointer; padding-block: 9px; color: var(--muted); }
-.home-finale__links { display: flex; flex-wrap: wrap; gap: 10px 20px; }
-.home-finale__link { color: var(--muted); font-size: 14px; }
-.home-finale--quiet {
-  padding: 32px var(--pad);
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 20px;
-}
-.home-finale--quiet h2 { font-size: clamp(26px, 3vw, 36px); }
 @media (max-width: 660px) {
   .home-mission__lead {
     grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
