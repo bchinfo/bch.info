@@ -3369,18 +3369,21 @@ a.opt {
   padding-left: 20px;
 }
 
-.up-body figure {
+.up-body figure,
+.prose figure {
   padding: 14px 18px;
   border-left: 2px solid var(--green);
   background: var(--hover);
 }
 
-.up-body blockquote {
+.up-body blockquote,
+.prose blockquote {
   margin: 0;
   color: var(--fg);
 }
 
-.up-body figcaption {
+.up-body figcaption,
+.prose figcaption {
   margin-top: 6px;
   font-family: var(--mono);
   font-size: 13px;

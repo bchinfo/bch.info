@@ -16,8 +16,6 @@
       url: https://cashtokens.org/
 - id: mission
   links:
-    - name: Satoshi's Mission
-      url: /satoshis-mission/
     - name: Bitcoin whitepaper
       url: /bitcoin.pdf
       static: true
