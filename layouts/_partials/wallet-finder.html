@@ -41,7 +41,7 @@
 			       devices when "cashtokens" is true, or the ones it lists. */}}
 			{{- $tokens := slice }}
 			{{- if reflect.IsSlice .cashtokens }}{{ $tokens = .cashtokens }}{{ else if .cashtokens }}{{ $tokens = .devices }}{{ end }}
-			<a class="wallet-row" href="{{ .url }}" target="_blank" rel="noopener" data-name="{{ .name }}" data-url="{{ .url }}" data-devices="{{ delimit .devices " " }}" {{- range $device, $url := .links }} data-url-{{ $device }}="{{ $url }}"{{ end }}{{ with $tokens }} data-cashtokens="{{ delimit . " " }}"{{ end }}{{ if .known }} data-known{{ end }}>
+			<a class="wallet-row" href="{{ .url }}" target="_blank" rel="noopener" data-name="{{ .name }}" data-url="{{ .url }}" data-kinds="{{ delimit .devices " " }}" {{- range $device, $url := .links }} data-url-{{ $device }}="{{ $url }}"{{ end }}{{ with $tokens }} data-cashtokens="{{ delimit . " " }}"{{ end }}{{ if .known }} data-known{{ end }}>
 				{{- $logo := "" }}
 				{{- with .logo }}{{ $logo = printf "img/wallets/%s" . }}{{ end }}
 				{{ partial "finder-logo.html" (dict "src" $logo "name" .name "lazy" (ge $i 8)) }}

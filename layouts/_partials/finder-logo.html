@@ -1,7 +1,8 @@
-{{- /* The logo tile of a row in a finder (wallets, exchanges): the picture at
-       "src" (a path under static/), or the first letter of "name" when there is
-       none. "lazy" loads the picture only when the row comes near the screen. */ -}}
-<span class="wallet-row__logo">
+{{- /* The logo tile of a row in a finder (wallets, exchanges, ecosystem): the
+       picture at "src" (a path under static/), or the first letter of "name"
+       when there is none. "lazy" loads the picture only when the row comes near
+       the screen; "dark" gives the tile a dark background, for a light logo. */ -}}
+<span class="wallet-row__logo{{ if .dark }} wallet-row__logo--dark{{ end }}">
 	{{- with .src }}
 		<img src="{{ . | relURL }}" alt="" width="28" height="28"{{ if $.lazy }} loading="lazy"{{ end }}>
 	{{- else }}

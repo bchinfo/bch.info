@@ -2820,6 +2820,12 @@ a.opt {
   background: #f8fdff;
 }
 
+/* A light logo sits on a dark tile instead. */
+
+.wallet-row__logo--dark:has(img) {
+  background: #161616;
+}
+
 .wallet-row__logo img {
   display: block;
   width: 28px;
@@ -2846,6 +2852,22 @@ a.opt {
   font-size: 15px;
   line-height: 1.4;
   color: var(--muted);
+}
+
+/* A further line under the description, such as a note about the entry. */
+
+.wallet-row__note {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--dim);
+}
+
+/* The number of entries a choice of a filter has. */
+
+.opt__count {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--dim);
 }
 
 .wallet-row__tags {
@@ -3561,31 +3583,6 @@ a.opt {
 .link-list a > .resource__text:first-child { display: flex; flex: 1; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 6px; min-width: 0; }
 .resource__text strong { font-weight: 500; }
 .link-list .resource__desc { display: block; font-size: 15px; line-height: 1.5; color: var(--muted); }
-
-/* The ecosystem uses the same static browse/filter pattern as the finder. */
-.directory { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); align-items: start; }
-.directory__filters { position: sticky; top: 0; display: flex; flex-direction: column; gap: 24px; padding: 36px var(--pad) 40px; }
-.directory fieldset { display: flex; flex-direction: column; gap: 6px; border: 0; padding: 0; margin: 0; min-width: 0; }
-.directory legend { padding: 0; margin-bottom: 12px; }
-.directory__list { border-left: 1px solid var(--line); }
-.directory__notice { position: sticky; top: 0; z-index: 1; padding: 20px var(--pad); border-top: 1px solid var(--line); background: var(--bg); line-height: 1.6; }
-.directory-row { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: start; gap: 20px; padding: 24px var(--pad); border-top: 1px solid var(--line); }
-.directory-row__logo { width: 56px; height: 56px; object-fit: contain; }
-.directory-row__logo--dark { padding: 8px; box-sizing: border-box; border-radius: 8px; background: #161616; }
-.directory-row__content { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-.directory-row__status { font-size: 14px; line-height: 1.5; color: var(--muted); }
-.directory-row h2 { font-size: 24px; letter-spacing: -0.02em; line-height: 1.25; }
-.directory-row h2 a { display: inline-flex; gap: 8px; align-items: baseline; }
-.directory-row p { overflow-wrap: anywhere; }
-html:not(.js) .directory__list { grid-column: 1 / -1; border: 0; }
-@media (max-width: 900px) {
-  .directory { grid-template-columns: minmax(0, 1fr); }
-  .directory__filters { position: static; }
-  .directory__list { border-left: 0; border-top: 1px solid var(--line); }
-  .directory fieldset { flex-direction: row; flex-wrap: wrap; }
-  .directory legend { float: left; width: 100%; }
-  .directory .opt { padding: 8px 12px; }
-}
 
 .token-projects {
   display: grid;

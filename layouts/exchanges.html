@@ -29,7 +29,7 @@
 	<div class="wallets__list" id="exchange-list">
 		<p class="wallets__count label" role="status" aria-live="polite" aria-atomic="true">{{ partial "t.html" "exchanges.title" }} <b>{{ len $exchanges }}</b> / {{ len $exchanges }}</p>
 		{{- range $i, $exchange := $exchanges }}
-			<a class="wallet-row" href="{{ .url }}" target="_blank" rel="noopener" data-name="{{ .name }}" data-types="{{ .type }}">
+			<a class="wallet-row" href="{{ .url }}" target="_blank" rel="noopener" data-name="{{ .name }}" data-kinds="{{ .type }}">
 				{{ partial "finder-logo.html" (dict "src" .logo "name" .name "lazy" (ge $i 8)) }}
 				<span class="wallet-row__text">
 					<span class="wallet-row__name">{{ .name }}</span>
