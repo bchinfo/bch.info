@@ -6,8 +6,6 @@
       url: /about/
 - id: different
   links:
-    - name: Compare BCH, Bitcoin and Ethereum
-      url: /why-bitcoin-cash/
     - name: Scaling and design
       url: /about/#scaling
     - name: CashFusion privacy
