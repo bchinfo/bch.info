@@ -3474,8 +3474,37 @@ a.opt {
     --gap: max(1px, 0.3vw);
   }
 
+  /* The hero is kept short: one line of tagline, and the two buttons side by
+     side for as long as their text fits. */
   .hero__body {
-    gap: 32px;
+    gap: 24px;
+    padding: 56px 20px 40px;
+  }
+
+  .hero__tagline {
+    font-size: 19px;
+    text-wrap: balance;
+  }
+
+  .hero__actions {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .hero__actions .btn-row {
+    align-self: stretch;
+    gap: 10px;
+  }
+
+  .hero__actions .btn {
+    flex: 1 1 auto;
+    padding: 14px 12px;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .strip span {
+    text-align: start;
   }
 }
 
