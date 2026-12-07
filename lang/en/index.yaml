@@ -71,14 +71,13 @@ timeline:
   title: Network upgrades
   headline: Upgraded in the open, once a year.
   genesis: First block
-  fork: 8 MB blocks
-  monolith: 32 MB blocks
+  fork: Big block fork
   tokens: CashTokens
   adaptive: Adaptive blocks
   vm: VM limits, BigInts
   loops: Loops, functions
   now: Now
-  payment: Your payment
+  payment: Faster payments
   cta: Full Upgrade Timeline
 ecosystem:
   title: Explore the ecosystem

@@ -1213,36 +1213,32 @@ li .ext-icon {
 .home-timeline__stop:hover .cube polygon { stroke: var(--green-text); }
 .timeline-etch { fill: none; stroke: var(--cube-line); }
 .home-timeline__stop--now .timeline-etch { stroke: var(--green-deep); }
-/* On narrow screens the list runs the other way, from "Now" back to the first
-   block: the two large blocks, then the earlier upgrades, each beside its
-   block, three to a row and two on phones. The rows fill from the end of the
-   list, so "flex-end" is the top of a row. */
-@media (max-width: 900px) {
+/* On phones the list runs the other way, from "Now" back to the first block:
+   the two large blocks side by side, then the earlier upgrades one per line,
+   each beside its block. The lines fill from the end of the list, so
+   "flex-end" is the top of a line. */
+@media (max-width: 700px) {
   .home-timeline__track {
     --art: 68px;
     flex-flow: row-reverse wrap-reverse;
     align-items: flex-end;
-    gap: 16px;
+    gap: 10px 16px;
     padding-inline: var(--pad);
   }
-  .home-timeline__track li { flex: 1 1 30%; }
-  .home-timeline__track li:nth-last-child(-n + 2) { flex: 1 1 40%; }
+  .home-timeline__track li { flex: 1 1 100%; }
+  .home-timeline__track li:nth-last-child(-n + 2) { flex: 1 1 40%; margin-bottom: 8px; }
   .home-timeline__track li::before { display: none; }
   .home-timeline__stop--last svg,
   .home-timeline__stop--now svg { width: 64px; }
   .home-timeline__stop--past {
     display: grid;
-    grid-template-columns: 34px minmax(0, 1fr);
+    grid-template-columns: 34px auto minmax(0, 1fr);
     align-items: center;
     column-gap: 12px;
     text-align: start;
   }
-  .home-timeline__stop--past svg { grid-row: span 2; width: 34px; height: 36px; margin: 0; }
-  .home-timeline__stop--past time { align-self: end; }
-  .home-timeline__stop--past span { align-self: start; padding: 0; }
-}
-@media (max-width: 560px) {
-  .home-timeline__track li { flex-basis: 40%; }
+  .home-timeline__stop--past svg { width: 34px; height: 36px; margin: 0; }
+  .home-timeline__stop--past span { padding: 0; }
 }
 
 .home-directory { padding-bottom: 28px; }

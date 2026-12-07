@@ -133,7 +133,7 @@
 	</div>
 	<ol class="home-timeline__track" aria-labelledby="home-timeline-title">
 		{{- /* The upgrades shown, oldest first, then "Now". */}}
-		{{- $milestones := dict "2009-01-03" "genesis" "2017-08-01" "fork" "2018-05-15" "monolith" "2023-05-15" "tokens" "2024-05-15" "adaptive" "2025-05-15" "vm" "2026-05-15" "loops" }}
+		{{- $milestones := dict "2009-01-03" "genesis" "2017-08-01" "fork" "2023-05-15" "tokens" "2024-05-15" "adaptive" "2025-05-15" "vm" "2026-05-15" "loops" }}
 		{{- $stops := slice }}
 		{{- range collections.Reverse (partial "upgrade-entries.html" .) }}
 			{{- if index $milestones (.date | default "") }}
