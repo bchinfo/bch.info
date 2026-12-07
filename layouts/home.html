@@ -132,7 +132,9 @@
 		<a class="jump-link" href="{{ "upgrade-history/" | relLangURL }}">{{ partial "t.html" "index.timeline.cta" }} →</a>
 	</div>
 	<ol class="home-timeline__track" aria-labelledby="home-timeline-title">
-		{{- /* The upgrades shown, oldest first, then "Now". */}}
+		{{- /* The upgrades shown, oldest first, then "Now". Where years are left
+		       out between two of them, the later one is marked: it shows three
+		       dots before it. */}}
 		{{- $milestones := dict "2009-01-03" "genesis" "2017-08-01" "fork" "2023-05-15" "tokens" "2024-05-15" "adaptive" "2025-05-15" "vm" "2026-05-15" "loops" }}
 		{{- $stops := slice }}
 		{{- range collections.Reverse (partial "upgrade-entries.html" .) }}
@@ -140,10 +142,14 @@
 				{{- $stops = $stops | append (dict "entry" .) }}
 			{{- end }}
 		{{- end }}
+		{{- $before := 0 }}
 		{{- range $i, $stop := $stops }}
 			{{- $entry := $stop.entry }}
 			{{- $stage := cond (eq (add $i 1) (len $stops)) "last" "past" }}
-			<li><a class="home-timeline__stop home-timeline__stop--{{ $stage }}" href="{{ printf "upgrade-history/#%s" $entry.anchor | relLangURL }}">
+			{{- $year := int (substr $entry.date 0 4) }}
+			{{- $gap := and $before (gt (sub $year $before) 1) }}
+			{{- $before = $year }}
+			<li{{ if $gap }} class="home-timeline__gap"{{ end }}><a class="home-timeline__stop home-timeline__stop--{{ $stage }}" href="{{ printf "upgrade-history/#%s" $entry.anchor | relLangURL }}">
 				{{ partial "timeline-block.html" $stage }}
 				<time datetime="{{ $entry.date }}">{{ substr $entry.date 0 4 }}</time>
 				<span>{{ partial "t.html" (printf "index.timeline.%s" (index $milestones $entry.date)) }}</span>

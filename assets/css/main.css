@@ -1192,6 +1192,19 @@ li .ext-icon {
 }
 .home-timeline__track li:first-child::before { inset-inline-start: 50%; }
 .home-timeline__track li:last-child::before { inset-inline-end: 50%; }
+/* Three dots on the line, halfway from the block before: years are left out
+   between the two. */
+.home-timeline__gap::after {
+  content: "";
+  position: absolute;
+  top: calc(var(--art) / 2);
+  inset-inline-start: 0;
+  width: 24px;
+  height: 8px;
+  translate: -50% -50%;
+  background: radial-gradient(circle, var(--muted) 1.5px, transparent 2px) 0 0 / 8px 8px var(--bg);
+  box-shadow: 0 0 0 6px var(--bg);
+}
 .home-timeline__stop {
   position: relative;
   display: flex;
@@ -1228,6 +1241,16 @@ li .ext-icon {
   .home-timeline__track li { flex: 1 1 100%; }
   .home-timeline__track li:nth-last-child(-n + 2) { flex: 1 1 40%; margin-bottom: 8px; }
   .home-timeline__track li::before { display: none; }
+  /* The dots go under the line of the later upgrade, below its block. */
+  .home-timeline__gap::after {
+    position: static;
+    display: block;
+    width: 8px;
+    height: 24px;
+    margin: 10px 0 0 13px;
+    translate: none;
+    box-shadow: none;
+  }
   .home-timeline__stop--last svg,
   .home-timeline__stop--now svg { width: 64px; }
   .home-timeline__stop--past {
