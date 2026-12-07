@@ -1,0 +1,53 @@
+title: Get & Use
+sub: Choose a wallet, get some BCH, and put it to use.
+wallets:
+  title: Choose a Wallet
+  text: Choose the platforms and features you need. Keep a private backup of your recovery phrase and download software from its official source. Capability tags show confirmed support; an absent tag does not establish that a feature is unsupported.
+send-receive:
+  title: Send & Receive
+  text: Find your BCH receiving address, share it with the sender and check the payment in your wallet.
+exchanges:
+  title: Buy or Sell BCH
+spend:
+  title: Spend Bitcoin Cash
+  text: Find a merchant, confirm that it currently accepts BCH, and follow its invoice or checkout instructions. Check the amount, currency conversion and payment expiry before sending. Keep your transaction ID for payment support.
+defi:
+  title: Explore DeFi
+  text: BCH applications use smart contracts for tasks such as token trading, liquidity provision and hedging. Start with the application's documentation and check its current availability. Contract bugs, thin liquidity, price oracles and liquidation can cause losses; self-custody does not remove these risks.
+tokens:
+  title: Explore Tokens
+  text: CashTokens are native digital assets on Bitcoin Cash, including fungible tokens and NFTs. Use a compatible wallet and its token-aware receiving address. Check the token category ID and issuer information; a token's name or logo does not prove its identity, backing or value. Keep some BCH for transaction fees.
+use-bitcoin-cash:
+  title: Spend
+  text: Find places to spend your BCH on everyday goods and services.
+activities:
+  spend:
+    title: Spend on goods and services
+    text: Looking for somewhere to spend your first BCH? Find a nearby shop or browse goods, gift cards and travel services online. Check that the seller offers BCH for your purchase. At checkout, scan the invoice with your wallet and confirm the amount before sending.
+  debit-cards:
+    title: Pay by card in shops and online
+    text: A crypto debit card can let you spend BCH at shops that take ordinary card payments. The provider converts your crypto and the shop receives a card payment. Compare cards, then check the issuer’s fees, availability in your country and whether you can select BCH for spending. Coinbase Card is one example.
+  merchant-maps:
+    title: Find a shop near you
+    text: Explore a local map before heading out. On the Cryptwerk map, look for Bitcoin Cash among each shop’s payment options. Ask the shop to confirm it accepts BCH when you visit.
+  spending-directories:
+    title: Find places to spend online
+    text: Browse Cryptwerk’s BCH listings by category, or use BitPay’s directory to find stores and gift cards. Check which payment options are available for your order.
+spending-close: These are just examples. Keep exploring the maps, directories and community links to find more places to spend Bitcoin Cash.
+discover: Discover more BCH projects
+token-guidance:
+  wallet: Before receiving tokens, check that your installed wallet version supports CashTokens on your device. Examples include Electron Cash, Selene Wallet, Cashonize, Paytaca and OPTN Wallet. Other wallets may support them too.
+  address: In your wallet’s Receive screen, choose the CashTokens receiving address or QR code. The ordinary BCH address and its token-aware equivalent point to the same destination on Bitcoin Cash. The token-aware format tells the sender that the recipient can handle tokens. A wallet following the CashTokens standard will refuse to send tokens to an ordinary BCH address.
+  transfer: If a transaction did deliver tokens to an ordinary BCH address, the address format alone does not destroy them. Check the transaction ID in a CashTokens-aware explorer. If the tokens are still there, spending them requires software that supports CashTokens and control of that address. For an exchange deposit, contact the exchange with the transaction ID. Only the exchange controls the address and can say whether it can credit the tokens.
+tokens-defi:
+  title: Tokens & DeFi
+  text: Bitcoin Cash has a small but growing DeFi ecosystem. CashTokens and newer smart contract features let developers build exchanges, marketplaces and lending apps directly on BCH. Here are four places to start.
+  projects: Trade, collect or borrow
+  receive: Receive CashTokens in your wallet
+  choose: Choose a compatible wallet
+  address: Share your token receiving address
+  transfer: Already sent tokens to a regular BCH address?
+  cauldron: Explore token trading pairs and liquidity pools on Bitcoin Cash.
+  cashmint: Browse NFTs and discover collections issued on BCH.
+  guanaco-dex: Compare token pairs and explore a second BCH exchange.
+  paryonusd: Learn how people use BCH as collateral to borrow a dollar-denominated token.

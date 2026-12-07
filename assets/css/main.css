@@ -509,6 +509,7 @@ svg {
 }
 
 .ext-icon {
+  display: inline-block;
   flex: none;
   fill: none;
   stroke: currentColor;
@@ -519,6 +520,13 @@ svg {
 
 .nav-ext .ext-icon {
   opacity: 0.7;
+}
+
+/* In running text the arrow follows the link's last word, on the same line. */
+
+p .ext-icon,
+li .ext-icon {
+  margin-left: 4px;
 }
 
 /* In a button the arrow sits just after the label. */
@@ -1071,11 +1079,11 @@ svg {
   line-height: 1.25;
 }
 
-/* "No ..." strip */
+/* Homepage principles */
 
 .strip {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   border-bottom: 1px solid var(--line-strong);
   font-family: var(--mono);
   font-size: 14px;
@@ -1083,7 +1091,9 @@ svg {
 }
 
 .strip span {
-  padding: 18px var(--pad);
+  padding: 16px 8px;
+  padding-inline-start: clamp(16px, 4vw, 40px);
+  text-align: center;
 }
 
 .strip b {
@@ -1091,7 +1101,220 @@ svg {
   color: var(--green-text);
 }
 
+@media (max-width: 700px) {
+  .strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 /* Mission */
+
+.home-mission__lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  padding: clamp(32px, 5vw, 68px) var(--pad);
+  gap: clamp(16px, 4vw, 56px);
+}
+.home-mission__lead .box__intro { padding: 0; font-size: clamp(25px, 2.9vw, 42px); line-height: 1.15; }
+.home-mission__lead .box__intro strong { color: var(--green-text); font-weight: 600; }
+.home-mission__art svg { width: 100%; height: auto; }
+.home-mission > .btn-row { padding: 0 var(--pad) 32px; }
+.home-mission .btn { white-space: normal; }
+.home-heritage {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  padding: 13px var(--pad);
+  font: 13px/1.5 var(--mono);
+  color: var(--muted);
+}
+.home-heritage {
+  border-block: 1px solid var(--line-strong);
+  background: var(--hover);
+}
+.home-heritage strong { color: var(--green-text); }
+.home-heritage a { color: inherit; }
+.home-directory a:hover { color: var(--green-text); }
+.home-features .section__head,
+.home-timeline .section__head { align-items: center; padding: 28px var(--pad) 12px; }
+.home-features .section__head h2,
+.home-timeline .section__head h2 { font-size: 20px; letter-spacing: -.025em; }
+.home-features__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px clamp(22px, 3vw, 44px);
+  padding: 8px var(--pad) 32px;
+}
+.home-features__card {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  align-items: center;
+  align-content: start;
+  gap: 3px 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.home-features__card h3 { font-size: 17px; line-height: 1.25; letter-spacing: -.02em; }
+.home-features__card p { grid-column: 1 / -1; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.feature-art { width: 58px; height: 36px; color: var(--green-text); }
+.feature-art .wire { fill: none; stroke: currentColor; stroke-width: 1.6; }
+.feature-art .mesh { fill: var(--cube-top); stroke: var(--muted); stroke-width: 1.3; }
+@media (max-width: 840px) {
+  .home-features__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .home-heritage { justify-content: flex-start; }
+  .home-features__grid { grid-template-columns: 1fr; }
+}
+
+/* The upgrades as a chain of blocks: small ones for the earlier upgrades,
+   large ones for the latest upgrade and for "Now", the last two of the list. */
+.home-timeline__track {
+  --art: 112px;
+  display: flex;
+  align-items: flex-start;
+  list-style: none;
+  margin: 0;
+  padding: 4px calc(var(--pad) - 24px) 36px;
+}
+.home-timeline__track li { position: relative; flex: 1 1 0; min-width: 0; }
+.home-timeline__track li:nth-last-child(-n + 2) { flex: 0 0 140px; }
+/* The line that joins the blocks, behind them. */
+.home-timeline__track li::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: calc(var(--art) / 2 - 1px);
+  border-top: 2px solid var(--outline);
+}
+.home-timeline__track li:first-child::before { inset-inline-start: 50%; }
+.home-timeline__track li:last-child::before { inset-inline-end: 50%; }
+/* Three dots on the line, halfway from the block before: years are left out
+   between the two. */
+.home-timeline__gap::after {
+  content: "";
+  position: absolute;
+  top: calc(var(--art) / 2);
+  inset-inline-start: 0;
+  width: 24px;
+  height: 8px;
+  translate: -50% -50%;
+  background: radial-gradient(circle, var(--muted) 1.5px, transparent 2px) 0 0 / 8px 8px var(--bg);
+  box-shadow: 0 0 0 6px var(--bg);
+}
+.home-timeline__stop {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font: 13px/1.45 var(--mono);
+  text-decoration: none;
+}
+/* Every drawing has the same height, so the blocks stay centred on the line
+   whatever their size. */
+.home-timeline__stop svg { display: block; width: 56px; height: var(--art); margin-bottom: 6px; }
+.home-timeline__stop--last svg,
+.home-timeline__stop--now svg { width: 108px; }
+.home-timeline__stop span { padding-inline: 4px; font-size: 11px; color: var(--muted); overflow-wrap: anywhere; }
+.home-timeline__stop--now strong { color: var(--green-text); }
+.home-timeline__stop .cube polygon,
+.timeline-etch { vector-effect: non-scaling-stroke; }
+.home-timeline__stop:hover .cube polygon { stroke: var(--green-text); }
+.timeline-etch { fill: none; stroke: var(--cube-line); }
+.home-timeline__stop--now .timeline-etch { stroke: var(--green-deep); }
+/* On phones the list runs the other way, from "Now" back to the first block:
+   the two large blocks side by side, then the earlier upgrades one per line,
+   each beside its block. The lines fill from the end of the list, so
+   "flex-end" is the top of a line. */
+@media (max-width: 700px) {
+  .home-timeline__track {
+    --art: 68px;
+    flex-flow: row-reverse wrap-reverse;
+    align-items: flex-end;
+    gap: 10px 16px;
+    padding-inline: var(--pad);
+  }
+  .home-timeline__track li { flex: 1 1 100%; }
+  .home-timeline__track li:nth-last-child(-n + 2) { flex: 1 1 40%; margin-bottom: 8px; }
+  .home-timeline__track li::before { display: none; }
+  /* The dots go under the line of the later upgrade, below its block. */
+  .home-timeline__gap::after {
+    position: static;
+    display: block;
+    width: 8px;
+    height: 24px;
+    margin: 10px 0 0 13px;
+    translate: none;
+    box-shadow: none;
+  }
+  .home-timeline__stop--last svg,
+  .home-timeline__stop--now svg { width: 64px; }
+  .home-timeline__stop--past {
+    display: grid;
+    grid-template-columns: 34px auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: 12px;
+    text-align: start;
+  }
+  .home-timeline__stop--past svg { width: 34px; height: 36px; margin: 0; }
+  .home-timeline__stop--past span { padding: 0; }
+}
+
+.home-directory { padding-bottom: 28px; }
+.home-directory__detail { margin-inline: var(--pad); }
+/* Three groups of links, each in its own column between lines. A group starts
+   with a link to its page. */
+.home-directory__groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 18px;
+  border-block: 1px solid var(--line);
+}
+.home-directory__group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 30px var(--pad) 34px;
+}
+.home-directory__group + .home-directory__group { border-left: 1px solid var(--line); }
+.home-directory__group a { color: var(--muted); text-decoration: none; }
+.home-directory__group .home-directory__head {
+  display: flex;
+  justify-content: space-between;
+  align-self: stretch;
+  gap: 16px;
+  margin-bottom: 8px;
+  color: var(--fg);
+  font-weight: 600;
+  font-size: 26px;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+.home-directory__head span:last-child { color: var(--green-text); }
+@media (max-width: 760px) {
+  .home-directory__groups { grid-template-columns: minmax(0, 1fr); }
+  .home-directory__group { padding-block: 24px 26px; }
+  .home-directory__group + .home-directory__group { border-top: 1px solid var(--line); border-left: 0; }
+}
+.home-directory__detail > summary { cursor: pointer; padding-block: 9px; color: var(--muted); }
+@media (max-width: 660px) {
+  .home-mission__lead {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 6px;
+    padding: 28px 10px 28px var(--pad);
+  }
+  .home-mission__lead .box__intro {
+    padding: 0;
+    font-size: clamp(19px, 5.2vw, 26px);
+    line-height: 1.28;
+    text-wrap: pretty;
+  }
+}
 
 .mission {
   display: flex;
@@ -1590,20 +1813,6 @@ a.box__row:hover {
   }
 }
 
-/* Get started. The blocks are as tall as the title beside them, so they do
-   not make the heading taller. */
-
-.stairs {
-  width: auto;
-  height: 76px;
-}
-
-@media (max-width: 640px) {
-  .stairs {
-    height: 56px;
-  }
-}
-
 /* One block for "Get & Use": its name once, then the large links side by
    side. */
 
@@ -1961,6 +2170,68 @@ a.box__row:hover {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
+}
+
+/* A resource as a card in a grid of cells: its name, a line about it and an
+   arrow on the right (layouts/_partials/resource-card.html). */
+
+.resource-card {
+  position: relative;
+  gap: 10px;
+  padding-right: calc(var(--pad) + 36px);
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.resource-card:hover {
+  background: var(--hover);
+  color: var(--fg);
+}
+
+.resource-card .cell__title {
+  margin: 0;
+  font-size: 22px;
+}
+
+.resource-card__desc {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.resource-card__go {
+  position: absolute;
+  top: 50%;
+  right: var(--pad);
+  margin-top: -11px;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--green-text);
+  transition: transform 0.15s;
+}
+
+.resource-card:hover .resource-card__go {
+  transform: translateX(4px);
+}
+
+/* A grid of cards that something follows is closed by a line. */
+
+.cells:has(> .resource-card):not(:last-child) {
+  border-bottom: 1px solid var(--line);
+}
+
+/* The name of a group of cells, above them. */
+
+.cells-label {
+  padding: 30px var(--pad) 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+/* Text that follows a grid of cells keeps its distance from it. */
+
+.cells + .padded--flush {
+  padding-top: clamp(28px, 3.4vw, 44px);
 }
 
 .link-list--grid {
@@ -2493,6 +2764,12 @@ html:not(.js) .wallets__list {
   pointer-events: none;
 }
 
+/* A choice that is a link to another page. */
+
+a.opt {
+  text-decoration: none;
+}
+
 .opt:hover {
   background: var(--hover);
   color: var(--fg);
@@ -2609,6 +2886,12 @@ html:not(.js) .wallets__list {
   background: #f8fdff;
 }
 
+/* A light logo sits on a dark tile instead. */
+
+.wallet-row__logo--dark:has(img) {
+  background: #161616;
+}
+
 .wallet-row__logo img {
   display: block;
   width: 28px;
@@ -2635,6 +2918,22 @@ html:not(.js) .wallets__list {
   font-size: 15px;
   line-height: 1.4;
   color: var(--muted);
+}
+
+/* A further line under the description, such as a note about the entry. */
+
+.wallet-row__note {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--dim);
+}
+
+/* The number of entries a choice of a filter has. */
+
+.opt__count {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--dim);
 }
 
 .wallet-row__tags {
@@ -2737,7 +3036,7 @@ html:not(.js) .wallets__list {
   /* The devices become a wrapping row of small choices, without their line
      of text. */
 
-  .wallets fieldset:first-child {
+  .wallets fieldset:first-of-type {
     flex-direction: row;
     flex-wrap: wrap;
     gap: 8px;
@@ -2748,12 +3047,12 @@ html:not(.js) .wallets__list {
     width: 100%;
   }
 
-  .wallets fieldset:first-child .opt {
+  .wallets fieldset:first-of-type .opt {
     gap: 8px;
     padding: 8px 12px;
   }
 
-  .wallets fieldset:first-child .opt small {
+  .wallets fieldset:first-of-type .opt small {
     display: none;
   }
 
@@ -3148,18 +3447,21 @@ html:not(.js) .wallets__list {
   padding-left: 20px;
 }
 
-.up-body figure {
+.up-body figure,
+.prose figure {
   padding: 14px 18px;
   border-left: 2px solid var(--green);
   background: var(--hover);
 }
 
-.up-body blockquote {
+.up-body blockquote,
+.prose blockquote {
   margin: 0;
   color: var(--fg);
 }
 
-.up-body figcaption {
+.up-body figcaption,
+.prose figcaption {
   margin-top: 6px;
   font-family: var(--mono);
   font-size: 13px;
@@ -3264,8 +3566,37 @@ html:not(.js) .wallets__list {
     --gap: max(1px, 0.3vw);
   }
 
+  /* The hero is kept short: one line of tagline, and the two buttons side by
+     side for as long as their text fits. */
   .hero__body {
-    gap: 32px;
+    gap: 24px;
+    padding: 56px 20px 40px;
+  }
+
+  .hero__tagline {
+    font-size: 19px;
+    text-wrap: balance;
+  }
+
+  .hero__actions {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .hero__actions .btn-row {
+    align-self: stretch;
+    gap: 10px;
+  }
+
+  .hero__actions .btn {
+    flex: 1 1 auto;
+    padding: 14px 12px;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .strip span {
+    text-align: start;
   }
 }
 
@@ -3340,3 +3671,35 @@ html:not(.js) .wallets__list {
     animation: none !important;
   }
 }
+
+/* The search box of a filtered list (layouts/_partials/filter-search.html). */
+.filter-search { width: 100%; min-width: 0; padding: 12px; border: 1px solid var(--outline); border-radius: 6px; background: var(--bg); color: var(--fg); font: inherit; font-size: 16px; }
+.filter-search::placeholder { color: var(--dim); opacity: 1; }
+
+/* Shared descriptions for resource and community links. */
+/* ":first-child" lets this win over the rule for a row's first span above. */
+.link-list a > .resource__text:first-child { display: flex; flex: 1; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 6px; min-width: 0; }
+.resource__text strong { font-weight: 500; }
+.link-list .resource__desc { display: block; font-size: 15px; line-height: 1.5; color: var(--muted); }
+
+.token-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+}
+.token-project {
+  display: grid;
+  grid-template-columns: 3rem 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem var(--pad);
+  border: 1px solid var(--line);
+  text-decoration: none;
+}
+.token-project img { object-fit: contain; }
+.token-project strong { font-size: 1.25rem; }
+.token-project small { display: block; margin-top: .35rem; line-height: 1.5; }
+.token-project:hover strong, .token-project:focus-visible strong { text-decoration: underline; }
+
+/* Approved mint coin markers in the homepage principles strip. */
+.strip > span { display: flex; align-items: center; gap: 10px; }
+.strip .principle-mint-coin { display: block; flex: 0 0 24px; width: 24px; height: 24px; }

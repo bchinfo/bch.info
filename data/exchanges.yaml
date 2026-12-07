@@ -1,0 +1,345 @@
+# Exchanges, shown on the exchanges page in this order.
+#
+#   name
+#   desc     a sentence about the exchange
+#   logo     the path of its logo under static/ (optional); without one, the page
+#            shows the first letter of the name
+#   url      the exchange's site
+#   type     centralized (an exchange with accounts and order books), swap (a
+#            service or interface that swaps one cryptocurrency for another) or
+#            p2p (people trade directly with each other). Each has a title and a
+#            line of text in lang/<language>/exchanges.yaml.
+#   checked  the date the entry was last checked, with its "sources" (optional)
+#   review   "needs-review" keeps an entry off the page until it is checked
+#            again; "review_note" says why (optional)
+- name: Binance
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/ecosystem/official-binance.ico
+  url: https://www.binance.com/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://www.binance.com/en/how-to-buy/bitcoin-cash
+
+- name: Coinbase
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/exchanges/coinbase.svg
+  url: https://coinbase.com/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://www.coinbase.com/price/bitcoin-cash
+
+- name: Kraken
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/exchanges/kraken.svg
+  url: https://kraken.com/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://www.kraken.com/prices/bitcoin-cash
+
+- name: OKX
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/ecosystem/okx.png
+  url: https://www.okx.com/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://www.okx.com/en-us/how-to-buy/bitcoin-cash-bch
+
+- name: Crypto.com
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/ecosystem/crypto-com.png
+  url: https://crypto.com/exchange
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://crypto.com/us/crypto/learn/how-to-buy-bitcoin-cash-bch
+
+- name: Bitstamp
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/ecosystem/official-bitstamp.png
+  url: https://www.bitstamp.net/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://www.bitstamp.net/learn/cryptocurrency-guide/what-is-bitcoin-cash-bch/
+
+- name: Gemini
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/ecosystem/gemini.png
+  url: https://gemini.com/exchange
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://support.gemini.com/hc/en-us/articles/115005868106-What-cryptos-are-supported-on-the-Gemini-Exchange
+
+- name: Bithumb
+  desc: A South Korean cryptocurrency exchange with BCH markets.
+  logo: img/ecosystem/bithumb.png
+  url: https://www.bithumb.com/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://www.bithumb.com/react/trade/status/BCH-KRW
+
+- name: bitFlyer
+  desc: A Japanese cryptocurrency exchange with BCH markets.
+  logo: img/ecosystem/bitflyer.ico
+  url: https://bitflyer.com/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://bitflyer.com/en-us/bitcoin-cash-chart
+
+- name: Bitvavo
+  desc: A European cryptocurrency exchange with BCH markets.
+  logo: img/ecosystem/official-bitvavo.ico
+  url: https://bitvavo.com/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://bitvavo.com/en/bitcoin-cash
+
+- name: Coinone
+  desc: A South Korean cryptocurrency exchange with BCH markets.
+  logo: img/ecosystem/coinone.ico
+  url: https://coinone.co.kr/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://support.coinone.co.kr/support/solutions/articles/31000163237
+
+- name: Bybit
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/ecosystem/official-bybit.png
+  url: https://www.bybit.com/
+  type: centralized
+
+- name: Bitget
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/ecosystem/bitget.png
+  url: https://www.bitget.com/
+  type: centralized
+
+- name: Gate
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/ecosystem/gate.ico
+  url: https://www.gate.com/
+  type: centralized
+
+- name: KuCoin
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/ecosystem/kucoin.png
+  url: https://www.kucoin.com/
+  type: centralized
+
+- name: MEXC
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/ecosystem/mexc.png
+  url: https://www.mexc.com/
+  type: centralized
+
+- name: Bitfinex
+  desc: A cryptocurrency exchange with BCH spot markets.
+  logo: img/ecosystem/bitfinex.ico
+  url: https://www.bitfinex.com/
+  type: centralized
+
+- name: Upbit
+  desc: A South Korean cryptocurrency exchange with BCH markets.
+  logo: img/ecosystem/upbit.png
+  url: https://upbit.com/
+  type: centralized
+
+- name: Bitkub
+  desc: A Thai cryptocurrency exchange with BCH markets.
+  logo: img/ecosystem/bitkub.png
+  url: https://www.bitkub.com/
+  type: centralized
+
+- name: Coincheck
+  desc: A Japanese cryptocurrency exchange with BCH markets.
+  logo: img/ecosystem/coincheck.png
+  url: https://coincheck.com/
+  type: centralized
+
+- name: Bitbank
+  desc: A Japanese cryptocurrency exchange with BCH markets.
+  logo: img/ecosystem/bitbank.png
+  url: https://bitbank.cc/
+  type: centralized
+
+- name: SideShift.ai
+  desc: Crypto conversion service offering BCH routes; check current pairs, quotes and availability.
+  logo: img/ecosystem/sideshift.png
+  url: https://sideshift.ai/btc/bch
+  type: swap
+  checked: '2026-12-02'
+  sources:
+    - https://sideshift.ai/btc/bch
+
+- name: THORSwap
+  desc: A self-custodial interface for swapping native BCH across blockchains.
+  logo: img/ecosystem/thorswap.png
+  url: https://thorswap.finance/
+  type: swap
+
+- name: Buda
+  desc: A cryptocurrency exchange with a BCH market priced in Chilean pesos.
+  logo: img/ecosystem/buda.png
+  url: https://www.buda.com/chile
+  type: centralized
+
+- name: ShapeShift
+  desc: A self-custodial swap interface that routes native BCH trades across chains.
+  logo: img/ecosystem/shapeshift.png
+  url: https://app.shapeshift.com/
+  type: swap
+
+- name: CEX.IO
+  desc: A cryptocurrency exchange with a BCH/USD spot market.
+  logo: img/ecosystem/cex-io.ico
+  url: https://cex.io/buy-bitcoin-cash
+  type: centralized
+
+- name: Digital X (formerly Korbit)
+  desc: A South Korean cryptocurrency exchange with a BCH/KRW spot market.
+  logo: img/ecosystem/korbit.png
+  url: https://digitalx.miraeasset.com/
+  type: centralized
+
+- name: Changelly
+  desc: A crypto swap service for exchanging native BCH with other cryptocurrencies.
+  logo: img/ecosystem/changelly.png
+  url: https://changelly.com/exchange/btc/bch
+  type: swap
+
+- name: Paribu
+  desc: A Turkish cryptocurrency exchange with BCH markets in Turkish lira and USDT.
+  logo: img/ecosystem/paribu.ico
+  url: https://www.paribu.com/en/markets/bch_usdt
+  type: centralized
+
+- name: BitcoinVN
+  desc: A Vietnam-based crypto swap service with native BCH support.
+  logo: img/ecosystem/bitcoinvn.png
+  url: https://bitcoinvn.io/?deposit=bch&settle=btc
+  type: swap
+
+- name: Poloniex
+  desc: A cryptocurrency exchange with a BCH/USDT spot market.
+  logo: img/ecosystem/poloniex.png
+  url: https://www.poloniex.com/trade/BCH_USDT
+  type: centralized
+
+- name: Independent Reserve
+  desc: A cryptocurrency exchange with a BCH market priced in Australian dollars.
+  logo: img/ecosystem/independent-reserve.png
+  url: https://www.independentreserve.com/au/markets
+  type: centralized
+
+- name: ChangeNOW
+  desc: A crypto swap service with quotes for native BCH pairs.
+  logo: img/ecosystem/changenow.png
+  url: https://changenow.io/currencies/bitcoin-cash/bitcoin
+  type: swap
+
+- name: StealthEX
+  desc: A crypto swap service for exchanging native BCH with other cryptocurrencies.
+  logo: img/ecosystem/stealthex.png
+  url: https://stealthex.io/coin/bitcoin-cash/
+  type: swap
+
+- name: SimpleSwap
+  desc: A crypto swap service with native BCH pairs.
+  logo: img/ecosystem/simpleswap.png
+  url: https://simpleswap.io/crypto-to-crypto/btc-bch
+  type: swap
+
+- name: SecureShift
+  desc: A crypto swap service that quotes exchanges into native Bitcoin Cash.
+  logo: img/ecosystem/secureshift.png
+  url: https://secureshift.io/exchange/btc-to-bch
+  type: swap
+
+- name: HTX
+  desc: Current native BCH service support requires confirmation.
+  url: https://www.htx.com/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://www.htx.com/
+  review: needs-review
+  review_note: Current first-party native BCH trading or conversion support not established in this review.
+
+- name: Uphold
+  desc: Trading or conversion service with BCH information; check regional access, fees and withdrawals.
+  url: https://uphold.com/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://support.uphold.com/hc/en-us/articles/360038404532-Fees-Limits-Processing-times
+
+- name: Alfacash
+  desc: Crypto conversion service offering BCH routes; check current pairs, quotes and availability.
+  url: https://www.alfa.cash/
+  type: swap
+  checked: '2026-12-02'
+  sources:
+    - https://www.alfa.cash/convert/bitcoin/bitcoincash
+
+- name: bitcoin.de
+  desc: Trading or conversion service with BCH information; check regional access, fees and withdrawals.
+  url: https://www.bitcoin.de/
+  type: p2p
+  checked: '2026-12-06'
+  sources:
+    - https://www.bitcoin.de/en/faq/which-cryptocurrencies-can-be-traded-on-bitcoin-de/93.html
+  review: needs-review
+  review_note: Its site says deposits and trading are paused until further notice.
+
+- name: Godex
+  desc: Crypto conversion service with BCH pairs; check current maintenance notices and availability.
+  url: https://godex.io/
+  type: swap
+  checked: '2026-12-02'
+  sources:
+    - https://godex.io/exchange/dash-to-bch
+
+- name: eToro
+  desc: Brokerage platform with BCH markets; asset ownership and withdrawal options vary by product and region.
+  url: https://www.etoro.com/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://www.etoro.com/markets/bch
+
+- name: CoinFalcon
+  desc: Current native BCH service support requires confirmation.
+  url: https://coinfalcon.com/
+  type: centralized
+  checked: '2026-12-02'
+  sources:
+    - https://coinfalcon.com/
+  review: needs-review
+  review_note: Current first-party native BCH trading or conversion support not established in this review.
+
+- name: YiFi
+  desc: Current native BCH service support requires confirmation.
+  url: https://yifi.io/
+  checked: '2026-12-02'
+  sources:
+    - https://yifi.io/
+  review: needs-review
+  review_note: Current first-party native BCH trading or conversion support not established in this review.
+
+- name: Paytaca P2P Exchange
+  desc: Peer-to-peer BCH trading built into the Paytaca wallet.
+  logo: img/wallets/paytaca.png
+  url: https://www.paytaca.com/applications/wallet
+  type: p2p
+  checked: '2026-12-06'
+  sources:
+    - https://www.paytaca.com/applications/wallet

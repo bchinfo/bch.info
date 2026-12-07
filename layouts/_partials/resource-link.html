@@ -1,0 +1,4 @@
+<a href="{{ partial "nav-href.html" . }}"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener"{{ end }}>
+	<span class="resource__text"><strong>{{ .name }}</strong>{{ with .desc }}<small class="resource__desc">{{ . }}</small>{{ end }}</span>
+	{{ if hasPrefix .url "http" }}{{ partial "ext-icon.html" . }}{{ end }}
+</a>

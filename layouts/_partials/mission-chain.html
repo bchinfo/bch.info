@@ -1,0 +1,11 @@
+<svg viewBox="0 0 400 225" focusable="false">
+	<!-- Past blocks recede in perspective behind the current BCH block. -->
+	<path class="iso-grid" d="m4 82 235 135m-184-157 258 149M105 37l267 154M16 118l151-87M47 169l206-119M99 201l231-133"/>
+	{{ partial "cube.html" (dict "x" 25 "y" 12 "dx" 21 "dy" 12 "h" 23) }}
+	{{ partial "cube.html" (dict "x" 70 "y" 26 "dx" 31 "dy" 18 "h" 34) }}
+	{{ partial "cube.html" (dict "x" 132 "y" 41 "dx" 45 "dy" 26 "h" 49 "class" "cube--hi") }}
+	{{ partial "cube.html" (dict "x" 337 "y" 110 "dx" 52 "dy" 30 "h" 52 "class" "cube--ghost") }}
+	{{ partial "cube.html" (dict "x" 231 "y" 46 "dx" 78 "dy" 45 "h" 85 "class" "cube--green") }}
+	<!-- Project the existing currency mark onto the top face. -->
+	<image href="{{ "img/bitcoin-cash-circle.svg" | relURL }}" width="74" height="74" transform="matrix(.87 .5 -.87 .5 231 54)"/>
+</svg>

@@ -15,127 +15,210 @@
 #               the page uses it when it is filtered on that device (optional)
 #   notes       a few words shown beside a device (optional)
 - name: Electron Cash
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A Bitcoin Cash SPV wallet with desktop CashTokens support and optional CashFusion privacy tools.
   logo: electron-cash.svg
   url: https://electroncash.org
   devices: [mobile, desktop]
   known: true
   cashtokens: [desktop]
+  checked: "2026-12-02"
+  sources:
+    - https://electroncash.org/
+
 - name: Paytaca
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A self-custodial BCH and CashTokens wallet for mobile devices and the Chrome browser.
   logo: paytaca.png
   url: https://paytaca.com
-  devices: [mobile, desktop]
+  devices: [mobile, web]
   cashtokens: true
   links:
-    desktop: https://chromewebstore.google.com/detail/paytaca/pakphhpnneopheifihmjcjnbdbhaaiaa
+    web: https://chromewebstore.google.com/detail/paytaca/pakphhpnneopheifihmjcjnbdbhaaiaa
   notes:
-    desktop: Chrome only
+    web: Chrome only
+  checked: "2026-12-02"
+  sources:
+    - https://www.paytaca.com/applications/wallet
+    - https://chromewebstore.google.com/detail/paytaca/pakphhpnneopheifihmjcjnbdbhaaiaa
+
 - name: Selene Wallet
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: An open-source, self-custodial Bitcoin Cash wallet for everyday payments.
   logo: selene.svg
   url: https://selene.cash/
-  devices: [mobile]
+  devices: [mobile, web]
+  known: true
   cashtokens: true
+  checked: "2026-12-02"
+  sources:
+    - https://selene.cash/
+    - https://git.xulu.tech/selene.cash/selene-wallet/-/merge_requests/212
+
 - name: Bitcoin.com Wallet
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.
   logo: bitcoin-com.svg
   url: https://wallet.bitcoin.com
   devices: [mobile]
-  known: true
+  checked: "2026-12-02"
+  sources:
+    - https://www.bitcoin.com/wallet/
+
 - name: BitPay
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.
   logo: bitpay.png
   url: https://bitpay.com/wallet
-  devices: [mobile]
+  devices: [mobile, desktop]
+  known: true
+  checked: "2026-12-02"
+  sources:
+    - https://www.bitpay.com/wallet
+
 - name: Edge
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A mobile multi-currency wallet that supports sending and receiving Bitcoin Cash.
   logo: edge.png
   url: https://edge.app
   devices: [mobile]
+  checked: "2026-12-02"
+  sources:
+    - https://edge.app/blog/company-news/edge-wallet-is-live/
+    - https://play.google.com/store/apps/details?id=co.edgesecure.app
+
 - name: Melis
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A multi-device BCH wallet with shared multisignature accounts and configurable spending policies.
   logo: melis.png
   url: https://melis.io
   devices: [mobile, desktop, web]
   links:
     web: https://wallet.melis.io/
+  checked: "2026-12-02"
+  sources:
+    - https://melis.io/
+    - https://melis.io/download.html
+
 - name: Stack Wallet
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: An open-source, non-custodial multi-currency wallet with BCH support on mobile and desktop.
   logo: stack-wallet.png
   url: https://stackwallet.com/
-  devices: [mobile]
+  devices: [mobile, desktop]
+  checked: "2026-12-02"
+  sources:
+    - https://stackwallet.com/
+
 - name: Coin Wallet
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A BCH wallet for mobile, desktop and the web, with CashAddr and QR-code payments.
   logo: coin-wallet.svg
   url: https://coin.space/
   devices: [mobile, desktop, web]
+  checked: "2026-12-02"
+  sources:
+    - https://coin.space/bitcoin-cash-wallet/
+
 - name: Cake Wallet
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: An open-source, non-custodial multi-currency wallet with Bitcoin Cash support.
   logo: cake-wallet.png
   url: https://cakewallet.com/
   devices: [mobile, desktop]
+  checked: "2026-12-02"
+  sources:
+    - https://cakewallet.com/
+
 - name: Gem Wallet
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A self-custodial mobile wallet for native BCH payments and other supported cryptocurrencies.
   logo: gem-wallet.svg
   url: https://gemwallet.com/
   devices: [mobile]
+  checked: "2026-12-02"
+  sources:
+    - https://gemwallet.com/
+    - https://docs.gemwallet.com/blockchains/bitcoincash/
+
 - name: OPTN Wallet
   desc: An Android wallet for Bitcoin Cash and CashTokens.
   logo: optn-wallet.png
   url: https://www.optnlabs.com/wallet
   devices: [mobile]
   cashtokens: true
+
 - name: Freedom Wallet
   desc: A multi-asset mobile wallet with Bitcoin Cash support on iPhone and Android.
   logo: freedom-wallet.png
   url: https://www.freedomwallet.com/
   devices: [mobile]
+
 - name: Flowee Pay
   desc: A Bitcoin Cash wallet for payments on Android and Linux.
   logo: flowee-pay.png
   url: https://flowee.org/products/pay/
   devices: [mobile, desktop]
+
 - name: Cashonize
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A Bitcoin Cash and CashTokens wallet with web, desktop and Android versions.
   logo: cashonize.png
   url: https://cashonize.com/
-  devices: [desktop, web]
+  devices: [mobile, desktop, web]
+  known: true
   cashtokens: true
   links:
     desktop: https://about.cashonize.com/
+  checked: "2026-12-02"
+  sources:
+    - https://about.cashonize.com/
+    - https://github.com/cashonize/cashonize-wallet
+
 - name: KeepKey
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A hardware signing device for BCH and other supported assets, used with companion software.
   logo: keepkey.png
   url: https://keepkey.com/
   devices: [hardware]
+  checked: "2026-12-02"
+  sources:
+    - https://keepkey.com/
+
 - name: Ledger
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: Hardware wallets that keep signing keys on a separate device and manage BCH through companion software.
   logo: ledger.png
   url: https://www.ledger.com
   devices: [hardware]
   known: true
+  checked: "2026-12-02"
+  sources:
+    - https://www.ledger.com/coin/wallet/bitcoin-cash
+
 - name: Satochip
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A smartcard hardware wallet that can be used with Electron Cash to manage BCH.
   logo: satochip.png
   url: https://satochip.io
   devices: [hardware]
-  cashtokens: true
+  # CashTokens support is unresolved; no capability tag until verified.
   notes:
     hardware: with Electron Cash
+  checked: "2026-12-02"
+  sources:
+    - https://satochip.io/setup-use-satochip-with-electron-bitcoin-cash/
+
 - name: Trezor
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: Hardware wallets for managing BCH with Trezor Suite or compatible wallet software.
   logo: trezor.png
   url: https://trezor.io
   devices: [hardware]
   known: true
+  checked: "2026-12-02"
+  sources:
+    - https://trezor.io/coins/wallet/bitcoin-cash
+
 - name: Bitcoin.com Paper Wallets
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: A client-side BCH paper-wallet generator. Key generation, printing and later sweeping require care.
   logo: bitcoin-com-paper.png
   url: https://paperwallet.bitcoin.com/
   devices: [paper]
+  checked: "2026-12-02"
+  sources:
+    - https://paperwallet.bitcoin.com/
+
 - name: Cashaddress.org
-  desc: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+  desc: An open-source, browser-based BCH address and paper-wallet generator that can run offline.
   logo: cashaddress-org.svg
   url: https://cashaddress.org/
   devices: [paper]
+  known: true
+  checked: "2026-12-02"
+  sources:
+    - https://cashaddress.org/

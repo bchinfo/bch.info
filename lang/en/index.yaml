@@ -1,7 +1,6 @@
 title: Better money<br>for the world
 desc: Bitcoin Cash is the money of the future. It’s borderless. It’s secure. It’s electronic cash! Info about Bitcoin Cash (BCH) for users, developers, and businesses.
 get-started: Get started
-get-started-dev: Get started as a developer
 buy-sub: Convert your local currency into BCH
 wallet: Choose a wallet
 whitepaper: Read the whitepaper
@@ -12,17 +11,17 @@ upgrade:
   p2: Node operators and developers who maintain SPV libraries will need to upgrade their software.
   btn: See upgrade notes
 
-overdraft: No overdrafts
-border: No borders
-chargeback: No chargebacks
-frozen: No frozen funds
+permissionless: Permissionless
+programmable: Programmable
+scalable: Scalable
+bitcoin-design: Bitcoin's Design
 
 pools-exch: Pools & Exchanges
 run: Run a full node
 upgrade-node: Upgrade your node
 
 box:
-  intro: Bitcoin Cash carries both Satoshi's original mission of peer-to-peer electronic cash, and Bitcoin's unbroken chain from Genesis.
+  intro: Bitcoin Cash carries both Satoshi's original mission of **peer-to-peer electronic cash**, and Bitcoin's unbroken chain from Genesis.
   kings: We do not tolerate kings nor masters.
   kings-link: History
   transact: We do not pick and choose who can transact.
@@ -31,3 +30,62 @@ box:
   middlemen-link: UTXO Script
   # The closing sentence: the three parts in [ ] become links, the part in * * is in bold.
   closing: "Bitcoin is Cash, it is [easy to use], it is [reliable], it [carries Satoshi's torch], and it is *freedom*."
+
+use-sub: Make a payment or find somewhere to spend BCH
+
+# Homepage brief; factual descriptions reuse the approved Learn pages.
+mission: Mission
+what-is-bch: What is Bitcoin Cash
+heritage:
+  title: Bitcoin Heritage
+  genesis:
+    value: "2009"
+    caption: Shared Bitcoin genesis block
+  operation:
+    value: "2017"
+    caption: BCH network launches
+  exchanges:
+    value: "100+"
+    caption: exchanges trade BCH
+features:
+  title: Built for Electronic Cash
+  bitcoin:
+    title: Bitcoin’s design
+    text: BCH keeps Bitcoin’s UTXO model and its supply limit of 21 million coins.
+  privacy:
+    title: Privacy by choice
+    text: CashFusion makes it harder to trace payments. Researchers are exploring new privacy tools with zero-knowledge proofs.
+  contracts:
+    title: Programmable cash
+    text: Smart contracts can release funds on agreed terms. CashTokens lets those contracts work with tokens and NFTs.
+  payments:
+    title: Fast payments that scale
+    text: Pay in seconds with fees typically under a cent. Block capacity adjusts as network use grows.
+  one-chain:
+    title: One chain for cash and tokens
+    text: A single transaction can move BCH, transfer tokens and enforce the rules of a trade.
+  decentralized:
+    title: A network without a single owner
+    text: Anyone can run a node and independently check that transactions follow the network’s rules.
+timeline:
+  title: Network upgrades
+  headline: Upgraded in the open, once a year.
+  genesis: First block
+  fork: Big block fork
+  tokens: CashTokens
+  adaptive: Adaptive blocks
+  vm: VM limits, BigInts
+  loops: Loops, functions
+  now: Now
+  payment: Faster payments
+  cta: Full Upgrade Timeline
+ecosystem:
+  title: Explore the ecosystem
+  explorers: Block Explorers
+  exchanges: Exchanges
+  wallets: Wallets
+  defi: DeFi & CashTokens
+  apps: Games & Social
+  tools: Tools & Infrastructure
+
+exchange-evidence: View market listings

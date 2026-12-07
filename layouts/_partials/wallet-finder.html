@@ -1,0 +1,70 @@
+{{- $devices := slice "mobile" "desktop" "web" "hardware" "paper" }}
+{{- $wallets := hugo.Data.wallets }}
+<section class="section wallets">
+	{{- /* The filters only work with scripts (assets/js/finder.js): without
+	       scripts they are hidden and the page lists every wallet. */}}
+	<form class="wallets__filters needs-js" id="wallet-filters" data-field="device">
+		{{ partial "filter-search.html" (dict "key" "wallets.search" "list" "wallet-list") }}
+		<p class="muted">{{ partial "t.html" "wallets.filter-help" }}</p>
+		<fieldset>
+			<legend class="label">{{ partial "t.html" "wallets.device" }}</legend>
+			{{- range $devices }}
+				<label class="opt">
+					<input type="checkbox" name="device" value="{{ . }}">
+					{{ partial "device-icon.html" . }}
+					<span class="opt__text"><b>{{ partial "t.html" (printf "wallets.%s.title" .) }}</b><small>{{ partial "t.html" (printf "wallets.%s.sub" .) }}</small></span>
+				</label>
+			{{- end }}
+		</fieldset>
+		<fieldset>
+			{{- /* Only shown once a wallet is marked as well known in data/wallets.yaml. */}}
+			{{- if where $wallets "known" true }}
+				<label class="opt opt--switch">
+					<input type="checkbox" name="known">
+					<span class="opt__text"><b>{{ partial "t.html" "wallets.known" }}</b></span>
+					<span class="switch" aria-hidden="true"></span>
+				</label>
+			{{- end }}
+			<label class="opt opt--switch">
+				<input type="checkbox" name="cashtokens">
+				<span class="opt__text"><b>{{ partial "t.html" "wallets.cashtokens" }}</b></span>
+				<span class="switch" aria-hidden="true"></span>
+			</label>
+		</fieldset>
+		<button class="btn btn--outline btn--small" type="reset">{{ partial "t.html" "wallets.clear" }}</button>
+	</form>
+	<div class="wallets__list" id="wallet-list">
+		<p class="wallets__count label" role="status" aria-live="polite" aria-atomic="true">{{ partial "t.html" "wallets.title" }} <b id="wallet-count">{{ len $wallets }}</b> / {{ len $wallets }}</p>
+		{{- range $i, $w := $wallets }}
+			{{- $wallet := . }}
+			{{- /* The devices on which the wallet supports CashTokens: all of its
+			       devices when "cashtokens" is true, or the ones it lists. */}}
+			{{- $tokens := slice }}
+			{{- if reflect.IsSlice .cashtokens }}{{ $tokens = .cashtokens }}{{ else if .cashtokens }}{{ $tokens = .devices }}{{ end }}
+			<a class="wallet-row" href="{{ .url }}" target="_blank" rel="noopener" data-name="{{ .name }}" data-url="{{ .url }}" data-kinds="{{ delimit .devices " " }}" {{- range $device, $url := .links }} data-url-{{ $device }}="{{ $url }}"{{ end }}{{ with $tokens }} data-cashtokens="{{ delimit . " " }}"{{ end }}{{ if .known }} data-known{{ end }}>
+				{{- $logo := "" }}
+				{{- with .logo }}{{ $logo = printf "img/wallets/%s" . }}{{ end }}
+				{{ partial "finder-logo.html" (dict "src" $logo "name" .name "lazy" (ge $i 8)) }}
+				<span class="wallet-row__text">
+					<span class="wallet-row__name">{{ .name }}</span>
+					{{- with .desc }}
+						<span class="wallet-row__desc">{{ . }}</span>
+					{{- end }}
+				</span>
+				<span class="wallet-row__tags">
+					{{- if $tokens }}<span class="wallet-row__tokens">CashTokens</span>{{ end }}
+					{{- range $devices }}
+						{{- if in $wallet.devices . }}
+							<span class="wallet-row__device" data-tip="{{ partial "t.html" (printf "wallets.%s.title" .) }}">{{ partial "device-icon.html" . }}<span class="visually-hidden">{{ partial "t.html" (printf "wallets.%s.title" .) }}</span>{{ with index ($wallet.notes | default dict) . }}<small>{{ partial "name.html" . }}</small>{{ end }}</span>
+						{{- end }}
+					{{- end }}
+				</span>
+				<span class="wallet-row__go" aria-hidden="true">→</span>
+			</a>
+		{{- end }}
+		<div class="wallets__empty" id="wallet-empty" hidden>
+			<p>{{ partial "t.html" "wallets.none" }}</p>
+			<button class="btn btn--outline btn--small" type="reset" form="wallet-filters">{{ partial "t.html" "wallets.clear" }}</button>
+		</div>
+	</div>
+</section>

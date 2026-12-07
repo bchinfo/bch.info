@@ -1,7 +1,83 @@
-sub: Software libraries and SDKs
+sub: Start building applications and studying Bitcoin Cash.
+title: Developers
+thanks-prefix: With thanks to
+thanks-suffix: and the contributors to the tools linked above.
+resource-notice: Check current documentation, maintenance status and compatibility before using any tool or library. Resources may be outdated or deprecated. Follow secure development practices, review dependencies and test thoroughly before using real funds.
+start-title: Getting Started
+start-text: Start with a simple payment. A BCH transaction spends existing unspent transaction outputs (UTXOs) and creates new ones for the recipient and any change. The difference between the input and output amounts pays the transaction fee.
+start-practice: >-
+  Build a small example: create a receiving address, find a test UTXO, construct and sign a payment, then broadcast it on Chipnet and inspect the result. Keep test keys separate from wallets holding real funds.
+start-tools: Test networks and tools
+start-reference: Transaction reference
+start-cashscript: Start building with CashScript
+evm-title: Coming from Ethereum or another EVM chain?
+evm-concern: Development concern
+evm-bch: BCH / UTXO model
+evm-ethereum: Ethereum / EVM model
+evm-spending: Spending funds
+evm-spending-bch: Select existing outputs and create new ones, including change.
+evm-spending-ethereum: Send transactions from accounts with balances and nonces.
+evm-execution: Contract execution
+evm-execution-bch: Scripts validate whether an output may be spent by the proposed transaction.
+evm-execution-ethereum: Contract execution can update persistent storage and call other contracts.
+evm-state: Application state
+evm-state-bch: Carry state forward in new outputs; covenants can constrain those outputs.
+evm-state-ethereum: Update application state held in contract storage.
+evm-takeaway: On BCH, design the transaction and its inputs and outputs first. Familiar language syntax does not make an EVM contract portable; review its state, authorization and transaction-building assumptions.
+evm-references: Comparison references
+evm-accounts: Ethereum accounts
+evm-transactions: Transactions
+evm-vm: EVM
+libraries-title: Libraries & Documentation
+libraries-text: "Choose tools by the job they do. Wallet SDKs, transaction primitives, debugging environments and blockchain services solve different parts of an application."
+libraries-wallets: "Choose an integration supported by the user's wallet. WalletConnect for BCH requests addresses and signatures; CashConnect uses template actions; WizardConnect supports HD wallet sessions; XO Stack coordinates transactions between participants. Check the network, requested permissions, transaction inputs and outputs, and signing responsibility before asking for approval."
+libraries-more: "More libraries, SDKs and services in Ecosystem"
+contracts-text: "Start with CashScript for BCH dapp development. Define the conditions for spending outputs, then build transactions that satisfy them. Separate spending rules enforced by the script from the application interface. Covenants can constrain the transaction's outputs and carry state forward, but they still need the authorization rules your application requires."
+contracts-more: More contract tools
+contracts-limitations: SolidCash source and limitations
+nodes-title: Node Software
+nodes-text: Full-node implementations validate BCH consensus rules. Hosted node APIs and indexers offer convenient data access with their own trust and availability assumptions. Check current releases and upgrade requirements at each project's official source.
+protocol-title: Protocol & CHIPs
+protocol-text: Use specifications and Cash Improvement Proposals to study protocol rules and proposed upgrades. Distinguish a proposal from an activated rule, and check current node documentation for activation dates and compatibility.
 aio: All in one
 data: Data and utilities
 bc: Network
 smart-contracts: Smart contracts
 tokens: Tokens
 rest: REST APIs
+start-lab: "Practice a transaction"
+start-glossary: "Developer glossary"
+start-essentials: "Learn the essentials"
+libraries-group-libraries: "Libraries"
+libraries-group-middleware: "Middleware and chain data"
+libraries-group-reference: "Debugging and reference"
+libraries-group-wallets: "Wallet connections"
+libraries-infrastructure: "When operating your own infrastructure, keep RPC access private, protect public connections with TLS, monitor node and index synchronization, and check releases against network upgrades."
+libraries-infrastructure-link: "Infrastructure guide"
+libraries-wallets-link: "Wallet connection guide"
+contracts-testing: "Test successful spends and rejected cases, including signatures, timelocks, token handling and state transitions. Check script size and VM resource limits against the rules for your target network."
+contracts-script: "Scripts and covenants"
+contracts-examples: "Contract examples and SDK workflow"
+contracts-vm-limits: "VM limits"
+reference-opcodes: "CashVM opcode reference"
+reference-opcodes-desc: "Opcode behavior, stack effects and VM limits."
+reference-tokens: "CashTokens documentation"
+reference-tokens-desc: "Token primitives, metadata and specifications."
+essential-1-title: "Keys and addresses"
+essential-1-text: "Understand private keys, wallet backups and derivation paths. Check the CashAddr prefix and the actual network your client connects to."
+essential-1-link: "Wallets and addresses"
+essential-2-title: "Wallet sync"
+essential-2-text: "Discover receiving and change addresses, track UTXOs, and reconcile updates after reconnects or chain reorganizations."
+essential-2-link: "Wallet sync"
+essential-3-title: "Transactions and signatures"
+essential-3-text: "Build inputs, outputs, change and fees explicitly. Inspect the data a signature commits to and verify scripts against the funding outputs."
+essential-3-link: "Transactions and CashVM"
+essential-4-title: "CashTokens and metadata"
+essential-4-text: "Preserve token amounts and NFTs when constructing outputs and change. Verify token metadata separately from the on-chain category and amount."
+essential-4-link: "CashTokens and BCMR"
+essential-5-title: "Payment lifecycle"
+essential-5-text: "Broadcasting, mempool acceptance and confirmation are different states. Handle conflicting spends and reorganizations; an unconfirmed payment is not final."
+essential-5-link: "Networking and confirmations"
+essential-6-title: "Privacy"
+essential-6-text: "Public transactions can link addresses and UTXOs. Consider what your wallet server can observe, avoid unnecessary address reuse, and understand the limits of reusable payment codes and CashFusion."
+essential-6-link: "Privacy"

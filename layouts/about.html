@@ -12,8 +12,11 @@
 			</summary>
 			<div class="about__body">
 				{{- with $part.body }}
-					{{- /* Links to pages of this site get the language of the page. */}}
-					<div class="prose">{{ replace . `href="/` (printf `href="%s` ("/" | relLangURL)) | safeHTML }}</div>
+					{{- /* Links to pages of this site get the language of the page; the
+					       whitepaper is one file for every language. */}}
+					{{- $body := replace . `href="/` (printf `href="%s` ("/" | relLangURL)) }}
+					{{- $body = replace $body (printf `href="%s"` ("bitcoin.pdf" | relLangURL)) (printf `href="%s"` ("bitcoin.pdf" | relURL)) }}
+					<div class="prose">{{ $body | safeHTML }}</div>
 				{{- else }}
 					{{- with $part.todo }}
 						<p class="draft-note"><span>{{ partial "t.html" "ui.to-be-written" }}</span>{{ . }}</p>

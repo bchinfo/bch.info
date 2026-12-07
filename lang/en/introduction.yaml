@@ -1,0 +1,104 @@
+title: "What is Bitcoin Cash?"
+sub: "Bitcoin's monetary foundations, developed for everyday payments and programmable money."
+intro: "Bitcoin Cash (BCH) is a peer-to-peer digital currency. You can hold it yourself and send it directly to another person. It combines Bitcoin’s limited supply and proof-of-work design with low-cost payments, growing transaction capacity and applications that run on the same blockchain."
+monetary:
+  title: "Bitcoin's monetary foundations"
+  text: |-
+    Bitcoin Cash and Bitcoin share the same genesis block, the first block mined in 2009. They share the same transaction history up to the network split in August 2017. Today, BCH and BTC have separate networks and market prices.
+
+    ### Supply and issuance
+
+    21 million BCH is the most that can ever be issued.
+
+    Every 210,000 blocks (about four years), the number of new coins miners earn per block halves.
+
+    Each BCH divides into 100 million satoshis, so you can own or spend a small fraction of a coin.
+
+    ### How proof of work secures the chain
+
+    Bitcoin Cash uses Bitcoin’s battle-tested SHA-256 proof-of-work model. Miners gather transactions into a candidate block and repeatedly hash its header, changing a value with each attempt, until the result meets the network’s difficulty target.
+
+    Other nodes can quickly check the proof and verify that the block follows the rules. When valid chains compete, nodes follow the one with the most accumulated work. Rewriting an earlier payment means redoing the work for its block and catching up with the work added since.
+
+    ### How miners are paid
+
+    Miners earn newly issued BCH (the block subsidy) and transaction fees. As the subsidy declines, fees play a larger role in funding mining. Eventually the subsidy ends and miners earn fees alone.
+scaling:
+  title: "Designed to grow with use"
+  text: |-
+    For money to work for everyday purchases, people need room to transact. Bitcoin Cash develops its base blockchain to handle more activity directly, with the aim of keeping payments affordable as use grows.
+
+    ### How block capacity adjusts
+
+    Since 2024, the Adaptive Blocksize Limit Algorithm (ABLA) has used the sizes of previously mined blocks to adjust the permitted block size.
+
+    32 MB is the minimum block size limit. Miners can produce smaller blocks.
+
+    The limit can rise with sustained activity and fall back toward its minimum as demand eases. The rule replaces repeated manual increases and limits how quickly the demands on network infrastructure can grow. Fees and transaction rates can still vary.
+
+programmable:
+  title: "Programmable money on the same chain"
+  text: |-
+    Bitcoin Cash uses Bitcoin’s unspent transaction output (UTXO) model. A transaction spends existing outputs and creates new ones. Each output sets rules for how its funds can be spent.
+
+    Smart contracts can use those rules for escrow, recurring payments or restrictions on where funds can go.
+
+    ### Tokens and applications
+
+    CashTokens adds native fungible tokens and non-fungible tokens (NFTs). They can represent assets, receipts or application state, and BCH contracts can use them. Issuing a token leaves the supply of BCH unchanged.
+
+    CashScript gives developers a higher-level language for writing these contracts. Together, these tools support payment services, token applications and decentralized finance on BCH’s base chain.
+privacy:
+  title: "Privacy when you choose it"
+  text: |-
+    BCH’s blockchain is public. CashFusion is an opt-in tool that combines multiple users’ payments into shared transactions, making it harder to connect coins to their previous owners. You keep control of your funds throughout.
+
+    Privacy depends on the tools you choose and how you use them.
+
+    ### Privacy research
+
+    Zero-knowledge proofs can verify that a transaction follows its rules while keeping the underlying information private. Experimental shielded payments have reached mainnet previews.
+
+    ### Post-quantum security
+
+    Projects such as Quantumroot are exploring vaults designed to withstand quantum attacks. Researchers are also exploring quantum-resistant privacy. Using a zero-knowledge proof does not by itself establish that a system is secure against quantum attacks.
+upgrades:
+  title: "A network that keeps improving"
+  text: |-
+    Bitcoin Cash follows an annual upgrade cycle, normally targeting May 15. Changes are developed openly through Cash Improvement Proposals (CHIPs), with technical review, stakeholder consultation and testing before activation.
+
+    The schedule gives businesses and software teams time to prepare. An upgrade can be skipped if no change is ready.
+
+    ### What changed in recent upgrades?
+
+    2023 — Native tokens.
+
+    2024 — Adaptive block size limits.
+
+    2025 — Improved contract resource limits and high-precision arithmetic.
+
+    2026 — Bounded loops, reusable functions, bitwise operations and Pay to Script.
+
+    These changes expand what applications can do while preserving checks on the resources needed to validate transactions.
+fasterblocks:
+  title: "One-minute blocks in May 2027"
+  text: |-
+    15 May 2027 is the scheduled activation date for the Faster Blocks upgrade, known as FABLOUS.
+
+    The accepted upgrade is designed to reduce the average time between blocks from ten minutes to one minute.
+
+    ### What changes for users?
+
+    Payments that need a confirmation would have a shorter wait on average. Larger transfers would collect confirmations more frequently, and users competing to update the same contract could retry sooner. A payment already accepted at checkout could also reach its first confirmation sooner.
+
+    ### What changes for services?
+
+    Each block would represent less proof of work, so services will review how many confirmations they require. The upgrade preserves BCH’s 21 million supply limit and intended issuance schedule.
+using:
+  title: "Using Bitcoin Cash"
+  text: |-
+    A BCH wallet lets you receive and send payments. With a self-custody wallet, you control the keys needed to spend your funds.
+
+    People use BCH to pay participating merchants, send money to others, receive payment for work and interact with applications. Many native Bitcoin Cash wallets support tokens and smart contracts and can connect to decentralized applications (dApps).
+
+    Start by choosing a wallet and learning how to back it up.

@@ -1,0 +1,40 @@
+{{- /* The surrounding heading and text describe each illustration. */ -}}
+<svg class="feature-art" viewBox="0 0 200 110" aria-hidden="true" focusable="false">
+	{{ if eq . "bitcoin" }}
+		<!-- A spent output branches into two new outputs. -->
+		<path class="wire" d="m61 52 23 13 39-23 20 11 M84 65l44 25 20-12"/>
+		{{ partial "cube.html" (dict "x" 52 "y" 21 "dx" 22 "dy" 12 "h" 21) }}
+		{{ partial "cube.html" (dict "x" 143 "y" 19 "dx" 16 "dy" 9 "h" 15 "class" "cube--green") }}
+		{{ partial "cube.html" (dict "x" 148 "y" 56 "dx" 14 "dy" 8 "h" 13 "class" "cube--green") }}
+	{{ else if eq . "privacy" }}
+		<!-- Separate paths enter a common mixing surface and fan out. -->
+		<g class="wire"><path d="m27 55 24 14 22-13 M41 40l24 14 14-8 M56 25l25 14 13-8 M112 75l15-9 25 14 M127 61l15-9 25 14 M142 47l15-9 24 14"/></g>
+		{{ partial "cube.html" (dict "x" 101 "y" 17 "dx" 41 "dy" 23 "h" 18 "class" "cube--hi") }}
+		<path class="wire" d="m81 42 12 7 24-14 M85 34l21 12 10-6"/>
+	{{ else if eq . "contracts" }}
+		<!-- Code engraved into a contract tile. -->
+		{{ partial "cube.html" (dict "x" 99 "y" 15 "dx" 55 "dy" 31 "h" 13 "class" "cube--hi") }}
+		<g transform="matrix(1,.56,-1,.56,99,20)" class="wire" stroke-width="3">
+			<path d="m15 17-7 7 7 7 M32 17l7 7-7 7 M27 14l-7 20"/>
+		</g>
+	{{ else if eq . "payments" }}
+		<!-- Parallel lanes carry payments across a rising series of blocks. -->
+		<path class="wire" d="m17 76 30-17 M25 81l30-17 M33 86l30-17"/>
+		{{ partial "cube.html" (dict "x" 67 "y" 49 "dx" 20 "dy" 11 "h" 10) }}
+		{{ partial "cube.html" (dict "x" 103 "y" 31 "dx" 20 "dy" 11 "h" 18 "class" "cube--hi") }}
+		{{ partial "cube.html" (dict "x" 139 "y" 10 "dx" 20 "dy" 11 "h" 29 "class" "cube--green") }}
+	{{ else if eq . "one-chain" }}
+		<!-- A coin, token and contract tile share one base layer. -->
+		{{ partial "cube.html" (dict "x" 99 "y" 27 "dx" 63 "dy" 35 "h" 9) }}
+		<ellipse class="mesh" cx="68" cy="57" rx="13" ry="8"/>
+		<ellipse class="wire" cx="68" cy="54" rx="13" ry="8"/>
+		{{ partial "cube.html" (dict "x" 98 "y" 29 "dx" 12 "dy" 7 "h" 12 "class" "cube--green") }}
+		<path class="mesh" d="m122 45 19 11-15 9-19-11z"/><path class="wire" d="m118 53 9 5m-4-8 9 5"/>
+	{{ else if eq . "decentralized" }}
+		<!-- Peers connect across a mesh without a central hub. -->
+		<path class="wire" d="m43 59 42-32 69 21-43 41z M43 59l111-11 M85 27l26 62"/>
+		{{ range slice (slice 85 10) (slice 154 31) (slice 43 42) (slice 111 72) }}
+			{{ partial "cube.html" (dict "x" (index . 0) "y" (index . 1) "dx" 12 "dy" 7 "h" 10 "class" "cube--green") }}
+		{{ end }}
+	{{ end }}
+</svg>

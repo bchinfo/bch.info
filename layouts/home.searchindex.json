@@ -23,7 +23,7 @@
 {{- end }}
 
 {{- range where site.Pages "Kind" "in" (slice "page" "section") }}
-{{- if or (ne .Section "news") (eq .Kind "section") }}
+{{- if and (not .Params.redirectTo) (or (ne .Section "news") (eq .Kind "section")) }}
 {{- $page := . }}
 {{- $title := partial "title.html" . }}
 {{- $url := .RelPermalink }}
@@ -44,16 +44,18 @@
 
 {{- /* The links listed on the page, in groups or as one list. */}}
 {{- with .Params.data }}
-{{- range index hugo.Data . }}
+{{- range where (index hugo.Data .) "review" "ne" "needs-review" }}
 {{- if .items }}
 {{- $group := partial "t.html" .title }}
 {{- $anchor := "" }}
-{{- if eq $page.Layout "groups" }}{{ $anchor = printf "#%s" (index (split .title ".") 1) }}{{ end }}
-{{- range .items }}
-{{- $entries = $entries | append (dict "t" .name "x" $group "s" $title "u" (printf "%s%s" $url $anchor)) }}
+{{- if in (slice "groups" "developers") $page.Layout }}{{ $anchor = printf "#%s" (index (split .title ".") 1) }}{{ end }}
+{{- range where .items "review" "ne" "needs-review" }}
+{{- $entries = $entries | append (dict "t" .name "x" (printf "%s %s" $group (.desc | default "")) "s" $title "u" (printf "%s%s" $url $anchor)) }}
 {{- end }}
-{{- else }}
-{{- $entries = $entries | append (dict "t" .name "s" $title "u" $url) }}
+{{- else if ne .category "resources" }}
+{{- $target := $url }}
+{{- if eq $page.Layout "community" }}{{ $target = printf "%s#%s" $url .category }}{{ end }}
+{{- $entries = $entries | append (dict "t" .name "x" (.desc | default "") "s" $title "u" $target) }}
 {{- end }}
 {{- end }}
 {{- end }}
@@ -70,11 +72,8 @@
 {{- end }}
 
 {{- if eq .Layout "exchanges" }}
-{{- range hugo.Data.exchanges.recommended }}
-{{- $entries = $entries | append (dict "t" .name "s" $title "u" $url) }}
-{{- end }}
-{{- range hugo.Data.exchanges.exchanges }}
-{{- $entries = $entries | append (dict "t" .name "s" $title "u" $url) }}
+{{- range where hugo.Data.exchanges "review" "ne" "needs-review" }}
+{{- $entries = $entries | append (dict "t" .name "x" (.desc | default "") "k" (partial "t.html" (printf "exchanges.%s.title" .type)) "s" $title "u" $url) }}
 {{- end }}
 {{- end }}
 
@@ -122,6 +121,19 @@
 {{- if .url }}
 {{- $entries = $entries | append (dict "t" (partial "t.html" .title) "x" (partial "t.html" .sub) "s" $title "u" $url) }}
 {{- end }}
+{{- end }}
+{{- end }}
+
+{{- if eq .Layout "ecosystem" }}
+{{- range hugo.Data.ecosystem_categories }}
+{{- if ne .id "all" }}
+{{- $entries = $entries | append (dict "t" (partial "name.html" .name) "s" $title "u" (printf "%s#%s" $url .id)) }}
+{{- end }}
+{{- end }}
+{{- range partial "ecosystem-entries.html" . }}
+{{- $anchor := printf "%s-%s" .kind .name | anchorize }}
+{{- with .id }}{{ $anchor = printf "entry-%s" . }}{{ end }}
+{{- $entries = $entries | append (dict "t" .name "x" .desc "k" (printf "%s %s" .kind (delimit .categories " ")) "s" $title "u" (printf "%s#%s" $url $anchor)) }}
 {{- end }}
 {{- end }}
 

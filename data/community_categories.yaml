@@ -1,0 +1,10 @@
+- id: organizations
+  name: Organizations & Initiatives
+- id: social
+  name: Social Channels & Meetups
+- id: media
+  name: Podcasts & Media
+- id: funding
+  name: Funding & Hackathons
+- id: resources
+  name: Community Links

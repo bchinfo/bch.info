@@ -1,0 +1,55 @@
+- id: wallets
+  links: []
+- id: send-receive
+  links:
+    - name: Address converter
+      url: /tools/cashaddr/
+    - name: Block explorers
+      url: /ecosystem/#explorers
+- id: exchanges
+  links: []
+- id: use-bitcoin-cash
+  activities:
+    - id: spend
+      links:
+        - name: Shop for goods with Bitgree
+          url: https://www.bitgree.com/
+        - name: Browse gift cards on PagoConBit
+          url: https://pagoconbit.com/
+        - name: Explore travel bookings on Travala
+          url: https://www.travala.com/
+    - id: debit-cards
+      links:
+        - name: Compare crypto debit cards on Cryptowisser
+          url: https://www.cryptowisser.com/debit-cards/?lang=en
+        - name: See how Coinbase Card works
+          url: https://help.coinbase.com/en/coinbase/trading-and-funding/coinbase-card/use-cb-card
+    - id: merchant-maps
+      links:
+        - name: Paytaca merchant map
+          url: https://map.paytaca.com/
+        - name: Cryptwerk merchant map
+          url: https://cryptwerk.com/coinmap/
+        - name: Map Bitcoin Cash
+          url: https://mapa.bcharg.com/
+        - name: 1KBCH Map
+          url: https://1kbch.com/map
+    - id: spending-directories
+      links:
+        - name: Cryptwerk Bitcoin Cash directory
+          url: https://cryptwerk.com/pay-with/bch/
+        - name: BitPay merchant directory
+          url: https://www.bitpay.com/directory
+  closingKey: use.spending-close
+  links:
+    - name: Community links
+      url: /community/#resources
+    - name: Ecosystem
+      url: /ecosystem/
+- id: tokens-defi
+  projects: [cauldron, cashmint, guanaco-dex, paryonusd]
+  links:
+    - name: Community links
+      url: /community/#resources
+    - name: Ecosystem
+      url: /ecosystem/

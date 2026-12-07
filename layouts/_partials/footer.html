@@ -4,7 +4,7 @@
 		{{- range partial "nav-groups.html" . }}
 			<nav>
 				<h2>{{ partial "name.html" .heading }}</h2>
-				{{- range .items }}
+				{{- range (.footerItems | default .items) }}
 					{{ partial "nav-item.html" (dict "item" . "here" $here) }}
 				{{- end }}
 			</nav>
