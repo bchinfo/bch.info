@@ -1,7 +1,8 @@
-{{- $style := index (dict "past" "" "now" "cube--green" "next" "cube--ghost") . -}}
-<svg viewBox="0 0 120 180" aria-hidden="true" focusable="false">
-	<path class="timeline-join timeline-in" d="M0 112h11"/>
-	<path class="timeline-join timeline-out" d="M109 112h11"/>
-	{{ partial "cube.html" (dict "x" 60 "y" 49 "dx" 50 "dy" 28 "h" 59 "class" $style) }}
-	{{ if ne . "next" }}<path class="timeline-etch" d="m45 59 38 22m-49-16 38 22m-49-16 38 22"/>{{ end }}
+{{- /* A block of the homepage's upgrades chain. The stage is "past", "last" (the
+       latest upgrade) or "now": the last two are drawn larger, with lines on
+       their top face. */ -}}
+{{- $style := index (dict "past" "" "last" "cube--hi" "now" "cube--green") . -}}
+<svg viewBox="0 0 120 123" aria-hidden="true" focusable="false">
+	{{ partial "cube.html" (dict "x" 60 "y" 4 "dx" 50 "dy" 28 "h" 59 "class" $style) }}
+	{{ if ne . "past" }}<path class="timeline-etch" d="m45 14 38 22m-49-16 38 22m-49-16 38 22"/>{{ end }}
 </svg>

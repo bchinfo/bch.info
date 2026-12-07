@@ -93,37 +93,6 @@
 </section>
 
 <div class="hatch" aria-hidden="true"></div>
-<section class="section home-timeline" aria-labelledby="home-timeline-title">
-	<div class="section__head">
-		<div class="section__title">
-			<span class="label">{{ partial "t.html" "index.timeline.title" }}</span>
-			<h2 id="home-timeline-title">{{ partial "t.html" "index.timeline.headline" }}</h2>
-		</div>
-		<a class="jump-link" href="{{ "upgrade-history/" | relLangURL }}">{{ partial "t.html" "index.timeline.cta" }} →</a>
-	</div>
-	<ol class="home-timeline__track" aria-labelledby="home-timeline-title">
-		{{- $milestones := dict "2009-01-03" "genesis" "2017-08-01" "fork" "2018-05-15" "monolith" "2023-05-15" "tokens" "2024-05-15" "adaptive" "2025-05-15" "vm" "2026-05-15" "loops" }}
-		{{- range collections.Reverse (partial "upgrade-entries.html" .) }}
-			{{- $entry := . }}
-			{{- with index $milestones (.date | default "") }}
-				<li><a class="home-timeline__stop" href="{{ printf "upgrade-history/#%s" $entry.anchor | relLangURL }}">
-					{{ partial "timeline-block.html" "past" }}
-					<time datetime="{{ $entry.date }}">{{ substr $entry.date 0 4 }}</time>
-					<span>{{ partial "t.html" (printf "index.timeline.%s" .) }}</span>
-				</a></li>
-			{{- end }}
-		{{- end }}
-		{{- range slice (dict "stage" "now" "url" "use-bitcoin-cash/" "caption" "payment") (dict "stage" "next" "url" "chips/" "caption" "proposals") }}
-			<li><a class="home-timeline__stop home-timeline__stop--{{ .stage }}" href="{{ .url | relLangURL }}">
-				{{ partial "timeline-block.html" .stage }}
-				<strong>{{ partial "t.html" (printf "index.timeline.%s" .stage) }}</strong>
-				<span>{{ partial "t.html" (printf "index.timeline.%s" .caption) }}</span>
-			</a></li>
-		{{- end }}
-	</ol>
-</section>
-
-<div class="hatch" aria-hidden="true"></div>
 <section class="section" id="get-started">
 	<div class="section__head section__head--start">
 		<div class="section__title">
@@ -151,6 +120,41 @@
 			{{- end }}
 		</div>
 	</div>
+</section>
+
+<div class="hatch" aria-hidden="true"></div>
+<section class="section home-timeline" aria-labelledby="home-timeline-title">
+	<div class="section__head">
+		<div class="section__title">
+			<span class="label">{{ partial "t.html" "index.timeline.title" }}</span>
+			<h2 id="home-timeline-title">{{ partial "t.html" "index.timeline.headline" }}</h2>
+		</div>
+		<a class="jump-link" href="{{ "upgrade-history/" | relLangURL }}">{{ partial "t.html" "index.timeline.cta" }} →</a>
+	</div>
+	<ol class="home-timeline__track" aria-labelledby="home-timeline-title">
+		{{- /* The upgrades shown, oldest first, then "Now". */}}
+		{{- $milestones := dict "2009-01-03" "genesis" "2017-08-01" "fork" "2018-05-15" "monolith" "2023-05-15" "tokens" "2024-05-15" "adaptive" "2025-05-15" "vm" "2026-05-15" "loops" }}
+		{{- $stops := slice }}
+		{{- range collections.Reverse (partial "upgrade-entries.html" .) }}
+			{{- if index $milestones (.date | default "") }}
+				{{- $stops = $stops | append (dict "entry" .) }}
+			{{- end }}
+		{{- end }}
+		{{- range $i, $stop := $stops }}
+			{{- $entry := $stop.entry }}
+			{{- $stage := cond (eq (add $i 1) (len $stops)) "last" "past" }}
+			<li><a class="home-timeline__stop home-timeline__stop--{{ $stage }}" href="{{ printf "upgrade-history/#%s" $entry.anchor | relLangURL }}">
+				{{ partial "timeline-block.html" $stage }}
+				<time datetime="{{ $entry.date }}">{{ substr $entry.date 0 4 }}</time>
+				<span>{{ partial "t.html" (printf "index.timeline.%s" (index $milestones $entry.date)) }}</span>
+			</a></li>
+		{{- end }}
+		<li><a class="home-timeline__stop home-timeline__stop--now" href="{{ "use-bitcoin-cash/" | relLangURL }}">
+			{{ partial "timeline-block.html" "now" }}
+			<strong>{{ partial "t.html" "index.timeline.now" }}</strong>
+			<span>{{ partial "t.html" "index.timeline.payment" }}</span>
+		</a></li>
+	</ol>
 </section>
 
 <div class="hatch" aria-hidden="true"></div>

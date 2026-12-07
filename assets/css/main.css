@@ -1138,8 +1138,10 @@ li .ext-icon {
 .home-heritage strong { color: var(--green-text); }
 .home-heritage a { color: inherit; }
 .home-directory a:hover { color: var(--green-text); }
-.home-features .section__head { align-items: center; padding: 28px var(--pad) 12px; }
-.home-features .section__head h2 { font-size: 20px; letter-spacing: -.025em; }
+.home-features .section__head,
+.home-timeline .section__head { align-items: center; padding: 28px var(--pad) 12px; }
+.home-features .section__head h2,
+.home-timeline .section__head h2 { font-size: 20px; letter-spacing: -.025em; }
 .home-features__grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1168,33 +1170,80 @@ li .ext-icon {
   .home-features__grid { grid-template-columns: 1fr; }
 }
 
+/* The upgrades as a chain of blocks: small ones for the earlier upgrades,
+   large ones for the latest upgrade and for "Now", the last two of the list. */
 .home-timeline__track {
+  --art: 112px;
   display: flex;
-  overflow-x: auto;
+  align-items: flex-start;
   list-style: none;
   margin: 0;
-  padding: 0 18px 44px;
-  scroll-padding-inline: 18px;
+  padding: 4px calc(var(--pad) - 24px) 36px;
 }
-.home-timeline__track li { flex: 1 0 100px; min-width: 0; }
+.home-timeline__track li { position: relative; flex: 1 1 0; min-width: 0; }
+.home-timeline__track li:nth-last-child(-n + 2) { flex: 0 0 140px; }
+/* The line that joins the blocks, behind them. */
+.home-timeline__track li::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: calc(var(--art) / 2 - 1px);
+  border-top: 2px solid var(--outline);
+}
+.home-timeline__track li:first-child::before { inset-inline-start: 50%; }
+.home-timeline__track li:last-child::before { inset-inline-end: 50%; }
 .home-timeline__stop {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  height: 100%;
   text-align: center;
   font: 13px/1.45 var(--mono);
   text-decoration: none;
 }
-.home-timeline__stop svg { display: block; width: 100%; height: auto; margin-bottom: 8px; }
-.home-timeline__stop span { font-size: 11px; color: var(--muted); }
+/* Every drawing has the same height, so the blocks stay centred on the line
+   whatever their size. */
+.home-timeline__stop svg { display: block; width: 56px; height: var(--art); margin-bottom: 6px; }
+.home-timeline__stop--last svg,
+.home-timeline__stop--now svg { width: 108px; }
+.home-timeline__stop span { padding-inline: 4px; font-size: 11px; color: var(--muted); overflow-wrap: anywhere; }
 .home-timeline__stop--now strong { color: var(--green-text); }
+.home-timeline__stop .cube polygon,
+.timeline-etch { vector-effect: non-scaling-stroke; }
 .home-timeline__stop:hover .cube polygon { stroke: var(--green-text); }
-.timeline-join { fill: none; stroke: var(--outline); stroke-width: 2; }
-.home-timeline__track li:first-child .timeline-in,
-.home-timeline__track li:last-child .timeline-out { display: none; }
 .timeline-etch { fill: none; stroke: var(--cube-line); }
 .home-timeline__stop--now .timeline-etch { stroke: var(--green-deep); }
+/* On narrow screens the list runs the other way, from "Now" back to the first
+   block: the two large blocks, then the earlier upgrades, each beside its
+   block, three to a row and two on phones. The rows fill from the end of the
+   list, so "flex-end" is the top of a row. */
+@media (max-width: 900px) {
+  .home-timeline__track {
+    --art: 68px;
+    flex-flow: row-reverse wrap-reverse;
+    align-items: flex-end;
+    gap: 16px;
+    padding-inline: var(--pad);
+  }
+  .home-timeline__track li { flex: 1 1 30%; }
+  .home-timeline__track li:nth-last-child(-n + 2) { flex: 1 1 40%; }
+  .home-timeline__track li::before { display: none; }
+  .home-timeline__stop--last svg,
+  .home-timeline__stop--now svg { width: 64px; }
+  .home-timeline__stop--past {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 12px;
+    text-align: start;
+  }
+  .home-timeline__stop--past svg { grid-row: span 2; width: 34px; height: 36px; margin: 0; }
+  .home-timeline__stop--past time { align-self: end; }
+  .home-timeline__stop--past span { align-self: start; padding: 0; }
+}
+@media (max-width: 560px) {
+  .home-timeline__track li { flex-basis: 40%; }
+}
 
 .home-directory { padding-bottom: 28px; }
 .home-directory__links, .home-directory__detail { margin-inline: var(--pad); }

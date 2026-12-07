@@ -81,8 +81,6 @@ timeline:
   loops: Loops, functions
   now: Now
   payment: Your payment
-  next: Next
-  proposals: Upgrade proposals
   cta: Full Upgrade Timeline
 ecosystem:
   title: Explore the ecosystem
