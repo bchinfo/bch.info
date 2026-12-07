@@ -3602,7 +3602,6 @@ a.opt {
 .token-project small { display: block; margin-top: .35rem; line-height: 1.5; }
 .token-project:hover strong, .token-project:focus-visible strong { text-decoration: underline; }
 
-.introduction-article img,
 .comparison-article img {
   display: block;
   width: min(100%, 36rem);

@@ -20,8 +20,6 @@ monetary:
 
     Other nodes can quickly check the proof and verify that the block follows the rules. When valid chains compete, nodes follow the one with the most accumulated work. Rewriting an earlier payment means redoing the work for its block and catching up with the work added since.
 
-    ![A miner tests hashes and a node verifies the winning block.](/img/introduction/proof-of-work.jpg)
-
     ### How miners are paid
 
     Miners earn newly issued BCH (the block subsidy) and transaction fees. As the subsidy declines, fees play a larger role in funding mining. Eventually the subsidy ends and miners earn fees alone.
@@ -38,7 +36,6 @@ scaling:
 
     The limit can rise with sustained activity and fall back toward its minimum as demand eases. The rule replaces repeated manual increases and limits how quickly the demands on network infrastructure can grow. Fees and transaction rates can still vary.
 
-    ![Illustrative notebook chart of mined block sizes and the adjustable limit.](/img/comparison/block-capacity.jpg)
 programmable:
   title: "Programmable money on the same chain"
   text: |-
@@ -49,8 +46,6 @@ programmable:
     ### Tokens and applications
 
     CashTokens adds native fungible tokens and non-fungible tokens (NFTs). They can represent assets, receipts or application state, and BCH contracts can use them. Issuing a token leaves the supply of BCH unchanged.
-
-    ![A trade pays BCH to the seller and delivers a token to the buyer in the same transaction.](/img/comparison/token-trade.jpg)
 
     CashScript gives developers a higher-level language for writing these contracts. Together, these tools support payment services, token applications and decentralized finance on BCH’s base chain.
 privacy:
@@ -73,8 +68,6 @@ upgrades:
     Bitcoin Cash follows an annual upgrade cycle, normally targeting May 15. Changes are developed openly through Cash Improvement Proposals (CHIPs), with technical review, stakeholder consultation and testing before activation.
 
     The schedule gives businesses and software teams time to prepare. An upgrade can be skipped if no change is ready.
-
-    ![Contributors review a Cash Improvement Proposal and its test results.](/img/introduction/upgrade-review.jpg)
 
     ### What changed in recent upgrades?
 
