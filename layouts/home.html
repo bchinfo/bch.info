@@ -92,21 +92,6 @@
 	{{ end }}
 </section>
 
-<section class="section home-features" aria-labelledby="features-title">
-	<div class="section__head">
-		<h2 id="features-title">{{ partial "t.html" "index.features.title" }}</h2>
-	</div>
-	<div class="home-features__grid">
-		{{ range slice "bitcoin" "privacy" "contracts" "payments" "one-chain" "decentralized" }}
-			<article class="home-features__card">
-				{{ partial "home-feature-art.html" . }}
-				<h3>{{ partial "t.html" (printf "index.features.%s.title" .) }}</h3>
-				<p>{{ partial "t.html" (printf "index.features.%s.text" .) }}</p>
-			</article>
-		{{ end }}
-	</div>
-</section>
-
 <div class="hatch" aria-hidden="true"></div>
 <section class="section home-timeline" aria-labelledby="home-timeline-title">
 	<div class="section__head">
@@ -192,5 +177,21 @@
 		<p>{{ partial "t.html" "nodes.sub" }}</p><p>{{ partial "t.html" "nodes.who" }}</p>
 		<a href="{{ "ecosystem/#nodes" | relLangURL }}">{{ partial "t.html" "index.run" }} →</a>
 	</details>
+</section>
+
+<div class="hatch" aria-hidden="true"></div>
+<section class="section home-features" aria-labelledby="features-title">
+	<div class="section__head">
+		<h2 id="features-title">{{ partial "t.html" "index.features.title" }}</h2>
+	</div>
+	<div class="home-features__grid">
+		{{ range slice "bitcoin" "privacy" "contracts" "payments" "one-chain" "decentralized" }}
+			<article class="home-features__card">
+				{{ partial "home-feature-art.html" . }}
+				<h3>{{ partial "t.html" (printf "index.features.%s.title" .) }}</h3>
+				<p>{{ partial "t.html" (printf "index.features.%s.text" .) }}</p>
+			</article>
+		{{ end }}
+	</div>
 </section>
 {{ end }}
