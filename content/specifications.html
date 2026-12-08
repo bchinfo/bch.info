@@ -9,7 +9,7 @@ titleKey: footer.specs
 <p>This document describes a proposed address format to be used on Bitcoin Cash. It is a base32 encoded format using BCH<a href="#references">[1]</a> codes as checksum and that can be used directly in links or QR codes.</p>
 <p>This format reuses the work done for Bech32<a href="#references">[2]</a> and is similar in some aspects, but improves on others.</p>
 <h2 id="specification">
-  <a class="anchor" href="#specification"></a>Specification
+  Specification
 </h2>
 <p>The address is composed of</p>
 <ol>
@@ -170,11 +170,11 @@ titleKey: footer.specs
 
 <p>Further types will be added as new features are added.</p>
 <h4 id="hash">
-  <a class="anchor" href="#hash"></a>Hash
+  Hash
 </h4>
 <p>The hash part really deserves not much explanation as its meaning is dependent on the version field. It is the hash that represents the data, namely a hash of the public key for P2KH and the hash of the reedemScript for P2SH.</p>
 <h4 id="checksum">
-  <a class="anchor" href="#checksum"></a>Checksum
+  Checksum
 </h4>
 <p>The checksum is a 40 bits BCH codes defined over GF(2^5). It ensures the detection of up to 6 errors in the address and 8 in a row. Combined with the length check, this provides very strong guarantee against errors.</p>
 <p>The checksum is computed per the code below:</p>
@@ -223,20 +223,20 @@ Input data (list of integers) for PolyMod function is assembled from these parts
 </ul>
 <p>NB: These addresses do not have valid payload on purpose.</p>
 <h2 id="error-correction">
-  <a class="anchor" href="#error-correction"></a>Error correction
+  Error correction
 </h2>
 <p>BCH codes allows for error correction. However, it is strongly advised that error correction is not done in an automatic manner as it may cause funds to be lost irrecoverably if done incorrectly. It may however be used to hint a user at a possible error.</p>
 <h2 id="uppercaselowercase">
-  <a class="anchor" href="#uppercaselowercase"></a>Uppercase/lowercase
+  Uppercase/lowercase
 </h2>
 <p>Lower case is preferred for cashaddr, but uppercase is accepted. A mixture of lower case and uppercase must be rejected.</p>
 <p>Allowing for uppercase ensures that the address can be encoded efficiently in QR codes using the alphanumeric mode<a href="#references">[3]</a>.</p>
 <h2 id="double-prefix">
-  <a class="anchor" href="#double-prefix"></a>Double prefix
+  Double prefix
 </h2>
 <p>In some contexts, such as payment URLs or QR codes, the addresses are currently prefixed with <code>bitcoincash:</code>. In these contexts, the address must not be double prefixed.</p>
 <h2 id="examples-of-address-translation">
-  <a class="anchor" href="#examples-of-address-translation"></a>Examples of address translation
+  Examples of address translation
 </h2>
 <p>The following addresses are given in the legacy and new format.</p>
 
@@ -278,7 +278,7 @@ Input data (list of integers) for PolyMod function is assembled from these parts
 </div>
 
 <h2 id="larger-test-vectors">
-  <a class="anchor" href="#larger-test-vectors"></a>Larger Test Vectors
+  Larger Test Vectors
 </h2>
 <p>This table defines test vectors for various payloads of sizes 160-512 bits with various prefixes.   These test vectors aren't given in legacy address format because the legacy format is limited to payloads of 160 bits.</p>
 
