@@ -14,7 +14,7 @@
 #            again; "review_note" says why (optional)
 - name: Binance
   desc: A cryptocurrency exchange with BCH spot markets.
-  logo: img/ecosystem/official-binance.ico
+  logo: img/ecosystem/official-binance.png
   url: https://www.binance.com/
   type: centralized
   checked: '2026-12-02'
@@ -86,7 +86,7 @@
 
 - name: bitFlyer
   desc: A Japanese cryptocurrency exchange with BCH markets.
-  logo: img/ecosystem/bitflyer.ico
+  logo: img/ecosystem/bitflyer.png
   url: https://bitflyer.com/
   type: centralized
   checked: '2026-12-02'
@@ -95,7 +95,7 @@
 
 - name: Bitvavo
   desc: A European cryptocurrency exchange with BCH markets.
-  logo: img/ecosystem/official-bitvavo.ico
+  logo: img/ecosystem/official-bitvavo.png
   url: https://bitvavo.com/
   type: centralized
   checked: '2026-12-02'
@@ -104,7 +104,7 @@
 
 - name: Coinone
   desc: A South Korean cryptocurrency exchange with BCH markets.
-  logo: img/ecosystem/coinone.ico
+  logo: img/ecosystem/coinone.png
   url: https://coinone.co.kr/
   type: centralized
   checked: '2026-12-02'
@@ -125,7 +125,7 @@
 
 - name: Gate
   desc: A cryptocurrency exchange with BCH spot markets.
-  logo: img/ecosystem/gate.ico
+  logo: img/ecosystem/gate.png
   url: https://www.gate.com/
   type: centralized
 
@@ -143,7 +143,7 @@
 
 - name: Bitfinex
   desc: A cryptocurrency exchange with BCH spot markets.
-  logo: img/ecosystem/bitfinex.ico
+  logo: img/ecosystem/bitfinex.png
   url: https://www.bitfinex.com/
   type: centralized
 
@@ -200,7 +200,7 @@
 
 - name: CEX.IO
   desc: A cryptocurrency exchange with a BCH/USD spot market.
-  logo: img/ecosystem/cex-io.ico
+  logo: img/ecosystem/cex-io.png
   url: https://cex.io/buy-bitcoin-cash
   type: centralized
 
@@ -218,7 +218,7 @@
 
 - name: Paribu
   desc: A Turkish cryptocurrency exchange with BCH markets in Turkish lira and USDT.
-  logo: img/ecosystem/paribu.ico
+  logo: img/ecosystem/paribu.png
   url: https://www.paribu.com/en/markets/bch_usdt
   type: centralized
 

@@ -7,6 +7,7 @@ asset collector, not a website scraper or a runtime icon proxy.
 import argparse
 import concurrent.futures
 import hashlib
+import io
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -92,6 +93,18 @@ def image_info(body):
     raise ValueError('response is not a recognized image')
 
 
+def shrink(body):
+    """A logo is shown at 28 to 48 pixels: a picture that is not an SVG is saved
+    as a PNG of at most 96 pixels with a reduced palette, like the ones in
+    static/img/wallets. Needs Pillow."""
+    from PIL import Image
+    image = Image.open(io.BytesIO(body)).convert('RGBA')
+    image.thumbnail((96, 96), Image.LANCZOS)
+    out = io.BytesIO()
+    image.quantize(colors=256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).save(out, 'PNG', optimize=True)
+    return out.getvalue(), {'width': image.width, 'height': image.height}
+
+
 def slug(name):
     return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
 
@@ -171,9 +184,13 @@ def collect(entry, saved, snap):
         try:
             body, final, mime = fetch(source)
             ext, info = image_info(body)
+            source_sha256 = hashlib.sha256(body).hexdigest()
+            if ext != '.svg':
+                body, info = shrink(body)
+                ext = '.png'
             dest = DEST / (slug(name) + ext)
             dest.write_bytes(body)
-            return dict(base, path='/img/ecosystem/' + dest.name, method=method, source=source, final_source=final, mime=mime, sha256=hashlib.sha256(body).hexdigest(), bytes=len(body), **info)
+            return dict(base, path='/img/ecosystem/' + dest.name, method=method, source=source, final_source=final, mime=mime, sha256=source_sha256, bytes=len(body), **info)
         except Exception as exc:
             errors.append(f'{source}: {exc}')
     return dict(base, error='no validated logo asset', attempts=errors)
