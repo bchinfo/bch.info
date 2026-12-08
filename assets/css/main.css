@@ -2781,6 +2781,12 @@ a.opt {
   text-decoration: none;
 }
 
+/* The links to other pages, kept together: a group only on a phone. */
+
+.opt-links {
+  display: contents;
+}
+
 .opt:hover {
   background: var(--hover);
   color: var(--fg);
@@ -3092,6 +3098,75 @@ a.opt {
 
   .wallet-row__name {
     font-size: 18px;
+  }
+}
+
+/* On a phone the choices of the first filter are in two even columns, and the
+   links to the other pages are a line of text under them. */
+
+@media (max-width: 640px) {
+  .wallets__filters {
+    gap: 20px;
+  }
+
+  .wallets__filters > .btn {
+    align-self: flex-start;
+  }
+
+  .wallets fieldset:first-of-type {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .wallets legend {
+    grid-column: 1 / -1;
+    margin-bottom: 2px;
+  }
+
+  .wallets fieldset:first-of-type .opt {
+    gap: 6px;
+  }
+
+  .wallets fieldset:first-of-type .device-icon {
+    margin-right: 2px;
+  }
+
+  .wallets fieldset:first-of-type .opt__text b {
+    font-size: 14px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .opt-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+    grid-column: 1 / -1;
+  }
+
+  .wallets fieldset:first-of-type .opt-links .opt {
+    gap: 6px;
+    padding: 10px 0;
+    border: 0;
+    background: none;
+  }
+
+  .wallets fieldset:first-of-type .opt-links .opt__text {
+    flex: none;
+  }
+
+  .wallets fieldset:first-of-type .opt-links b {
+    font-weight: 400;
+    color: var(--muted);
+  }
+
+  .opt-links .opt:hover b {
+    color: var(--fg);
+  }
+
+  .opt-links .opt > span:last-child {
+    color: var(--green-text);
   }
 }
 
