@@ -1,6 +1,0 @@
-{{ define "main" }}
-{{ partial "page-head.html" . }}
-<section class="section padded">
-	<div class="link-list link-list--grid">{{ partial "ext-links.html" (where (index hugo.Data .Params.data) "review" "ne" "needs-review") }}</div>
-</section>
-{{ end }}
