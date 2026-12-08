@@ -31,6 +31,12 @@
   to = "/:lang/tools/"
   status = 301
 
+# The page about one upgrade was replaced by the upgrade history.
+[[redirects]]
+  from = "/:lang/upgrade"
+  to = "/:lang/upgrade-history/"
+  status = 301
+
 # Send visitors to the homepage in their browser's language, or to the English
 # one.
 
