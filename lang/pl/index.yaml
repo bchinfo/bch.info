@@ -2,26 +2,14 @@
 title: Lepsze pieniądze<br>dla świata
 desc: Bitcoin Cash to szybka, tania elektroniczna gotówka bez granic. Daje światu zdrowy pieniądz dzięki skalowalności, globalnej adopcji i nieograniczonym innowacjom opartym na konstrukcji Bitcoina.
 get-started: Pierwsze kroki
-get-started-dev: Pierwsze kroki dla programistów
 buy-sub: Zamień swoją lokalną walutę na BCH
 wallet: Wybierz portfel
 whitepaper: Przeczytaj witepaper
-upgrade:
-  title: Powiadomienie o aktualizacji sieci
-  p1: Sieć Bitcoin Cash będzie aktualizowana 15 listopada 2020 r. Na większość użytkowników nie powinno mieć to wpływu, ale powinni oni postępować zgodnie z instrukcjami dotyczącymi aktualizacji otrzymanymi od swoich dostawców aplikacji lub usług.
-  p2: Operatorzy węzłów i programiści, którzy utrzymują biblioteki SPV, będą musieli zaktualizować swoje oprogramowanie.
-  btn: Zobacz informacje o aktualizacji
 permissionless: Bez pozwoleń
 programmable: Programowalny
 scalable: Skalowalny
 bitcoin-design: Konstrukcja Bitcoina
-overdraft: Bez ujemnego salda
-border: Bez granic
-chargeback: Bez obciążeń zwrotnych
-frozen: Bez zamrażań środków
-pools-exch: Poole i giełdy
 run: Uruchom pełny węzeł
-upgrade-node: Uaktualnij swój węzeł
 box:
   intro: Bitcoin Cash niesie zarówno pierwotną misję Satoshiego, czyli **elektroniczną gotówkę peer-to-peer**, jak i nieprzerwany łańcuch Bitcoina od bloku genezy.
   kings: Nie tolerujemy królów ani panów.
@@ -79,10 +67,5 @@ timeline:
   cta: Pełna oś czasu aktualizacji
 ecosystem:
   title: Poznaj ekosystem
-  explorers: Eksploratory bloków
   exchanges: Giełdy
   wallets: Portfele
-  defi: DeFi i CashTokens
-  apps: Gry i aplikacje społecznościowe
-  tools: Narzędzia i infrastruktura
-exchange-evidence: Zobacz notowania na giełdach

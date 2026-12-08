@@ -1,6 +1,5 @@
 ---
 sub: 开始构建应用，研究 Bitcoin Cash。
-title: 开发者
 thanks-prefix: 感谢
 thanks-suffix: 以及上面所列工具的各位贡献者。
 resource-notice: 使用任何工具或软件库之前，请查看其最新文档、维护状态和兼容性。部分资源可能已经过时或被弃用。在动用真实资金之前，请遵循安全开发规范，审查依赖项，并进行充分测试。
@@ -8,7 +7,6 @@ start-title: 入门
 start-text: 从一笔简单的支付开始。一笔 BCH 交易会花费已有的未花费交易输出（UTXO），并为收款方和找零创建新的输出。输入金额与输出金额之差，用来支付交易手续费。
 start-practice: 动手做一个小例子：创建一个收款地址，找到一个测试用的 UTXO，构造并签名一笔支付，然后在 Chipnet 上广播并查看结果。测试用的密钥要与存有真实资金的钱包分开。
 start-tools: 测试网络与工具
-start-reference: 交易参考
 start-cashscript: 开始用 CashScript 构建
 evm-title: 来自 Ethereum 或其他 EVM 链？
 evm-concern: 开发关注点

@@ -17,11 +17,3 @@ swap:
 p2p:
   title: Giełdy peer-to-peer
   sub: Handluj bezpośrednio z innymi ludźmi
-recommended: Rekomendowane giełdy
-kraken:
-  desc: Kraken działa w Ameryce Północnej i Europie.
-  btn: Odwiedź Kraken
-coinbase:
-  desc: Kup Bitcoin Cash w Ameryce Północnej, Europie, Australii, Singapurze i innych miejscach.
-  btn: Odwiedź Coinbase
-more: Więcej giełd

@@ -1,6 +1,5 @@
 ---
 sub: Comece a criar aplicações e a estudar o Bitcoin Cash.
-title: Desenvolvedores
 thanks-prefix: Com agradecimentos a
 thanks-suffix: e aos colaboradores das ferramentas indicadas acima.
 resource-notice: Verifique a documentação atual, o estado de manutenção e a compatibilidade antes de usar qualquer ferramenta ou biblioteca. Os recursos podem estar desatualizados ou descontinuados. Siga práticas de desenvolvimento seguro, revise as dependências e teste a fundo antes de usar fundos reais.
@@ -8,7 +7,6 @@ start-title: Primeiros passos
 start-text: Comece com um pagamento simples. Uma transação de BCH gasta saídas de transação não gastas (UTXOs) já existentes e cria novas para o destinatário e para o eventual troco. A diferença entre o valor das entradas e o das saídas paga a taxa de transação.
 start-practice: "Monte um exemplo pequeno: crie um endereço de recebimento, encontre um UTXO de teste, construa e assine um pagamento, depois transmita-o na Chipnet e inspecione o resultado. Mantenha as chaves de teste separadas das carteiras que guardam fundos reais."
 start-tools: Redes de teste e ferramentas
-start-reference: Referência de transações
 start-cashscript: Comece a construir com o CashScript
 evm-title: Vem do Ethereum ou de outra cadeia EVM?
 evm-concern: Aspecto do desenvolvimento

@@ -1,8 +1,6 @@
 # Canonical node implementation inventory; hosted APIs belong under infrastructure services.
 ---
-- title: nodes.popular.title
-  sub: nodes.popular.sub
-  items:
+- items:
   - name: Bitcoin Cash Node (BCHN)
     url: https://bitcoincashnode.org
     desc: A full-node implementation for validating and relaying Bitcoin Cash transactions
@@ -12,9 +10,7 @@
     sources:
     - https://bitcoincashnode.org
     kind: Node implementation
-- title: nodes.less.title
-  sub: nodes.less.sub
-  items:
+- items:
   - name: BCHD
     url: https://bchd.cash
     desc: A Go implementation of a BCH full node with developer-facing APIs.

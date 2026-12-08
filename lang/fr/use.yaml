@@ -2,21 +2,11 @@ title: Obtenir et utiliser
 sub: Choisissez un portefeuille, procurez-vous des BCH et servez-vous-en.
 wallets:
   title: Choisir un portefeuille
-  text: Choisissez les plateformes et les fonctionnalités dont vous avez besoin. Conservez une sauvegarde privée de votre phrase de récupération et téléchargez les logiciels depuis leur source officielle. Les étiquettes de fonctionnalités indiquent une prise en charge confirmée ; l'absence d'étiquette n'établit pas qu'une fonctionnalité n'est pas prise en charge.
 send-receive:
   title: Envoyer et recevoir
   text: Trouvez votre adresse de réception BCH, communiquez-la à l'expéditeur et vérifiez le paiement dans votre portefeuille.
 exchanges:
   title: Acheter ou vendre du BCH
-spend:
-  title: Dépenser du Bitcoin Cash
-  text: Trouvez un commerçant, assurez-vous qu'il accepte actuellement le BCH et suivez les instructions de sa facture ou de sa page de paiement. Vérifiez le montant, la conversion de devise et le délai d'expiration du paiement avant d'envoyer. Conservez l'identifiant de votre transaction pour toute demande d'assistance liée au paiement.
-defi:
-  title: Explorer la DeFi
-  text: Les applications BCH utilisent des smart contracts pour des tâches comme l'échange de jetons, l'apport de liquidité et la couverture. Commencez par la documentation de l'application et vérifiez sa disponibilité actuelle. Les bugs de contrat, une faible liquidité, les oracles de prix et la liquidation peuvent entraîner des pertes ; l'auto-garde ne supprime pas ces risques.
-tokens:
-  title: Explorer les jetons
-  text: Les CashTokens sont des actifs numériques natifs de Bitcoin Cash, qui comprennent des jetons fongibles et des NFT. Utilisez un portefeuille compatible et son adresse de réception compatible avec les jetons. Vérifiez l'identifiant de catégorie du jeton et les informations sur l'émetteur ; le nom ou le logo d'un jeton ne prouve ni son identité, ni son adossement, ni sa valeur. Gardez un peu de BCH pour les frais de transaction.
 use-bitcoin-cash:
   title: Dépenser
   text: Trouvez où dépenser vos BCH pour des biens et services du quotidien.

@@ -17,11 +17,3 @@ swap:
 p2p:
   title: ピアツーピア取引所
   sub: 他の人と直接取引
-recommended: 推薦取引所
-kraken:
-  desc: Krakenは北米とヨーロッパで活動しています。
-  btn: Krakenへ
-coinbase:
-  desc: 北米、ヨーロッパ、オーストラリア、シンガポールなどでBitcoin Cashを購入。
-  btn: Coinbaseへ
-more: その他の交換所

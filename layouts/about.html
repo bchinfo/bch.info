@@ -17,10 +17,6 @@
 					{{- $body := replace . `href="/` (printf `href="%s` ("/" | relLangURL)) }}
 					{{- $body = replace $body (printf `href="%s"` ("bitcoin.pdf" | relLangURL)) (printf `href="%s"` ("bitcoin.pdf" | relURL)) }}
 					<div class="prose">{{ $body | safeHTML }}</div>
-				{{- else }}
-					{{- with $part.todo }}
-						<p class="draft-note"><span>{{ partial "t.html" "ui.to-be-written" }}</span>{{ . }}</p>
-					{{- end }}
 				{{- end }}
 				{{- with $part.links }}
 					<p class="about__links">

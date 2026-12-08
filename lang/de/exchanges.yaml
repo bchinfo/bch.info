@@ -17,11 +17,3 @@ swap:
 p2p:
   title: Peer-to-Peer-Tauschbörsen
   sub: Direkt mit anderen Menschen handeln
-recommended: Empfohlene Tauschbörsen
-kraken:
-  desc: Kraken ist in Nordamerika und Europa tätig.
-  btn: Besuche Kraken
-coinbase:
-  desc: Kaufen Sie Bitcoin Cash aus Nordamerika, Europa, Australien, Singapur und mehr.
-  btn: Besuche Coinbase
-more: Weitere Tauschbörsen

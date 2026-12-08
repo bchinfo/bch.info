@@ -4,9 +4,6 @@
   items:
   - name: Mainnet
     url: https://mainnet.cash
-    stacks:
-    - js
-    - api
     desc: "JavaScript/TypeScript SDK for wallet, payment and CashTokens workflows."
     checked: '2026-12-03'
     review: source-checked
@@ -16,8 +13,6 @@
     kind: Developer tool
   - name: bch-js
     url: https://github.com/Permissionless-Software-Foundation/bch-js
-    stacks:
-    - js
     desc: JavaScript library for working with the Bitcoin Cash blockchain.
     checked: '2026-12-02'
     review: source-checked
@@ -26,8 +21,6 @@
     kind: Developer tool
   - name: bitcore
     url: https://github.com/bitpay/bitcore/tree/master/packages/bitcore-lib-cash
-    stacks:
-    - js
     desc: JavaScript library for BCH transactions, keys and related primitives.
     checked: '2026-12-02'
     review: source-checked
@@ -36,8 +29,6 @@
     kind: Developer tool
   - name: BitCash
     url: https://pybitcash.github.io/bitcash
-    stacks:
-    - python
     desc: Python library for BCH keys, transactions and CashTokens.
     checked: '2026-12-02'
     review: source-checked
@@ -46,8 +37,6 @@
     kind: Developer tool
   - name: python-bitcoincash
     url: https://github.com/dagurval/python-bitcoincash
-    stacks:
-    - python
     desc: Python tools for the Bitcoin Cash protocol.
     checked: '2026-12-02'
     review: source-checked
@@ -56,8 +45,6 @@
     kind: Developer tool
   - name: bitcoin-kit-android
     url: https://github.com/horizontalsystems/bitcoin-kit-android
-    stacks:
-    - kotlin
     desc: Kotlin library with BCH SPV-wallet functionality for Android.
     checked: '2026-12-02'
     review: source-checked
@@ -66,8 +53,6 @@
     kind: Developer tool
   - name: bitbox-flutter
     url: https://github.com/tomas-forgac/bitbox-flutter
-    stacks:
-    - dart
     desc: Dart SDK for building BCH applications with Flutter.
     checked: '2026-12-02'
     review: source-checked
@@ -78,9 +63,6 @@
   items:
   - name: libauth
     url: https://libauth.org/
-    stacks:
-    - js
-    - ts
     desc: "Work directly with transactions, Script and the VM: construct and verify transactions, inspect bytecode and debug execution."
     checked: '2026-12-03'
     review: source-checked
@@ -97,8 +79,6 @@
     kind: Developer documentation
   - name: bchaddrjs
     url: https://github.com/ealmansi/bchaddrjs
-    stacks:
-    - js
     desc: JavaScript library for translating Bitcoin Cash address formats.
     checked: '2026-12-02'
     review: source-checked
@@ -108,8 +88,6 @@
     kind: Developer tool
   - name: bchutil
     url: https://github.com/gcash/bchutil
-    stacks:
-    - go
     desc: Go convenience functions and types for Bitcoin Cash applications.
     checked: '2026-12-02'
     review: source-checked
@@ -118,8 +96,6 @@
     kind: Developer tool
   - name: bitcoin-cash
     url: https://github.com/be-cash/bitcoin-cash
-    stacks:
-    - rust
     desc: Rust library for creating and parsing Bitcoin Cash transactions.
     checked: '2026-12-02'
     review: source-checked
@@ -128,8 +104,6 @@
     kind: Developer tool
   - name: haskoin-core
     url: https://github.com/jprupp/haskoin-core
-    stacks:
-    - haskell
     desc: Haskell library for Bitcoin and Bitcoin Cash applications.
     checked: '2026-12-02'
     review: source-checked
@@ -138,8 +112,6 @@
     kind: Developer tool
   - name: rbch
     url: https://cran.r-project.org/package=rbch
-    stacks:
-    - r
     desc: R interface for querying and analysing BCH node data through RPC.
     checked: '2026-12-02'
     review: source-checked
@@ -168,8 +140,6 @@
   items:
   - name: Fullstack.cash
     url: https://fullstack.cash
-    stacks:
-    - api
     desc: BCH blockchain API services and supporting software.
     checked: '2026-12-02'
     review: source-checked
@@ -178,8 +148,6 @@
     kind: Data API service
   - name: Fountainhead.cash
     url: https://fountainhead.cash/
-    stacks:
-    - api
     desc: Blockchain infrastructure services and open-source tools; check the network
       of each service.
     checked: '2026-12-02'
@@ -189,8 +157,6 @@
     kind: Data API service
   - name: rest.Bitcoin.com clone
     url: https://rest1.biggestfan.net
-    stacks:
-    - api
     desc: Third-party BCH RPC-over-HTTP service and API reference.
     checked: '2026-12-02'
     review: source-checked
@@ -199,8 +165,6 @@
     kind: Data API service
   - name: GetBlock
     url: https://getblock.io/nodes/bch/
-    stacks:
-    - api
     desc: Hosted BCH node API service, distinct from a full-node implementation.
     checked: '2026-12-02'
     review: source-checked
@@ -209,8 +173,6 @@
     kind: Node service
   - name: Coinremitter
     url: https://api.coinremitter.com/docs/v1/BCH
-    stacks:
-    - api
     desc: BCH payment processing API for merchant applications.
     checked: '2026-12-02'
     review: source-checked
@@ -219,8 +181,6 @@
     kind: Data API service
   - name: Tokenview
     url: https://services.tokenview.io/en/product/api/bch
-    stacks:
-    - api
     desc: Hosted BCH data API for application developers.
     checked: '2026-12-02'
     review: source-checked
@@ -231,9 +191,6 @@
   items:
   - name: electrum-cash
     url: https://gitlab.com/GeneralProtocols/electrum-cash/library
-    stacks:
-    - js
-    - ts
     desc: "JavaScript/TypeScript client for Electrum protocol servers and subscriptions."
     checked: '2026-12-03'
     review: source-checked
@@ -244,9 +201,6 @@
     kind: Developer tool
   - name: Chaingraph
     url: https://github.com/bitauth/chaingraph
-    stacks:
-    - js
-    - ts
     desc: "Blockchain indexer and GraphQL API for querying BCH data."
     checked: '2026-12-03'
     review: source-checked
@@ -256,8 +210,6 @@
     kind: Developer tool
   - name: fulcrum (C++ electrumx)
     url: https://github.com/cculianu/Fulcrum
-    stacks:
-    - api
     desc: "Full-node-backed wallet server providing indexed history, UTXO queries and subscriptions through the Electrum protocol."
     checked: '2026-12-03'
     review: source-checked
@@ -267,8 +219,6 @@
     kind: Developer tool
   - name: dnsseeder
     url: https://github.com/gcash/dnsseeder
-    stacks:
-    - go
     desc: BCH network crawler and DNS-seeder software written in Go.
     checked: '2026-12-02'
     review: source-checked
@@ -279,9 +229,6 @@
   items:
   - name: cashscript
     url: https://cashscript.org/
-    stacks:
-    - js
-    - ts
     desc: Our recommended starting point for BCH dapps and smart contracts, with a contract language, TypeScript SDK and debugging tools.
     checked: '2026-12-03'
     review: source-checked
@@ -291,9 +238,6 @@
     kind: Developer tool
   - name: SolidCash
     url: https://solidcash.org/
-    stacks:
-    - js
-    - ts
     desc: "For developers bringing Solidity/EVM experience to BCH: Solidity-inspired syntax, the solidc compiler and a TypeScript SDK. Contracts run on BCH's UTXO/Script model; familiar syntax does not make existing EVM contracts directly portable. Experimental; review its documented security and network limitations before use."
     checked: '2026-12-03'
     review: source-checked
@@ -303,8 +247,6 @@
     kind: Developer tool
   - name: CashScript-Py
     url: https://gitlab.com/cashscript-py/cashscript-py
-    stacks:
-    - python
     desc: Python SDK for developing and interacting with BCH smart contracts.
     checked: '2026-12-02'
     review: source-checked
@@ -313,9 +255,6 @@
     kind: Developer tool
   - name: spedn
     url: https://spedn.pl
-    stacks:
-    - js
-    - cli
     desc: A programming language that compiles contracts to Script.
     checked: '2026-12-02'
     review: source-checked
@@ -324,8 +263,6 @@
     kind: Developer tool
   - name: AlbaDsl
     url: https://github.com/albaDsl/alba-dsl
-    stacks:
-    - haskell
     desc: Experimental Haskell tools for BCH contract development and testing.
     checked: '2026-12-02'
     review: source-checked
@@ -334,8 +271,6 @@
     kind: Developer tool
   - name: meep
     url: https://github.com/gcash/meep
-    stacks:
-    - cli
     desc: Command-line BCH Script debugger.
     checked: '2026-12-02'
     review: source-checked
@@ -355,9 +290,6 @@
   items:
   - name: airdrop-tool
     url: https://github.com/mr-zwets/airdrop-tool
-    stacks:
-    - js
-    - ts
     desc: Tooling for distributing CashTokens.
     checked: '2026-12-02'
     review: source-checked
@@ -366,9 +298,6 @@
     kind: Developer tool
   - name: AuthUpdate
     url: https://github.com/mr-zwets/AuthUpdate
-    stacks:
-    - js
-    - ts
     desc: TypeScript program for updating BCMR token metadata on chain.
     checked: '2026-12-02'
     review: source-checked
@@ -377,9 +306,6 @@
     kind: Developer tool
   - name: CashTokens Studio
     url: https://github.com/paytaca/cashtokens-studio
-    stacks:
-    - js
-    - ts
     desc: Open-source tools for creating and managing CashTokens.
     checked: '2026-12-02'
     review: source-checked

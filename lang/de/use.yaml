@@ -2,21 +2,11 @@ title: Holen & Nutzen
 sub: Wähle eine Wallet, hol dir etwas BCH und setz es ein.
 wallets:
   title: Wallet wählen
-  text: Wähle die Plattformen und Funktionen, die du brauchst. Bewahre eine private Sicherung deiner Wiederherstellungsphrase auf und lade Software von ihrer offiziellen Quelle herunter. Funktions-Tags zeigen bestätigte Unterstützung; ein fehlendes Tag belegt nicht, dass eine Funktion nicht unterstützt wird.
 send-receive:
   title: Senden & Empfangen
   text: Finde deine BCH-Empfangsadresse, gib sie dem Absender und prüfe die Zahlung in deiner Wallet.
 exchanges:
   title: BCH kaufen oder verkaufen
-spend:
-  title: Bitcoin Cash ausgeben
-  text: Finde einen Händler, vergewissere dich, dass er derzeit BCH akzeptiert, und folge den Anweisungen auf der Rechnung oder an der Kasse. Prüfe vor dem Senden den Betrag, die Währungsumrechnung und den Ablauf der Zahlungsfrist. Bewahre deine Transaktions-ID für Rückfragen zur Zahlung auf.
-defi:
-  title: DeFi erkunden
-  text: BCH-Anwendungen nutzen Smart Contracts für Aufgaben wie Token-Handel, Bereitstellung von Liquidität und Hedging. Beginne mit der Dokumentation der Anwendung und prüfe, ob sie derzeit verfügbar ist. Contract-Fehler, geringe Liquidität, Preis-Orakel und Liquidationen können zu Verlusten führen; Selbstverwahrung beseitigt diese Risiken nicht.
-tokens:
-  title: Token erkunden
-  text: CashTokens sind native digitale Assets auf Bitcoin Cash, darunter fungible Token und NFTs. Nutze eine kompatible Wallet und ihre Token-fähige Empfangsadresse. Prüfe die Kategorie-ID des Tokens und die Angaben zum Herausgeber; Name oder Logo eines Tokens beweisen weder seine Identität noch seine Deckung oder seinen Wert. Behalte etwas BCH für Transaktionsgebühren.
 use-bitcoin-cash:
   title: Ausgeben
   text: Finde Orte, an denen du dein BCH für alltägliche Waren und Dienstleistungen ausgeben kannst.

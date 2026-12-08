@@ -1,6 +1,5 @@
 # The sections of the "About Bitcoin Cash" page, in order. The homepage box links
-# to them by "id". Until a section has a "body" (HTML), the page shows its "todo"
-# note, which says what the section should cover. "links" are shown under it.
+# to them by "id". Each has a "body" (HTML); "links" are shown under it.
 # A link in a body to a page of this site starts with "/" and has no language
 # in it: layouts/about.html adds the language (but leaves /bitcoin.pdf as it is).
 - id: history

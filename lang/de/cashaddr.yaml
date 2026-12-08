@@ -2,7 +2,6 @@
 title: CashAddress - Konvertierungswerkzeug für das Legacy-Adressenformat
 sub: Adressenkonvertierungswerkzeug
 convert: Konvertieren
-not-valid: Dies ist keine gültige Adresse
 paste: Adresse einfügen
 is-not-valid: ist keine gültige Adresse
 copied: Kopiert

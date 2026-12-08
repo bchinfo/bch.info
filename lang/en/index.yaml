@@ -5,20 +5,12 @@ buy-sub: Convert your local currency into BCH
 wallet: Choose a wallet
 whitepaper: Read the whitepaper
 
-upgrade:
-  title: Network upgrade notice
-  p1: The Bitcoin Cash network is upgrading November 15, 2020. Most users should not be affected, but should follow any update instructions from their app or service providers.
-  p2: Node operators and developers who maintain SPV libraries will need to upgrade their software.
-  btn: See upgrade notes
-
 permissionless: Permissionless
 programmable: Programmable
 scalable: Scalable
 bitcoin-design: Bitcoin's Design
 
-pools-exch: Pools & Exchanges
 run: Run a full node
-upgrade-node: Upgrade your node
 
 box:
   intro: Bitcoin Cash carries both Satoshi's original mission of **peer-to-peer electronic cash**, and Bitcoin's unbroken chain from Genesis.
@@ -81,11 +73,6 @@ timeline:
   cta: Full Upgrade Timeline
 ecosystem:
   title: Explore the ecosystem
-  explorers: Block Explorers
   exchanges: Exchanges
   wallets: Wallets
-  defi: DeFi & CashTokens
-  apps: Games & Social
-  tools: Tools & Infrastructure
 
-exchange-evidence: View market listings

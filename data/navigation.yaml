@@ -1,9 +1,6 @@
 # The site navigation, shown as menus in the header and as columns in the footer.
 # The names are written in English; their translations are in lang/<language>/names.yaml.
-# An item without a "url" is a page we don't have yet: it is shown greyed out.
-# Those items are commented out for now, so the menus only show pages that exist.
 # "static: true" marks a file that is not under a language prefix.
-# A group with a single item is shown as one link in the header, without a menu.
 # The homepage (data/home_start.yaml) finds the "use", "ecosystem",
 # "developers" and "community" groups by their "id".
 - heading: Get & Use

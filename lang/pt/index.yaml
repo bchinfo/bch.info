@@ -2,26 +2,14 @@
 title: A melhor moeda<br>do mundo
 desc: O Bitcoin Cash é dinheiro eletrônico rápido, acessível e sem fronteiras. Leva moeda sólida ao mundo por meio da escalabilidade, da adoção global e da inovação sem limites sobre o design do Bitcoin.
 get-started: Começar
-get-started-dev: Comece como desenvolvedor
 buy-sub: Converta sua moeda local em BCH
 wallet: Escolha uma carteira
 whitepaper: Leia o whitepaper
-upgrade:
-  title: Aviso de atualização da rede
-  p1: A rede Bitcoin Cash realizará sua atualização programada em 15 de novembro de 2020. A maioria dos usuários não deveriam ser afetados, mas recomendamos seguir as instruções de atualização de seus correspondentes aplicativos ou provedores de serviço.
-  p2: Operadores de nodos e desenvolvedores que mantêm bibliotecas SPV precisarão atualizar seu software.
-  btn: Veja as notas de atualização
 permissionless: Sem permissão
 programmable: Programável
 scalable: Escalável
 bitcoin-design: O design do Bitcoin
-overdraft: Sem descobertos
-border: Sem fronteiras
-chargeback: Sem estornos
-frozen: Sem fundos congelados
-pools-exch: Pools e Corretoras
 run: Corra um nodo completo
-upgrade-node: Atualize seu nodo
 box:
   intro: O Bitcoin Cash carrega tanto a missão original de Satoshi, o **dinheiro eletrônico ponto a ponto**, quanto a cadeia ininterrupta do Bitcoin desde o Gênesis.
   kings: Não toleramos reis nem senhores.
@@ -79,10 +67,5 @@ timeline:
   cta: Linha do tempo completa das atualizações
 ecosystem:
   title: Explore o ecossistema
-  explorers: Exploradores de blocos
   exchanges: Corretoras
   wallets: Carteiras
-  defi: DeFi e CashTokens
-  apps: Jogos e social
-  tools: Ferramentas e infraestrutura
-exchange-evidence: Ver listagens de mercado

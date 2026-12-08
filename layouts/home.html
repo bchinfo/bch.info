@@ -43,11 +43,7 @@
 	<div class="box__rows">
 		{{- range $box.rows }}
 			{{- $label := partial "t.html" (printf "index.box.%s-link" .key) }}
-			{{- if .url }}
-				<a class="box__row" href="{{ .url | relLangURL }}"><span class="box__text">{{ partial "t.html" (printf "index.box.%s" .key) }}</span><span class="box__go">{{ $label }} <span aria-hidden="true">→</span></span></a>
-			{{- else }}
-				<div class="box__row box__row--soon"><span class="box__text">{{ partial "t.html" (printf "index.box.%s" .key) }}</span><span class="box__go" title="{{ partial "t.html" "ui.coming-soon" }}">{{ $label }} <span aria-hidden="true">→</span></span></div>
-			{{- end }}
+			<a class="box__row" href="{{ .url | relLangURL }}"><span class="box__text">{{ partial "t.html" (printf "index.box.%s" .key) }}</span><span class="box__go">{{ $label }} <span aria-hidden="true">→</span></span></a>
 		{{- end }}
 	</div>
 	{{- /* The closing sentence: its three parts in [ ] become the links, in this

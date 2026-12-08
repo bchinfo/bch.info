@@ -2,26 +2,14 @@
 title: Meilleure monnaie<br>au monde
 desc: Bitcoin Cash est de l'argent électronique rapide, abordable et sans frontières. Il apporte une monnaie saine au monde grâce à l'évolutivité, à l'adoption mondiale et à une innovation sans limites fondée sur la conception de Bitcoin.
 get-started: Démarrer
-get-started-dev: Démarrer en tant que développeur
 buy-sub: Convertissez votre monnaie locale en BCH
 wallet: Choisir un portefeuille
 whitepaper: Lire le whitepaper
-upgrade:
-  title: Notification de mise à jour du réseau
-  p1: Le réseau Bitcoin Cash est mis à jour le 15 novembre 2020. La plupart des utilisateurs ne devraient pas être affectés, mais devraient mettre à jour leurs applications ou de leurs fournisseurs de services.
-  p2: Les opérateurs de nœuds et les développeurs qui maintiennent des bibliothèques SPV devront mettre à jour leur logiciel.
-  btn: Voir les notes de mise à jour
 permissionless: Sans permission
 programmable: Programmable
 scalable: Évolutif
 bitcoin-design: La conception de Bitcoin
-overdraft: Pas de découvert
-border: Pas de frontières
-chargeback: Pas d'annulations
-frozen: Pas de fonds bloqués
-pools-exch: Pools & Échanges
 run: Installer un full node
-upgrade-node: Mettre à jour votre nœud
 box:
   intro: Bitcoin Cash porte à la fois la mission originelle de Satoshi, l'**argent électronique pair-à-pair**, et la chaîne ininterrompue de Bitcoin depuis le bloc de genèse.
   kings: Nous ne tolérons ni rois ni maîtres.
@@ -79,10 +67,5 @@ timeline:
   cta: Chronologie complète des mises à jour
 ecosystem:
   title: Explorer l'écosystème
-  explorers: Explorateurs de blocs
   exchanges: Échanges
   wallets: Portefeuilles
-  defi: DeFi et CashTokens
-  apps: Jeux et social
-  tools: Outils et infrastructure
-exchange-evidence: Voir la liste des marchés

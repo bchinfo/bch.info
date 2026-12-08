@@ -1,17 +1,7 @@
 ---
-individuals: Particuliers
-wallets: Portefeuilles
-exchanges: Échanges
 explorers: Explorateurs
 developers: Développeurs
-nodes: Nœuds
-libraries: Outils de développement
-resources: Ressources
 community: Liens communautaires
-media: Kit de presse
-github: Repo GitHub
-tools: Conversion cashAddr
 tools-tools: Outils
 specs: Spécifications
 third-party-note: bch.info n'exploite aucun de ces services. Nous examinons chacun d'eux avant de le référencer, mais ne pouvons pas garantir sa sécurité.
-third-party-note-projects: bch.info n'exploite ni ne maintient aucun de ces projets. Nous examinons chacun d'eux avant de le référencer, mais ne pouvons pas garantir sa sécurité.

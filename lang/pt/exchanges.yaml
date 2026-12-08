@@ -17,11 +17,3 @@ swap:
 p2p:
   title: Corretoras ponto a ponto
   sub: Negocie diretamente com outras pessoas
-recommended: Corretoras recomendadas
-kraken:
-  desc: A Kraken opera na América do Norte e Europa.
-  btn: Visite Kraken
-coinbase:
-  desc: Compre Bitcoin Cash desde América do Norte, Europa, Austrália e outros.
-  btn: Visite Coinbase
-more: Mais corretoras

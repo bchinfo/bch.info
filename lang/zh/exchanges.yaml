@@ -17,11 +17,3 @@ swap:
 p2p:
   title: 点对点交易所
   sub: 直接与他人交易
-recommended: 交易所推荐
-kraken:
-  desc: Kraken在北美与欧洲营运。
-  btn: 访问 Kraken
-coinbase:
-  desc: 从北美，欧洲，澳大利亚和新加坡等地购入BitcoinCash
-  btn: 访问 Coinbase
-more: 更多交易所

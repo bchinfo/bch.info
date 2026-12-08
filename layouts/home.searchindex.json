@@ -27,7 +27,7 @@
 {{- $page := . }}
 {{- $title := partial "title.html" . }}
 {{- $url := .RelPermalink }}
-{{- $sub := .Params.sub | default "" }}
+{{- $sub := "" }}
 {{- with .Params.subKey }}{{ $sub = partial "t.html" . | plainify }}{{ end }}
 {{- if not $sub }}{{ $sub = .Plain | truncate 300 }}{{ end }}
 {{- /* Hidden words: the page's names in the navigation, and the texts its

@@ -2,21 +2,11 @@ title: Get & Use
 sub: Choose a wallet, get some BCH, and put it to use.
 wallets:
   title: Choose a Wallet
-  text: Choose the platforms and features you need. Keep a private backup of your recovery phrase and download software from its official source. Capability tags show confirmed support; an absent tag does not establish that a feature is unsupported.
 send-receive:
   title: Send & Receive
   text: Find your BCH receiving address, share it with the sender and check the payment in your wallet.
 exchanges:
   title: Buy or Sell BCH
-spend:
-  title: Spend Bitcoin Cash
-  text: Find a merchant, confirm that it currently accepts BCH, and follow its invoice or checkout instructions. Check the amount, currency conversion and payment expiry before sending. Keep your transaction ID for payment support.
-defi:
-  title: Explore DeFi
-  text: BCH applications use smart contracts for tasks such as token trading, liquidity provision and hedging. Start with the application's documentation and check its current availability. Contract bugs, thin liquidity, price oracles and liquidation can cause losses; self-custody does not remove these risks.
-tokens:
-  title: Explore Tokens
-  text: CashTokens are native digital assets on Bitcoin Cash, including fungible tokens and NFTs. Use a compatible wallet and its token-aware receiving address. Check the token category ID and issuer information; a token's name or logo does not prove its identity, backing or value. Keep some BCH for transaction fees.
 use-bitcoin-cash:
   title: Spend
   text: Find places to spend your BCH on everyday goods and services.

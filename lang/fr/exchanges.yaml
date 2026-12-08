@@ -17,11 +17,3 @@ swap:
 p2p:
   title: Échanges pair-à-pair
   sub: Négociez directement avec d'autres personnes
-recommended: Échanges recommandés
-kraken:
-  desc: Kraken opère en Amérique du Nord et en Europe.
-  btn: Visiter Kraken
-coinbase:
-  desc: Achetez Bitcoin Cash en Amérique du Nord, en Europe, en Australie, à Singapour et autres.
-  btn: Visiter Coinbase
-more: Plus d'échanges

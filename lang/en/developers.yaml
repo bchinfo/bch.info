@@ -1,5 +1,4 @@
 sub: Start building applications and studying Bitcoin Cash.
-title: Developers
 thanks-prefix: With thanks to
 thanks-suffix: and the contributors to the tools linked above.
 resource-notice: Check current documentation, maintenance status and compatibility before using any tool or library. Resources may be outdated or deprecated. Follow secure development practices, review dependencies and test thoroughly before using real funds.
@@ -8,7 +7,6 @@ start-text: Start with a simple payment. A BCH transaction spends existing unspe
 start-practice: >-
   Build a small example: create a receiving address, find a test UTXO, construct and sign a payment, then broadcast it on Chipnet and inspect the result. Keep test keys separate from wallets holding real funds.
 start-tools: Test networks and tools
-start-reference: Transaction reference
 start-cashscript: Start building with CashScript
 evm-title: Coming from Ethereum or another EVM chain?
 evm-concern: Development concern

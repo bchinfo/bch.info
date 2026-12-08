@@ -1,6 +1,6 @@
 {{- /* Returns a string from the existing translations in lang/, for the
        current language, falling back to English. The key is "<file>.<key>",
-       for example "index.get-started" or "nodes.recommended.title". */ -}}
+       for example "index.get-started" or "wallets.mobile.title". */ -}}
 {{- $parts := split . "." -}}
 {{- $out := "" -}}
 {{- range slice site.Language.Lang "en" -}}

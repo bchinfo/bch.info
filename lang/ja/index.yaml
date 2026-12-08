@@ -2,26 +2,14 @@
 title: 世界のための<br>より良いお金
 desc: ビットコインキャッシュは、速く、手頃で、ボーダーレスな電子キャッシュです。スケーラビリティ、世界的な普及、そしてBitcoinの設計に基づく制限のないイノベーションを通じて、健全な貨幣を世界に届けます。
 get-started: はじめよう
-get-started-dev: 開発者としてはじめよう
 buy-sub: 自国の通貨をBCHに交換
 wallet: ウォレットを選択
 whitepaper: ホワイトペーパーを読む
-upgrade:
-  title: ネットワークアップグレードに関するお知らせ
-  p1: ビットコインキャッシュネットワークは2020年11月15日にアップグレードを控えています。これは殆どのユーザーには影響はありませんが、ご利用中のアプリやサービスから指示があればそちらに従ってください。
-  p2: ノードの運営者とSPVライブラリ利用している開発者はソフトウェアのアップグレードが必要です。
-  btn: アップグレードに関して
 permissionless: パーミッションレス
 programmable: プログラマブル
 scalable: スケーラブル
 bitcoin-design: Bitcoinの設計
-overdraft: オーバードラフト無し
-border: ボーダー無し
-chargeback: チャージバック無し
-frozen: 資金凍結無し
-pools-exch: プール及び交換所
 run: フルノードをたてる
-upgrade-node: ノードをアップグレードしましょう
 box:
   intro: Bitcoin Cashは、**ピアツーピアの電子キャッシュ**というSatoshiの本来の使命と、ジェネシスから途切れることなく続くBitcoinのチェーンの両方を受け継いでいます。
   kings: 私たちは王も主人も容認しません。
@@ -79,10 +67,5 @@ timeline:
   cta: アップグレードの全年表
 ecosystem:
   title: エコシステムを見る
-  explorers: ブロックエクスプローラー
   exchanges: 取引所
   wallets: ウォレット
-  defi: DeFiとCashTokens
-  apps: ゲームとソーシャル
-  tools: ツールとインフラ
-exchange-evidence: 取扱市場の一覧を見る

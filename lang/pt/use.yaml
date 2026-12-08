@@ -2,21 +2,11 @@ title: Obter e usar
 sub: Escolha uma carteira, obtenha alguns BCH e coloque-os em uso.
 wallets:
   title: Escolha uma carteira
-  text: Escolha as plataformas e os recursos de que você precisa. Mantenha um backup privado da sua frase de recuperação e baixe o software da fonte oficial. As tags de recursos mostram suporte confirmado; a ausência de uma tag não quer dizer que o recurso não seja compatível.
 send-receive:
   title: Enviar e receber
   text: Encontre o seu endereço de recebimento de BCH, compartilhe-o com quem vai enviar e confira o pagamento na sua carteira.
 exchanges:
   title: Compre ou venda BCH
-spend:
-  title: Gaste Bitcoin Cash
-  text: Encontre um comerciante, confirme que ele aceita BCH atualmente e siga as instruções da fatura ou do checkout. Confira o valor, a conversão de moeda e o prazo de validade do pagamento antes de enviar. Guarde o ID da transação para o caso de precisar de suporte com o pagamento.
-defi:
-  title: Explore o DeFi
-  text: As aplicações BCH usam contratos inteligentes para tarefas como negociação de tokens, provisão de liquidez e hedge. Comece pela documentação da aplicação e confira a sua disponibilidade atual. Bugs em contratos, liquidez baixa, oráculos de preço e liquidação podem causar perdas; a autocustódia não elimina esses riscos.
-tokens:
-  title: Explore os tokens
-  text: Os CashTokens são ativos digitais nativos do Bitcoin Cash, incluindo tokens fungíveis e NFTs. Use uma carteira compatível e o endereço de recebimento dela compatível com tokens. Confira o ID da categoria do token e as informações do emissor; o nome ou o logo de um token não prova a sua identidade, o seu lastro nem o seu valor. Guarde algum BCH para as taxas de transação.
 use-bitcoin-cash:
   title: Gastar
   text: Encontre lugares para gastar os seus BCH em produtos e serviços do dia a dia.

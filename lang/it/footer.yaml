@@ -1,17 +1,7 @@
 ---
-individuals: Utenti
-wallets: Portafogli
-exchanges: Exchange
 explorers: Explorer
 developers: Sviluppatori
-nodes: Nodi
-libraries: Strumenti per sviluppatori
-resources: Risorse
 community: Link della community
-media: Media kit
-github: Repo GitHub
-tools: Conversione CashAddr
 tools-tools: Strumenti
 specs: Specifiche
 third-party-note: bch.info non gestisce nessuno di questi servizi. Li esaminiamo uno per uno prima di inserirli in elenco, ma non possiamo garantirne la sicurezza.
-third-party-note-projects: bch.info non gestisce né mantiene nessuno di questi progetti. Li esaminiamo uno per uno prima di inserirli in elenco, ma non possiamo garantirne la sicurezza.
