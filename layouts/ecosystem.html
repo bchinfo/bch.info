@@ -29,15 +29,15 @@
 		{{- range $i, $entry := $entries }}
 			{{- $logo := index hugo.Data.ecosystem_logos .logo_key }}
 			{{- if not $logo }}{{ errorf "Missing Ecosystem logo: %s" .logo_key }}{{ end }}
-			<a class="wallet-row" id="entry-{{ .id }}" href="{{ .url }}" target="_blank" rel="noopener noreferrer" data-name="{{ .name }}" data-search="{{ .name }} {{ .desc }} {{ .kind }} {{ .status_note | default "" }}" data-kinds="{{ delimit .categories " " }}">
+			<a class="wallet-row" id="entry-{{ .id }}" href="{{ .url }}" target="_blank" rel="noopener noreferrer" data-name="{{ .name }}" data-search="{{ .name }} {{ partial "name.html" .desc }} {{ partial "name.html" .kind }} {{ with .status_note }}{{ partial "name.html" . }}{{ end }}" data-kinds="{{ delimit .categories " " }}">
 				{{ partial "finder-logo.html" (dict "src" $logo "name" .name "lazy" (ge $i 8) "dark" (eq .logo_key "knuth")) }}
 				<span class="wallet-row__text">
 					{{- /* An older address of the entry, kept so that links to it still work. */}}
 					<span id="{{ printf "%s-%s" .kind .name | anchorize }}" aria-hidden="true"></span>
 					<span class="wallet-row__name">{{ .name }}</span>
-					<span class="wallet-row__desc">{{ .desc }}</span>
+					<span class="wallet-row__desc">{{ partial "name.html" .desc }}</span>
 					{{- with .status_note }}
-						<span class="wallet-row__note">{{ . }}</span>
+						<span class="wallet-row__note">{{ partial "name.html" . }}</span>
 					{{- end }}
 				</span>
 				<span class="wallet-row__tags"><span class="label">{{ partial "name.html" .kind }}</span></span>

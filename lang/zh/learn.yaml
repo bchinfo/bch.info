@@ -1,0 +1,17 @@
+title: 了解 Bitcoin Cash
+sub: 了解点对点电子现金，以及它的历史和技术。
+what:
+  title: 什么是 Bitcoin Cash？
+  text: Bitcoin Cash (BCH) 是一种用于点对点支付的数字货币。有了钱包，你就可以接收、持有和发送它，无需在某个中心化运营方那里开立账户。交易记录在公开的区块链上，由工作量证明矿工确认。自 2017 年 8 月起，BCH 作为独立的网络运行，并与 Bitcoin 共有此前的交易历史。
+different:
+  title: Bitcoin Cash 有何不同？
+  text: 比较 Bitcoin Cash、Bitcoin 和 Ethereum 在支付、扩容和可编程货币方面的做法。了解链上交易、Lightning 通道和 Ethereum rollup 之间的区别，以及这些区别对手续费、应用设计和结算意味着什么。
+mission:
+  title: Satoshi 的使命
+  text: Bitcoin 白皮书描述了一种电子现金，它可以在双方之间直接发送，无需金融机构来处理支付。它的工作量证明链在没有中心化交易权威的情况下解决了双重支付问题。阅读原始论文来理解这一设计，再看看 BCH 社群如何把现金这一使命延续下去。
+history:
+  title: 完整升级时间线
+  text: Bitcoin Cash 与 Bitcoin 共有 2017 年分裂之前的历史，此后通过一次次网络升级不断发展。浏览现有的时间线，查看各个日期、共识变更和转发策略变更。时间线对这些类别加以区分，并在有资料时附上技术细节的链接。
+stack:
+  title: 完整技术栈
+  text: Bitcoin Cash 把支付网络与原生代币、可编程合约和可选的隐私工具结合在一起。它的技术早已远远超出当初继承的 Bitcoin 代码：如今，应用可以直接在 BCH 上交换资产、强制执行金融协议并验证复杂的证明。

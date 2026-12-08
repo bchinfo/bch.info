@@ -1,0 +1,53 @@
+title: Obtener y usar
+sub: Elige una cartera, consigue algo de BCH y dale uso.
+wallets:
+  title: Elige una cartera
+  text: Elige las plataformas y funciones que necesitas. Guarda una copia de seguridad privada de tu frase de recuperación y descarga el software desde su fuente oficial. Las etiquetas de funciones indican compatibilidad confirmada; que falte una etiqueta no significa que la función no esté admitida.
+send-receive:
+  title: Envía y recibe
+  text: Busca tu dirección de recepción de BCH, compártela con quien te envía y comprueba el pago en tu cartera.
+exchanges:
+  title: Compra o vende BCH
+spend:
+  title: Gasta Bitcoin Cash
+  text: Busca un comercio, confirma que acepta BCH actualmente y sigue las instrucciones de su factura o de su proceso de pago. Comprueba el importe, la conversión de moneda y el vencimiento del pago antes de enviar. Guarda el ID de tu transacción por si necesitas asistencia con el pago.
+defi:
+  title: Explora DeFi
+  text: Las aplicaciones de BCH usan contratos inteligentes para tareas como el intercambio de tokens, la provisión de liquidez y la cobertura. Empieza por la documentación de la aplicación y comprueba su disponibilidad actual. Los errores en los contratos, la liquidez escasa, los oráculos de precios y las liquidaciones pueden causar pérdidas; la autocustodia no elimina estos riesgos.
+tokens:
+  title: Explora los tokens
+  text: Los CashTokens son activos digitales nativos de Bitcoin Cash, que incluyen tokens fungibles y NFT. Usa una cartera compatible y su dirección de recepción compatible con tokens. Comprueba el ID de categoría del token y la información del emisor; el nombre o el logo de un token no demuestran su identidad, su respaldo ni su valor. Conserva algo de BCH para las comisiones de transacción.
+use-bitcoin-cash:
+  title: Gasta
+  text: Encuentra lugares donde gastar tus BCH en bienes y servicios cotidianos.
+activities:
+  spend:
+    title: Gasta en bienes y servicios
+    text: ¿Buscas dónde gastar tus primeros BCH? Encuentra una tienda cercana o explora en línea productos, tarjetas de regalo y servicios de viaje. Comprueba que el vendedor ofrece BCH para tu compra. Al pagar, escanea la factura con tu cartera y confirma el importe antes de enviar.
+  debit-cards:
+    title: Paga con tarjeta en tiendas y en línea
+    text: Una tarjeta de débito cripto puede permitirte gastar BCH en tiendas que aceptan pagos con tarjeta corrientes. El proveedor convierte tus criptomonedas y la tienda recibe un pago con tarjeta. Compara tarjetas y luego comprueba las comisiones del emisor, la disponibilidad en tu país y si puedes elegir BCH para gastar. Coinbase Card es un ejemplo.
+  merchant-maps:
+    title: Encuentra una tienda cerca de ti
+    text: Explora un mapa local antes de salir. En el mapa de Cryptwerk, busca Bitcoin Cash entre las opciones de pago de cada tienda. Cuando vayas, pide a la tienda que confirme que acepta BCH.
+  spending-directories:
+    title: Encuentra dónde gastar en línea
+    text: Explora por categoría los listados de BCH de Cryptwerk, o usa el directorio de BitPay para encontrar tiendas y tarjetas de regalo. Comprueba qué opciones de pago están disponibles para tu pedido.
+spending-close: Estos son solo ejemplos. Sigue explorando los mapas, los directorios y los enlaces de la comunidad para encontrar más lugares donde gastar Bitcoin Cash.
+discover: Descubre más proyectos de BCH
+token-guidance:
+  wallet: Antes de recibir tokens, comprueba que la versión de la cartera que tienes instalada admite CashTokens en tu dispositivo. Algunos ejemplos son Electron Cash, Selene Wallet, Cashonize, Paytaca y OPTN Wallet. Otras carteras también pueden admitirlos.
+  address: En la pantalla Recibir de tu cartera, elige la dirección de recepción o el código QR de CashTokens. La dirección normal de BCH y su equivalente compatible con tokens apuntan al mismo destino en Bitcoin Cash. El formato compatible con tokens indica al remitente que el destinatario puede manejar tokens. Una cartera que sigue el estándar CashTokens se negará a enviar tokens a una dirección normal de BCH.
+  transfer: Si una transacción llegó a entregar tokens a una dirección normal de BCH, el formato de la dirección por sí solo no los destruye. Comprueba el ID de la transacción en un explorador compatible con CashTokens. Si los tokens siguen ahí, gastarlos requiere un software que admita CashTokens y el control de esa dirección. Si se trata de un depósito en un sitio de cambio, contacta con el sitio de cambio e indícale el ID de la transacción. Solo el sitio de cambio controla la dirección y puede decir si puede acreditar los tokens.
+tokens-defi:
+  title: Tokens y DeFi
+  text: Bitcoin Cash tiene un ecosistema DeFi pequeño pero en crecimiento. CashTokens y las nuevas funciones de contratos inteligentes permiten a los desarrolladores construir sitios de cambio, mercados y aplicaciones de préstamos directamente sobre BCH. Aquí tienes cuatro lugares por donde empezar.
+  projects: Opera, colecciona o pide prestado
+  receive: Recibe CashTokens en tu cartera
+  choose: Elige una cartera compatible
+  address: Comparte tu dirección de recepción de tokens
+  transfer: ¿Ya enviaste tokens a una dirección normal de BCH?
+  cauldron: Explora pares de negociación de tokens y pools de liquidez en Bitcoin Cash.
+  cashmint: Explora NFT y descubre colecciones emitidas en BCH.
+  guanaco-dex: Compara pares de tokens y explora un segundo sitio de cambio de BCH.
+  paryonusd: Descubre cómo se usa BCH como garantía para pedir prestado un token denominado en dólares.

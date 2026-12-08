@@ -22,3 +22,5 @@ paper:
 web:
   title: Web-Wallets
   sub: Schnell loslegen
+search: Wallets nach Namen durchsuchen
+filter-help: Wähle alle Plattformen aus, die du nutzt. Lass alle Plattformen abgewählt, um jede Plattform anzuzeigen.

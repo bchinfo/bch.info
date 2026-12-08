@@ -11,6 +11,10 @@ upgrade:
   p1: Sieć Bitcoin Cash będzie aktualizowana 15 listopada 2020 r. Na większość użytkowników nie powinno mieć to wpływu, ale powinni oni postępować zgodnie z instrukcjami dotyczącymi aktualizacji otrzymanymi od swoich dostawców aplikacji lub usług.
   p2: Operatorzy węzłów i programiści, którzy utrzymują biblioteki SPV, będą musieli zaktualizować swoje oprogramowanie.
   btn: Zobacz informacje o aktualizacji
+permissionless: Bez pozwoleń
+programmable: Programowalny
+scalable: Skalowalny
+bitcoin-design: Konstrukcja Bitcoina
 overdraft: Bez ujemnego salda
 border: Bez granic
 chargeback: Bez obciążeń zwrotnych
@@ -19,7 +23,7 @@ pools-exch: Poole i giełdy
 run: Uruchom pełny węzeł
 upgrade-node: Uaktualnij swój węzeł
 box:
-  intro: Bitcoin Cash niesie zarówno pierwotną misję Satoshiego, czyli elektroniczną gotówkę peer-to-peer, jak i nieprzerwany łańcuch Bitcoina od bloku genezy.
+  intro: Bitcoin Cash niesie zarówno pierwotną misję Satoshiego, czyli **elektroniczną gotówkę peer-to-peer**, jak i nieprzerwany łańcuch Bitcoina od bloku genezy.
   kings: Nie tolerujemy królów ani panów.
   kings-link: Historia
   transact: Nie wybieramy, kto może dokonywać transakcji.
@@ -27,3 +31,58 @@ box:
   middlemen: Nie wierzymy w pośredników ani w powiernictwo.
   middlemen-link: UTXO Script
   closing: "Bitcoin to gotówka, jest [łatwy w użyciu], jest [niezawodny], [niesie pochodnię Satoshiego] i jest *wolnością*."
+use-sub: Zapłać lub znajdź miejsce, w którym wydasz BCH
+mission: Misja
+what-is-bch: Czym jest Bitcoin Cash
+heritage:
+  title: Dziedzictwo Bitcoina
+  genesis:
+    value: "2009"
+    caption: Wspólny blok genezy Bitcoina
+  operation:
+    value: "2017"
+    caption: Start sieci BCH
+  exchanges:
+    value: 100+
+    caption: giełd z handlem BCH
+features:
+  title: Zbudowany jako elektroniczna gotówka
+  bitcoin:
+    title: Konstrukcja Bitcoina
+    text: "BCH zachowuje model UTXO Bitcoina i jego limit podaży: 21 milionów monet."
+  privacy:
+    title: Prywatność z wyboru
+    text: CashFusion utrudnia śledzenie płatności. Badacze pracują nad nowymi narzędziami prywatności opartymi na dowodach z wiedzą zerową.
+  contracts:
+    title: Programowalna gotówka
+    text: Inteligentne kontrakty mogą uwalniać środki na uzgodnionych warunkach. Dzięki CashTokens kontrakty te mogą działać z tokenami i NFT.
+  payments:
+    title: Szybkie płatności, które się skalują
+    text: Płać w kilka sekund, z opłatami zwykle poniżej jednego centa. Pojemność bloków dostosowuje się wraz ze wzrostem użycia sieci.
+  one-chain:
+    title: Jeden łańcuch dla gotówki i tokenów
+    text: Jedna transakcja może przesłać BCH, przekazać tokeny i wyegzekwować reguły wymiany.
+  decentralized:
+    title: Sieć bez jednego właściciela
+    text: Każdy może uruchomić węzeł i niezależnie sprawdzać, czy transakcje są zgodne z regułami sieci.
+timeline:
+  title: Aktualizacje sieci
+  headline: Aktualizowany jawnie, raz w roku.
+  genesis: Pierwszy blok
+  fork: Fork wielkich bloków
+  tokens: CashTokens
+  adaptive: Adaptacyjne bloki
+  vm: Limity VM, BigInts
+  loops: Pętle, funkcje
+  now: Teraz
+  payment: Szybsze płatności
+  cta: Pełna oś czasu aktualizacji
+ecosystem:
+  title: Poznaj ekosystem
+  explorers: Eksploratory bloków
+  exchanges: Giełdy
+  wallets: Portfele
+  defi: DeFi i CashTokens
+  apps: Gry i aplikacje społecznościowe
+  tools: Narzędzia i infrastruktura
+exchange-evidence: Zobacz notowania na giełdach

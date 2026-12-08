@@ -48,7 +48,7 @@
 				<span class="wallet-row__text">
 					<span class="wallet-row__name">{{ .name }}</span>
 					{{- with .desc }}
-						<span class="wallet-row__desc">{{ . }}</span>
+						<span class="wallet-row__desc">{{ partial "name.html" . }}</span>
 					{{- end }}
 				</span>
 				<span class="wallet-row__tags">

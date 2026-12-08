@@ -22,3 +22,5 @@ paper:
 web:
   title: Portfele internetowe
   sub: Zacznij szybko
+search: Szukaj portfeli po nazwie
+filter-help: Zaznacz platformy, z których korzystasz. Zostaw wszystkie niezaznaczone, aby zobaczyć każdą platformę.

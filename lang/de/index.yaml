@@ -11,6 +11,10 @@ upgrade:
   p1: Das Bitcoin Cash Netzwerk wird am 15. November 2020 aktualisiert. Die meisten Benutzer sollten nicht betroffen sein, sondern sollten alle Updateanweisungen ihrer App oder Dienstleister befolgen.
   p2: Knoten-Betreiber und Entwickler, die SPV-Bibliotheken unterhalten, müssen ihre Software aktualisieren.
   btn: Upgrade-Notizen ansehen
+permissionless: Erlaubnisfrei
+programmable: Programmierbar
+scalable: Skalierbar
+bitcoin-design: Bitcoins Design
 overdraft: Keine Überziehungen
 border: Keine Grenzen
 chargeback: Keine Rückbuchungen
@@ -19,7 +23,7 @@ pools-exch: Pools & Tauschbörsen
 run: Einen Knoten betreiben
 upgrade-node: Knoten aktualisieren
 box:
-  intro: Bitcoin Cash trägt beides weiter, Satoshis ursprüngliche Mission eines elektronischen Peer-to-Peer-Bargelds und Bitcoins ununterbrochene Kette seit dem Genesis-Block.
+  intro: Bitcoin Cash trägt beides weiter, Satoshis ursprüngliche Mission eines **elektronischen Peer-to-Peer-Bargelds** und Bitcoins ununterbrochene Kette seit dem Genesis-Block.
   kings: Wir dulden weder Könige noch Herren.
   kings-link: Geschichte
   transact: Wir suchen uns nicht aus, wer Transaktionen tätigen darf.
@@ -27,3 +31,58 @@ box:
   middlemen: Wir glauben weder an Mittelsmänner noch an Fremdverwahrung.
   middlemen-link: UTXO-Script
   closing: "Bitcoin ist Cash, es ist [einfach zu benutzen], es ist [zuverlässig], es [trägt Satoshis Fackel weiter], und es ist *Freiheit*."
+use-sub: Eine Zahlung senden oder Orte zum Ausgeben von BCH finden
+mission: Mission
+what-is-bch: Was ist Bitcoin Cash
+heritage:
+  title: Bitcoin-Erbe
+  genesis:
+    value: "2009"
+    caption: Gemeinsamer Bitcoin-Genesis-Block
+  operation:
+    value: "2017"
+    caption: Start des BCH-Netzwerks
+  exchanges:
+    value: 100+
+    caption: Tauschbörsen handeln BCH
+features:
+  title: Gebaut für elektronisches Bargeld
+  bitcoin:
+    title: Bitcoins Design
+    text: BCH behält Bitcoins UTXO-Modell und die Obergrenze von 21 Millionen Coins bei.
+  privacy:
+    title: Privatsphäre nach Wahl
+    text: CashFusion erschwert es, Zahlungen nachzuverfolgen. Forscher arbeiten an neuen Privatsphäre-Tools mit Zero-Knowledge-Beweisen.
+  contracts:
+    title: Programmierbares Bargeld
+    text: Smart Contracts können Guthaben zu vereinbarten Bedingungen freigeben. Mit CashTokens können diese Contracts mit Token und NFTs arbeiten.
+  payments:
+    title: Schnelle Zahlungen, die skalieren
+    text: Bezahle in Sekunden, mit Gebühren von meist unter einem Cent. Die Blockkapazität passt sich an, wenn die Netzwerknutzung wächst.
+  one-chain:
+    title: Eine Chain für Bargeld und Token
+    text: Eine einzige Transaktion kann BCH bewegen, Token übertragen und die Regeln eines Handels durchsetzen.
+  decentralized:
+    title: Ein Netzwerk ohne einzelnen Eigentümer
+    text: Jeder kann einen Knoten betreiben und unabhängig prüfen, ob Transaktionen den Regeln des Netzwerks folgen.
+timeline:
+  title: Netzwerk-Upgrades
+  headline: Offen entwickelte Upgrades, einmal im Jahr.
+  genesis: Erster Block
+  fork: Big-Block-Fork
+  tokens: CashTokens
+  adaptive: Adaptive Blöcke
+  vm: VM-Limits, BigInts
+  loops: Schleifen, Funktionen
+  now: Heute
+  payment: Schnellere Zahlungen
+  cta: Vollständige Upgrade-Zeitleiste
+ecosystem:
+  title: Das Ökosystem erkunden
+  explorers: Block-Explorer
+  exchanges: Tauschbörsen
+  wallets: Wallets
+  defi: DeFi & CashTokens
+  apps: Spiele & Soziales
+  tools: Tools & Infrastruktur
+exchange-evidence: Marktlistings ansehen

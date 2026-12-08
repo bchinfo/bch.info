@@ -22,3 +22,5 @@ paper:
 web:
   title: Portefeuilles web
   sub: Démarrez rapidement
+search: Rechercher des portefeuilles par nom
+filter-help: Sélectionnez les plateformes que vous utilisez. Laissez toutes les plateformes décochées pour afficher toutes les plateformes.

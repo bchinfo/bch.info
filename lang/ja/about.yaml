@@ -1,4 +1,4 @@
-title: Bitcoin Cashについて
+title: なぜBitcoin Cashなのか
 sections:
   history:
     title: 火の試練：BCHはなぜ存在するのか
@@ -37,3 +37,48 @@ sections:
       <p>他の流行りのコンセンサスメカニズムが現れては消えていっても、私たちはプルーフ・オブ・ワークを守り続けます。PoWはあらゆるレベルでBitcoinをパーミッションレスかつ中立に保ってきました。私たちはそこにとどまります。</p>
       <p>BCHは、Satoshiのジェネシスブロックまでさかのぼるコイン所有の連鎖を受け継いでいます。そこでは1 satの例外もなくすべてがマイニングによって生まれ、その中立性を証明できます。コミュニティは、その一部を別の用途へ振り向けようとする企てを大変な苦労の末に退けました。私たちはこれからも警戒を怠りません。</p>
       <p>私たちは、Satoshiの遺産を生かし続けるという仕事を自分たちが最もよく果たしていると信じています。あなたも参加できます。<a href="/wallets/">ウォレット</a>をダウンロードするだけです。それほど簡単なのです。</p>
+      <h3 id="mission">Satoshiの使命</h3> <p>Bitcoinは、ある実際的な問いから始まりました。オンラインで誰かに支払うのに、なぜ金融機関が間に入らなければならないのか、という問いです。</p>
+      <p>Satoshi Nakamotoの答えは、人々が自分で保有し、自分で送ることのできる電子キャッシュでした。ホワイトペーパーがその設計を示しました。のちにThe Book of
+      Satoshiにまとめられた彼のメールやフォーラムへの投稿は、その背後にある志を説明しています。中央の運営者に主導権を握らせることなく、世界中の人々に届くお金です。</p> <h4>直接送れるお金</h4>
+      <figure><blockquote cite="/bitcoin.pdf"><p>「必要なのは、信用ではなく暗号学的証明に基づく電子決済システムである」</p></blockquote><figcaption><a
+      href="/bitcoin.pdf" target="_blank" rel="noopener">Satoshi Nakamoto · Bitcoinホワイトペーパー 第1節 ·
+      2008年</a></figcaption></figure>
+      <p>現金なら、手渡すだけで相手に支払えます。オンラインの支払いでは通常、銀行や決済会社に、口座を管理し、送金を認め、紛争を解決してもらうことになります。</p>
+      <p>Bitcoinは、所有権を確立し、同じお金が二度使われるのを防ぐための、別の方法を導入しました。人々は暗号鍵で自分の資金を管理でき、共有のネットワークがトランザクションを検証します。</p>
+      <p>ホワイトペーパーは、これが少額の支払いにとってなぜ重要なのかも説明しています。仲介者はコストを上乗せし、そのコストのせいで、本来は有益な取引が高くつきすぎることがあります。日常の支払いは、Bitcoinが解決しようとした問題の一部でした。</p>
+      <h4>世界とともに成長するための設計</h4> <figure><blockquote
+      cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>「グローバルなチェーンはただ一つです。」</p></blockquote><figcaption><a
+      href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">Satoshi Nakamoto ·
+      Mike Hearn宛てのメール · 2009年4月12日</a></figcaption></figure> <p>地球規模の利用にBitcoinがどう対応できるのかとMike
+      Hearnが尋ねたとき、Satoshiは、Visaの決済件数を超えて成長していくネットワークを描いてみせました。コンピューティングと帯域幅の進歩が、その成長を支えると見込んでいたのです。</p>
+      <figure><blockquote
+      cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>「スケールの天井に突き当たることは、実際には決してありません。」</p></blockquote><figcaption><a
+      href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">Satoshi Nakamoto ·
+      Mike Hearn宛てのメール · 2009年4月12日</a></figcaption></figure>
+      <p>彼の答えは、スケーリングを、進歩し続けられるエンジニアリング上の課題として扱っていました。その志は、技術の進歩とともにより多くの人々を迎え入れられる、共有のお金のネットワークでした。</p>
+      <h4>手頃な支払い</h4> <figure><blockquote
+      cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>「市場が落ち着く手数料は、ごくわずかになるはずです。」</p></blockquote><figcaption><a
+      href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">Satoshi Nakamoto ·
+      Mike Hearn宛てのメール · 2009年4月12日</a></figcaption></figure>
+      <p>Satoshiは、トランザクションを処理する者どうしの競争が手数料を低く保つと見込んでいました。手頃に利用できることは、最初から設計の一部でした。</p> <h4>普通の人々が参加できる</h4>
+      <figure><blockquote
+      cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>「この設計は、ユーザーがただのユーザーでいられるようにしています。」</p></blockquote><figcaption><a
+      href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank" rel="noopener">Satoshi Nakamoto · 2010年7月29日 ·
+      The Book of Satoshi 第47章</a></figcaption></figure> <p>人々は、インフラ全体を自分で運用しなくても、お金を送ったり受け取ったりできるべきです。</p>
+      <h4>中央の門番はいない</h4> <figure><blockquote
+      cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>「中央サーバーも、信頼される第三者もない」</p></blockquote><figcaption><a
+      href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank" rel="noopener">Satoshi Nakamoto · 2009年2月11日 ·
+      The Book of Satoshi 第21章 · 抜粋</a></figcaption></figure>
+      <p>これは、Satoshiが望んだ独立のあり方を表しています。人々が自分の鍵を持ち、中央の口座管理者の代わりにネットワークがトランザクションを検証するのです。</p> <h4>築く価値のある自由</h4>
+      <figure><blockquote
+      cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>「数年間にわたって、自由の新たな領域を獲得する。」</p></blockquote><figcaption><a
+      href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank" rel="noopener">Satoshi Nakamoto · 2008年11月7日 ·
+      The Book of Satoshi 第6章 · 抜粋</a></figcaption></figure>
+      <p>Satoshiは、独立が抵抗に遭うことを理解していました。彼の答えは、人々がより自由に行動できる余地を広げる技術を築くことでした。</p> <h4>Bitcoin Cashが引き継ぐ仕事</h4> <p>Bitcoin
+      Cashのコミュニティは、手頃で直接的な支払いこそが、この本来の目的の中心にあると考えています。お金のネットワークは、新しいユーザーを受け入れる余地を持ち、少額の買い物にも実用的であり続け、人々が自分の資金を管理し続けられるものであるべきです。</p>
+      <p>この姿勢は、BCHの開発の歩みを理解する助けになります。ベースチェーンの容量を拡大し、Bitcoinの通貨としての基盤を保ち、仲介者に自動的にカストディを委ねることなくサービスを構築できるコントラクトとトークンを加えてきました。</p>
+      <p>BCHの個々のアップグレードは、Satoshiが公の場で関わっていた時期から何年も後に、その参加者たちが下した決定です。指針となる問いは、今も変わらず実際的なものです。これは電子キャッシュを、より役に立ち、より利用しやすく、他人の許可により依存しないものにするだろうか、という問いです。</p>
+      <h4>原文を読む</h4> <ul><li><a href="/bitcoin.pdf">Bitcoinホワイトペーパー</a></li><li><a
+      href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">SatoshiからMike
+      Hearnへのメール</a></li><li><a href="https://www.bookofsatoshi.com/" target="_blank" rel="noopener">The Book of
+      Satoshi</a></li></ul>

@@ -1,0 +1,380 @@
+# The lines about the wallets, exchanges, projects and other entries written in
+# /data/, by their English text. layouts/_partials/name.html reads this file.
+"A BCH CashTokens automated market maker for token swaps and liquidity pools.":
+  一个 BCH CashTokens 自动做市商，提供代币兑换和流动性池。
+"A BCH and CashTokens exchange application with swaps and liquidity pools.":
+  一款 BCH 与 CashTokens 交易所应用，提供兑换和流动性池。
+"A BCH block explorer for looking up blocks, transactions and addresses.":
+  一个 BCH 区块浏览器，可查询区块、交易和地址。
+"A BCH contract application for creating and trading future-dated payment coupons.":
+  一款 BCH 合约应用，用于创建和交易在未来日期兑付的付款券。
+"A BCH explorer destination for blockchain data and lookups.":
+  一个 BCH 区块浏览器站点，可查看和查询区块链数据。
+"A BCH explorer with transaction and CashTokens lookup routes.":
+  一个 BCH 区块浏览器，提供交易和 CashTokens 查询入口。
+"A BCH marketplace that connects AI-agent shopping tools with merchants.":
+  一个 BCH 市场，把 AI 智能体购物工具与商家连接起来。
+"A BCH quest application for finding and collecting location-based cashdrops.":
+  一款 BCH 任务类应用，用于寻找和收集基于地理位置的 cashdrops。
+"A BCH smart-contract protocol for hedging and leveraged positions. Check the availability of applications using it.":
+  一个 BCH 智能合约协议，用于对冲和杠杆仓位。使用它的应用是否可用，请自行确认。
+"A BCH wallet for mobile, desktop and the web, with CashAddr and QR-code payments.":
+  一款支持手机、桌面和网页的 BCH 钱包，支持 CashAddr 和二维码支付。
+"A BCH-based social application with on-chain messages and native tipping.":
+  一款基于 BCH 的社交应用，支持链上消息和原生打赏。
+"A BCH-collateralized CashToken stablecoin and borrowing application.":
+  一款以 BCH 作抵押的 CashToken 稳定币及借贷应用。
+"A BCH-focused service for buying gift cards, prepaid cards and subscriptions.":
+  一项专注于 BCH 的服务，可购买礼品卡、预付卡和订阅服务。
+"A Bitcoin Cash SPV wallet with desktop CashTokens support and optional CashFusion privacy tools.":
+  一款 Bitcoin Cash SPV 钱包，桌面版支持 CashTokens，并提供可选的 CashFusion 隐私工具。
+"A Bitcoin Cash and CashTokens wallet with web, desktop and Android versions.":
+  一款 Bitcoin Cash 和 CashTokens 钱包，提供网页版、桌面版和 Android 版。
+"A Bitcoin Cash application for creating perpetuity payment arrangements.":
+  一款 Bitcoin Cash 应用，用于创建永续年金式的付款安排。
+"A Bitcoin Cash application for paying people and sharing money.":
+  一款 Bitcoin Cash 应用，用于向他人付款和分享资金。
+"A Bitcoin Cash block-explorer destination at bchexplorer.cash.":
+  位于 bchexplorer.cash 的 Bitcoin Cash 区块浏览器站点。
+"A Bitcoin Cash payment processor for online merchants.":
+  面向在线商家的 Bitcoin Cash 支付处理商。
+"A Bitcoin Cash project for holding a basket of assets as a single CashToken.":
+  一个 Bitcoin Cash 项目，可以把一篮子资产作为单个 CashToken 持有。
+"A Bitcoin Cash token-exchange application with swaps and liquidity pools.":
+  一款 Bitcoin Cash 代币交易所应用，提供兑换和流动性池。
+"A Bitcoin Cash wallet for payments on Android and Linux.":
+  一款用于支付的 Bitcoin Cash 钱包，支持 Android 和 Linux。
+"A Bitcoin Cash-only shop for physical vinyl stickers.":
+  一家只收 Bitcoin Cash 的商店，出售实体乙烯基贴纸。
+"A C++ BCH full node and development platform with language bindings.":
+  一个用 C++ 编写的 BCH 全节点和开发平台，提供多种语言绑定。
+"A CashTokens NFT collection with collectible ninja characters.":
+  一个 CashTokens NFT 系列，由可收藏的忍者角色组成。
+"A CashTokens metadata indexer and API maintained by Paytaca.":
+  由 Paytaca 维护的 CashTokens 元数据索引器和 API。
+"A European cryptocurrency exchange with BCH markets.":
+  一家欧洲加密货币交易所，设有 BCH 市场。
+"A Go implementation of a BCH full node with developer-facing APIs.":
+  用 Go 实现的 BCH 全节点，提供面向开发者的 API。
+"A Japanese cryptocurrency exchange with BCH markets.":
+  一家日本加密货币交易所，设有 BCH 市场。
+"A Nostr application with Bitcoin Cash integration.":
+  一款集成了 Bitcoin Cash 的 Nostr 应用。
+"A South Korean cryptocurrency exchange with BCH markets.":
+  一家韩国加密货币交易所，设有 BCH 市场。
+"A South Korean cryptocurrency exchange with a BCH/KRW spot market.":
+  一家韩国加密货币交易所，设有 BCH/KRW 现货市场。
+"A Thai cryptocurrency exchange with BCH markets.":
+  一家泰国加密货币交易所，设有 BCH 市场。
+"A Turkish cryptocurrency exchange with BCH markets in Turkish lira and USDT.":
+  一家土耳其加密货币交易所，设有以土耳其里拉和 USDT 计价的 BCH 市场。
+"A Vietnam-based crypto swap service with native BCH support.":
+  一家总部位于越南的加密货币兑换服务，支持原生 BCH。
+"A browser-based environment for developing and inspecting BCH authentication templates.":
+  一个基于浏览器的环境，用于开发和检查 BCH authentication templates。
+"A client-side BCH paper-wallet generator. Key generation, printing and later sweeping require care.":
+  一个在客户端运行的 BCH 纸上钱包生成器。生成密钥、打印以及之后扫入资金都需要谨慎操作。
+"A collectible NFT project in the Bitcoin Cash ecosystem.":
+  Bitcoin Cash 生态中的一个可收藏 NFT 项目。
+"A community hackathon programme for Bitcoin Cash builders, with workshops and project showcases. Check its site for each edition.":
+  面向 Bitcoin Cash 建设者的社群黑客松计划，设有工作坊和项目展示。每一届的情况请查看其网站。
+"A community-maintained directory of BCH applications, tools and resources.":
+  由社群维护的 BCH 应用、工具和资源目录。
+"A crypto swap service for exchanging native BCH with other cryptocurrencies.":
+  一项加密货币兑换服务，可在原生 BCH 与其他加密货币之间兑换。
+"A crypto swap service that quotes exchanges into native Bitcoin Cash.":
+  一项加密货币兑换服务，提供兑换成原生 Bitcoin Cash 的报价。
+"A crypto swap service with native BCH pairs.":
+  一项加密货币兑换服务，提供原生 BCH 交易对。
+"A crypto swap service with quotes for native BCH pairs.":
+  一项加密货币兑换服务，提供原生 BCH 交易对的报价。
+"A cryptocurrency exchange with BCH spot markets.":
+  一家加密货币交易所，设有 BCH 现货市场。
+"A cryptocurrency exchange with a BCH market priced in Australian dollars.":
+  一家加密货币交易所，设有以澳元计价的 BCH 市场。
+"A cryptocurrency exchange with a BCH market priced in Chilean pesos.":
+  一家加密货币交易所，设有以智利比索计价的 BCH 市场。
+"A cryptocurrency exchange with a BCH/USD spot market.":
+  一家加密货币交易所，设有 BCH/USD 现货市场。
+"A cryptocurrency exchange with a BCH/USDT spot market.":
+  一家加密货币交易所，设有 BCH/USDT 现货市场。
+"A curated collection of Bitcoin Cash projects and developer resources.":
+  精选的 Bitcoin Cash 项目和开发者资源合集。
+"A dashboard of Bitcoin Cash node and network statistics.":
+  展示 Bitcoin Cash 节点和网络统计数据的仪表盘。
+"A developer framework for building applications on the BCH UTXO network.":
+  一个开发者框架，用于在 BCH UTXO 网络上构建应用。
+"A directory of Bitcoin Cash applications, tools and learning resources.":
+  收录 Bitcoin Cash 应用、工具和学习资源的目录。
+"A full-node implementation for validating and relaying Bitcoin Cash transactions and blocks.":
+  一个全节点实现，用于验证和转发 Bitcoin Cash 交易和区块。
+"A hardware signing device for BCH and other supported assets, used with companion software.":
+  一款硬件签名设备，支持 BCH 和其他受支持的资产，需搭配配套软件使用。
+"A liquidity protocol for native cross-chain swaps, including BCH routes.":
+  一个流动性协议，用于原生跨链兑换，包括 BCH 路线。
+"A map for discovering Bitcoin Cash merchants.":
+  用于发现 Bitcoin Cash 商家的地图。
+"A map of Bitcoin Cash merchants.":
+  Bitcoin Cash 商家地图。
+"A market-data explorer for CashTokens on Bitcoin Cash.":
+  Bitcoin Cash 上 CashTokens 的市场数据浏览器。
+"A marketplace for buying products with Bitcoin Cash through other users.":
+  一个通过其他用户以 Bitcoin Cash 购买商品的市场。
+"A merchant map for finding places to use Bitcoin Cash.":
+  一张商家地图，用来寻找可以使用 Bitcoin Cash 的地方。
+"A mobile multi-currency wallet that supports sending and receiving Bitcoin Cash.":
+  一款移动端多币种钱包，支持发送和接收 Bitcoin Cash。
+"A multi-asset mobile wallet with Bitcoin Cash support on iPhone and Android.":
+  一款多资产移动端钱包，在 iPhone 和 Android 上支持 Bitcoin Cash。
+"A multi-device BCH wallet with shared multisignature accounts and configurable spending policies.":
+  一款多设备 BCH 钱包，支持共享的多重签名账户和可配置的花费策略。
+"A peer-to-peer credit-market application on Bitcoin Cash.":
+  Bitcoin Cash 上的一款点对点信贷市场应用。
+"A platform for organizing gaming sessions and competitions with BCH integration.":
+  一个用于组织游戏对局和比赛的平台，集成了 BCH。
+"A prediction-market application in the Bitcoin Cash ecosystem.":
+  Bitcoin Cash 生态中的一款预测市场应用。
+"A programming language that compiles contracts to Script.":
+  一种把合约编译为 Script 的编程语言。
+"A public metadata registry for CashTokens names, icons and token information.":
+  一个公开的元数据注册表，收录 CashTokens 的名称、图标和代币信息。
+"A public status listing for Bitcoin Cash Electrum servers.":
+  Bitcoin Cash Electrum 服务器的公开状态列表。
+"A publishing platform for articles, discussion and Bitcoin Cash tips.":
+  一个发布平台，可发表文章、参与讨论，并用 Bitcoin Cash 打赏。
+"A resource for developing and comparing zero-knowledge verifiers on Bitcoin Cash.":
+  一项资源，用于开发和比较 Bitcoin Cash 上的零知识验证器。
+"A resource for exploring Bitcoin Cash technology, applications and the network.":
+  一项资源，用于了解 Bitcoin Cash 的技术、应用和网络。
+"A self-custodial BCH and CashTokens wallet for mobile devices and the Chrome browser.":
+  一款自托管的 BCH 和 CashTokens 钱包，支持移动设备和 Chrome 浏览器。
+"A self-custodial interface for swapping native BCH across blockchains.":
+  一个自托管的界面，用于跨区块链兑换原生 BCH。
+"A self-custodial mobile wallet for native BCH payments and other supported cryptocurrencies.":
+  一款自托管的移动端钱包，支持原生 BCH 支付和其他受支持的加密货币。
+"A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.":
+  一款自托管的移动端钱包，可发送和接收 BCH 以及其他受支持的加密货币。
+"A self-custodial swap interface that routes native BCH trades across chains.":
+  一个自托管的兑换界面，可跨链路由原生 BCH 交易。
+"A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.":
+  一款自托管钱包，支持 BCH 和其他加密货币，并提供可选的多重签名账户。
+"A smart-contract language, compiler and TypeScript SDK for Bitcoin Cash.":
+  面向 Bitcoin Cash 的智能合约语言、编译器和 TypeScript SDK。
+"A smartcard hardware wallet that can be used with Electron Cash to manage BCH.":
+  一款智能卡硬件钱包，可搭配 Electron Cash 管理 BCH。
+"A tool for creating Bitcoin Cash Metadata Registry files for tokens.":
+  一款工具，用于为代币创建 Bitcoin Cash Metadata Registry 文件。
+"A tool for distributing BCH and CashTokens to multiple recipients.":
+  一款工具，用于向多个接收方分发 BCH 和 CashTokens。
+"A tool for provably burning CashTokens on Bitcoin Cash.":
+  一款工具，用于在 Bitcoin Cash 上以可证明的方式销毁 CashTokens。
+"A topic-based publishing application with Bitcoin Cash contributions.":
+  一款按主题发布内容的应用，支持用 Bitcoin Cash 赞助。
+"A visual explorer for following Bitcoin Cash transaction flows.":
+  一个可视化浏览器，用于追踪 Bitcoin Cash 的交易流向。
+"A visual representation of blockchain transactions, including Bitcoin Cash.":
+  区块链交易的可视化呈现，包括 Bitcoin Cash。
+"Access restrictions prevented current lookup verification.":
+  因访问受限，目前无法验证查询功能。
+"An Android wallet for Bitcoin Cash and CashTokens.":
+  一款 Android 钱包，支持 Bitcoin Cash 和 CashTokens。
+"An IPFS storage and pinning service with Bitcoin Cash integration.":
+  一项集成了 Bitcoin Cash 的 IPFS 存储和固定服务。
+"An NFT collection originally on SmartBCH and now represented on CashTokens.":
+  一个最初发行在 SmartBCH 上、现已转为 CashTokens 的 NFT 系列。
+"An NFT marketplace for CashTokens on Bitcoin Cash.":
+  Bitcoin Cash 上的 CashTokens NFT 市场。
+"An annual conference in Ljubljana, Slovenia, celebrating the Bitcoin Cash network upgrade with talks on current and upcoming projects.":
+  每年在斯洛文尼亚卢布尔雅那举办的大会，庆祝 Bitcoin Cash 网络升级，并有关于现有项目和未来项目的演讲。
+"An aquarium-style visualization of Bitcoin Cash transactions.":
+  以水族箱形式呈现的 Bitcoin Cash 交易可视化。
+"An educational and advocacy site explaining the case for Bitcoin Cash.":
+  一个教育与倡导网站，阐述选择 Bitcoin Cash 的理由。
+"An event-booking and dance-ticketing application with BCH payments.":
+  一款活动预订和舞会票务应用，支持 BCH 支付。
+"An experimental fixed-amount privacy-pool application for BCH and CashTokens.":
+  一款实验性的固定金额隐私池应用，支持 BCH 和 CashTokens。
+"An independent Discord community for Bitcoin Cash discussion.":
+  一个讨论 Bitcoin Cash 的独立 Discord 社群。
+"An independent Reddit community discussing Bitcoin Cash.":
+  一个讨论 Bitcoin Cash 的独立 Reddit 社群。
+"An independent Telegram discussion group for BCH topics.":
+  一个讨论 BCH 话题的独立 Telegram 群组。
+"An independent discussion forum covering Bitcoin and Bitcoin Cash.":
+  一个独立的论坛，讨论 Bitcoin 和 Bitcoin Cash。
+"An independent discussion forum for CashTokens users and builders.":
+  一个面向 CashTokens 用户和建设者的独立论坛。
+"An independently maintained directory of Bitcoin Cash ecosystem projects.":
+  一个独立维护的 Bitcoin Cash 生态项目目录。
+"An online multiplayer browser game with Bitcoin Cash integration.":
+  一款集成了 Bitcoin Cash 的在线多人网页游戏。
+"An online poker application with Bitcoin Cash support.":
+  一款支持 Bitcoin Cash 的在线扑克应用。
+"An open-source, browser-based BCH address and paper-wallet generator that can run offline.":
+  一个开源的、基于浏览器的 BCH 地址和纸上钱包生成器，可离线运行。
+"An open-source, non-custodial multi-currency wallet with BCH support on mobile and desktop.":
+  一款开源的非托管多币种钱包，在移动端和桌面端支持 BCH。
+"An open-source, non-custodial multi-currency wallet with Bitcoin Cash support.":
+  一款开源的非托管多币种钱包，支持 Bitcoin Cash。
+"An open-source, self-custodial Bitcoin Cash wallet for everyday payments.":
+  一款开源的自托管 Bitcoin Cash 钱包，适合日常支付。
+"Analytics for BCH CashTokens, Cauldron pools and exchange activity.":
+  针对 BCH CashTokens、Cauldron 流动性池和交易所活动的数据分析。
+"BCH blockchain API services and supporting software.":
+  BCH 区块链 API 服务及配套软件。
+"BCH infrastructure software including the Hub full node and indexing tools.":
+  BCH 基础设施软件，包括 Hub 全节点和索引工具。
+"BCH network crawler and DNS-seeder software written in Go.":
+  用 Go 编写的 BCH 网络爬虫和 DNS 种子软件。
+"BCH payment processing API for merchant applications.":
+  面向商家应用的 BCH 支付处理 API。
+"BCH payment tools for merchants and application integrations.":
+  面向商家和应用集成的 BCH 支付工具。
+"Beta application.":
+  Beta 版应用。
+"Beta infrastructure.":
+  Beta 版基础设施。
+"Bitcoin Cash blockchain indexing and application infrastructure.":
+  Bitcoin Cash 区块链索引和应用基础设施。
+"Bitcoin Cash ecosystem intelligence and a small Core Fund.":
+  Bitcoin Cash 生态情报，以及一支小型 Core Fund。
+"Bitcoin Cash market information and charts from Blockchain.com.":
+  来自 Blockchain.com 的 Bitcoin Cash 市场信息和图表。
+"Bitcoin Cash network statistics, block data and visualizations.":
+  Bitcoin Cash 网络统计、区块数据和可视化。
+"Blockchain indexer and GraphQL API for querying BCH data.":
+  用于查询 BCH 数据的区块链索引器和 GraphQL API。
+"Blockchain infrastructure services and open-source tools; check the network of each service.":
+  区块链基础设施服务和开源工具；请确认每项服务所在的网络。
+"Brokerage platform with BCH markets; asset ownership and withdrawal options vary by product and region.":
+  设有 BCH 市场的经纪平台；资产所有权和提币选项因产品和地区而异。
+"Browse Cryptwerk’s Bitcoin Cash merchant listings by category.":
+  按类别浏览 Cryptwerk 收录的 Bitcoin Cash 商家。
+"Browse businesses on a worldwide map and check which ones list Bitcoin Cash as a payment option.":
+  在世界地图上浏览商家，查看哪些把 Bitcoin Cash 列为支付方式。
+"Browse stores and gift cards in BitPay’s merchant directory.":
+  在 BitPay 的商家目录中浏览商店和礼品卡。
+"Browser verification challenge; current lookup availability unverified.":
+  需通过浏览器验证；当前查询功能是否可用未经核实。
+"Browser-based environment for editing scripts and inspecting execution step by step.":
+  基于浏览器的环境，可编辑脚本并逐步检查执行过程。
+"Browser-based games using Bitcoin Cash.":
+  使用 Bitcoin Cash 的网页游戏。
+"CashVM opcode reference; its deployment was paused when checked on 3 December 2026.":
+  CashVM 操作码参考；2026 年 12 月 3 日检查时，其部署处于暂停状态。
+"Command-line BCH Script debugger.":
+  命令行 BCH Script 调试器。
+"Command-line tools for working with Paytaca and Bitcoin Cash.":
+  用于操作 Paytaca 和 Bitcoin Cash 的命令行工具。
+"Compile contracts and build and evaluate transactions in the browser.":
+  在浏览器中编译合约，构建并评估交易。
+"Contract infrastructure and developer resources built for Bitcoin Cash.":
+  为 Bitcoin Cash 打造的合约基础设施和开发者资源。
+"Create distributable BCH paper wallets with reclaimable unclaimed balances.":
+  创建可分发的 BCH 纸上钱包，无人领取的余额可以收回。
+"Crypto conversion service offering BCH routes; check current pairs, quotes and availability.":
+  提供 BCH 路线的加密货币兑换服务；请查看当前的交易对、报价和可用性。
+"Crypto conversion service with BCH pairs; check current maintenance notices and availability.":
+  提供 BCH 交易对的加密货币兑换服务；请查看当前的维护公告和可用性。
+"Current captured link shows market data rather than transaction lookup.":
+  目前记录的链接显示的是市场数据，而不是交易查询。
+"Current lookup availability unverified.":
+  当前查询功能是否可用未经核实。
+"Dart SDK for building BCH applications with Flutter.":
+  用于通过 Flutter 构建 BCH 应用的 Dart SDK。
+"Documentation availability and current integration support unverified.":
+  文档是否可用以及当前的集成支持情况未经核实。
+"Educational articles and a directory of Bitcoin Cash resources.":
+  教育类文章和 Bitcoin Cash 资源目录。
+"Experimental Haskell tools for BCH contract development and testing.":
+  用于 BCH 合约开发和测试的实验性 Haskell 工具。
+"Experimental; explicitly not human-audited.":
+  实验性项目；已明确说明未经人工审计。
+"For developers bringing Solidity/EVM experience to BCH: Solidity-inspired syntax, the solidc compiler and a TypeScript SDK. Contracts run on BCH's UTXO/Script model; familiar syntax does not make existing EVM contracts directly portable. Experimental; review its documented security and network limitations before use.":
+  面向带着 Solidity/EVM 经验来到 BCH 的开发者：受 Solidity 启发的语法、solidc 编译器和 TypeScript SDK。合约运行在 BCH 的 UTXO/Script 模型上；语法熟悉并不代表现有的 EVM 合约可以直接移植。实验性项目；使用前请查阅其文档中说明的安全和网络方面的局限。
+"Full-node-backed wallet server providing indexed history, UTXO queries and subscriptions through the Electrum protocol.":
+  以全节点为后端的钱包服务器，通过 Electrum 协议提供已索引的历史记录、UTXO 查询和订阅。
+"Go convenience functions and types for Bitcoin Cash applications.":
+  面向 Bitcoin Cash 应用的 Go 便捷函数和类型。
+"Hardware wallets for managing BCH with Trezor Suite or compatible wallet software.":
+  硬件钱包，可通过 Trezor Suite 或兼容的钱包软件管理 BCH。
+"Hardware wallets that keep signing keys on a separate device and manage BCH through companion software.":
+  硬件钱包，把签名密钥保存在独立的设备上，并通过配套软件管理 BCH。
+"Haskell library for Bitcoin and Bitcoin Cash applications.":
+  面向 Bitcoin 和 Bitcoin Cash 应用的 Haskell 软件库。
+"Hosted BCH data API for application developers.":
+  面向应用开发者的托管式 BCH 数据 API。
+"Hosted BCH node API service, distinct from a full-node implementation.":
+  托管式 BCH 节点 API 服务，有别于全节点实现。
+"In development; distinct from XO Wallet.":
+  开发中；有别于 XO Wallet。
+"Interviews, news discussions and educational resources from the BCH community.":
+  来自 BCH 社群的访谈、新闻讨论和教育资源。
+"JavaScript library for BCH transactions, keys and related primitives.":
+  用于 BCH 交易、密钥及相关原语的 JavaScript 软件库。
+"JavaScript library for translating Bitcoin Cash address formats.":
+  用于转换 Bitcoin Cash 地址格式的 JavaScript 软件库。
+"JavaScript library for working with the Bitcoin Cash blockchain.":
+  用于操作 Bitcoin Cash 区块链的 JavaScript 软件库。
+"JavaScript/TypeScript SDK for wallet, payment and CashTokens workflows.":
+  用于钱包、支付和 CashTokens 工作流程的 JavaScript/TypeScript SDK。
+"JavaScript/TypeScript client for Electrum protocol servers and subscriptions.":
+  用于连接 Electrum 协议服务器和订阅的 JavaScript/TypeScript 客户端。
+"Kotlin library with BCH SPV-wallet functionality for Android.":
+  为 Android 提供 BCH SPV 钱包功能的 Kotlin 软件库。
+"Libraries and templates for connecting BCH wallets and decentralized applications.":
+  用于连接 BCH 钱包和去中心化应用的软件库和模板。
+"Non-custodial BCH crowdfunding tools and guidance for campaign creators and supporters.":
+  非托管的 BCH 众筹工具，以及面向活动发起人和支持者的指南。
+"Opcode behavior, stack effects and VM limits.":
+  操作码行为、栈效果和 VM 限制。
+"Open-source tools for creating and managing CashTokens.":
+  用于创建和管理 CashTokens 的开源工具。
+"Optional transaction privacy software for compatible Bitcoin Cash wallets.":
+  面向兼容的 Bitcoin Cash 钱包的可选交易隐私软件。
+"Our recommended starting point for BCH dapps and smart contracts, with a contract language, TypeScript SDK and debugging tools.":
+  我们推荐的 BCH 去中心化应用（dapp）和智能合约入门起点，提供合约语言、TypeScript SDK 和调试工具。
+"Payment tags that express a BCH payment amount in a chosen fiat currency.":
+  以所选法定货币表示 BCH 付款金额的支付标签。
+"Peer-to-peer BCH trading built into the Paytaca wallet.":
+  内置于 Paytaca 钱包的点对点 BCH 交易。
+"Peg, backing and redemption claims have not been independently verified.":
+  其锚定、储备支持和赎回方面的说法尚未经过独立核实。
+"Point-of-sale software for accepting Bitcoin Cash payments.":
+  用于收取 Bitcoin Cash 付款的销售点（POS）软件。
+"Protocol documentation for fungible and non-fungible tokens on Bitcoin Cash.":
+  Bitcoin Cash 上同质化代币和非同质化代币的协议文档。
+"Protocol reference for transactions, Script, addresses and network messages.":
+  关于交易、Script、地址和网络消息的协议参考。
+"Python SDK for developing and interacting with BCH smart contracts.":
+  用于开发 BCH 智能合约并与之交互的 Python SDK。
+"Python library for BCH keys, transactions and CashTokens.":
+  用于 BCH 密钥、交易和 CashTokens 的 Python 软件库。
+"Python tools for the Bitcoin Cash protocol.":
+  面向 Bitcoin Cash 协议的 Python 工具。
+"R interface for querying and analysing BCH node data through RPC.":
+  通过 RPC 查询和分析 BCH 节点数据的 R 接口。
+"Riften Labs tooling for connecting wallets and decentralized applications.":
+  Riften Labs 推出的工具，用于连接钱包和去中心化应用。
+"Rust library for creating and parsing Bitcoin Cash transactions.":
+  用于创建和解析 Bitcoin Cash 交易的 Rust 软件库。
+"Software resources for building applications on Bitcoin Cash.":
+  用于在 Bitcoin Cash 上构建应用的软件资源。
+"Technical introduction and specifications for native BCH tokens.":
+  原生 BCH 代币的技术介绍和规范。
+"The project documents a mainnet registry and lists the public mainnet app as coming soon.":
+  该项目的文档记载了一个主网注册表，并把面向公众的主网应用列为即将推出。
+"Third-party BCH RPC-over-HTTP service and API reference.":
+  第三方 BCH RPC-over-HTTP 服务及 API 参考。
+"Token primitives, metadata and specifications.":
+  代币原语、元数据和规范。
+"Tooling for distributing CashTokens.":
+  用于分发 CashTokens 的工具。
+"Tools for autonomous agents and their records on Bitcoin Cash.":
+  面向自主智能体及其在 Bitcoin Cash 上的记录的工具。
+"Trading or conversion service with BCH information; check regional access, fees and withdrawals.":
+  提供 BCH 信息的交易或兑换服务；请查看地区访问限制、费用和提币情况。
+"TypeScript program for updating BCMR token metadata on chain.":
+  用于在链上更新 BCMR 代币元数据的 TypeScript 程序。
+"Work directly with transactions, Script and the VM: construct and verify transactions, inspect bytecode and debug execution.":
+  直接操作交易、Script 和 VM：构造并验证交易，检查字节码，调试执行过程。

@@ -4,7 +4,7 @@
 {{- $external := hasPrefix .url "http" -}}
 <a class="cell resource-card" href="{{ partial "nav-href.html" . }}"{{ if $external }} target="_blank" rel="noopener"{{ end }}>
 	<span class="cell__title">{{ .name }}</span>
-	{{- with .desc }}<span class="resource-card__desc">{{ . }}</span>{{ end }}
+	{{- with .desc }}<span class="resource-card__desc">{{ partial "name.html" . }}</span>{{ end }}
 	<span class="resource-card__go" aria-hidden="true">{{ if $external }}↗{{ else }}→{{ end }}</span>
 	{{- if $external }}<span class="visually-hidden"> ({{ partial "t.html" "ui.new-tab" }})</span>{{ end }}
 </a>

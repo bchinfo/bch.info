@@ -1,0 +1,17 @@
+title: Aprende sobre Bitcoin Cash
+sub: Entiende el efectivo electrónico entre pares, su historia y su tecnología.
+what:
+  title: ¿Qué es Bitcoin Cash?
+  text: Bitcoin Cash (BCH) es una moneda digital para pagos entre pares. Una cartera te permite recibirla, guardarla y enviarla sin necesidad de tener una cuenta con un operador central. Las transacciones se registran en una cadena de bloques pública y las confirman mineros de prueba de trabajo. BCH funciona como una red separada desde agosto de 2017 y comparte el historial de transacciones anterior de Bitcoin.
+different:
+  title: ¿Por qué es diferente Bitcoin Cash?
+  text: Compara cómo Bitcoin Cash, Bitcoin y Ethereum abordan los pagos, la escalabilidad y el dinero programable. Entiende las diferencias entre las transacciones en la cadena (on-chain), los canales de Lightning y los rollups de Ethereum, y lo que suponen para las comisiones, el diseño de aplicaciones y la liquidación.
+mission:
+  title: La misión de Satoshi
+  text: El whitepaper de Bitcoin describe un efectivo electrónico que puede enviarse directamente entre las partes sin que una institución financiera procese el pago. Su cadena de prueba de trabajo resuelve el doble gasto sin una autoridad central de transacciones. Lee el documento original para entender ese diseño y luego explora cómo la comunidad de BCH lleva adelante la misión del efectivo.
+history:
+  title: Historial completo de actualizaciones
+  text: Bitcoin Cash comparte la historia de Bitcoin anterior a la división de 2017 y se ha desarrollado mediante las actualizaciones de red posteriores. Explora la cronología existente para ver fechas, cambios de consenso y cambios en la política de retransmisión. La cronología mantiene separadas esas categorías y enlaza el detalle técnico cuando está disponible.
+stack:
+  title: Pila tecnológica completa
+  text: "Bitcoin Cash combina una red de pagos con tokens nativos, contratos programables y herramientas de privacidad opcionales. Su tecnología se ha desarrollado mucho más allá del código de Bitcoin que heredó: hoy las aplicaciones pueden intercambiar activos, hacer cumplir acuerdos financieros y verificar pruebas complejas directamente en BCH."

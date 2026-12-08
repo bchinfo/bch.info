@@ -1,0 +1,17 @@
+title: Aprenda sobre o Bitcoin Cash
+sub: Entenda o dinheiro eletrônico ponto a ponto, a sua história e a sua tecnologia.
+what:
+  title: O que é o Bitcoin Cash?
+  text: O Bitcoin Cash (BCH) é uma moeda digital para pagamentos ponto a ponto. Uma carteira permite recebê-lo, guardá-lo e enviá-lo sem precisar de conta em um operador central. As transações são registradas em uma blockchain pública e confirmadas por mineradores de prova de trabalho. O BCH opera como rede separada desde agosto de 2017 e compartilha o histórico de transações anterior do Bitcoin.
+different:
+  title: Por que o Bitcoin Cash é diferente?
+  text: Compare como o Bitcoin Cash, o Bitcoin e o Ethereum lidam com pagamentos, escala e dinheiro programável. Entenda as diferenças entre transações on-chain, canais da Lightning e rollups do Ethereum — e o que elas significam para as taxas, o design das aplicações e a liquidação.
+mission:
+  title: A missão de Satoshi
+  text: O whitepaper do Bitcoin descreve um dinheiro eletrônico que pode ser enviado diretamente entre as partes, sem que uma instituição financeira processe o pagamento. A sua cadeia de prova de trabalho trata do gasto duplo sem uma autoridade central de transações. Leia o artigo original para entender esse design e depois explore como a comunidade BCH leva adiante a missão do dinheiro eletrônico.
+history:
+  title: Histórico completo de atualizações
+  text: O Bitcoin Cash compartilha a história do Bitcoin anterior à divisão de 2017 e se desenvolveu por meio das atualizações de rede seguintes. Explore a cronologia existente para ver datas, mudanças de consenso e mudanças na política de retransmissão. A linha do tempo mantém essas categorias separadas e traz links para os detalhes técnicos quando disponíveis.
+stack:
+  title: Stack de tecnologia completo
+  text: "O Bitcoin Cash combina uma rede de pagamentos com tokens nativos, contratos programáveis e ferramentas opcionais de privacidade. A sua tecnologia evoluiu muito além do código do Bitcoin que herdou: hoje as aplicações podem trocar ativos, fazer cumprir acordos financeiros e verificar provas complexas diretamente no BCH."

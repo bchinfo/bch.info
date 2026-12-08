@@ -1,8 +1,83 @@
 ---
-sub: สมุดซอฟแวร์และ SDKs
+sub: เริ่มสร้างแอปพลิเคชันและศึกษา Bitcoin Cash
+title: นักพัฒนา
+thanks-prefix: ขอขอบคุณ
+thanks-suffix: และผู้มีส่วนร่วมพัฒนาเครื่องมือที่ลิงก์ไว้ข้างต้น
+resource-notice: ตรวจสอบเอกสารฉบับปัจจุบัน สถานะการดูแลรักษา และความเข้ากันได้ ก่อนใช้เครื่องมือหรือไลบรารีใดๆ แหล่งข้อมูลอาจล้าสมัยหรือเลิกใช้แล้ว ปฏิบัติตามแนวทางการพัฒนาที่ปลอดภัย ตรวจสอบ dependency และทดสอบอย่างละเอียดก่อนใช้กับเงินจริง
+start-title: เริ่มต้น
+start-text: เริ่มจากการชำระเงินแบบง่ายๆ ธุรกรรม BCH ใช้จ่าย unspent transaction output (UTXO) ที่มีอยู่ และสร้าง UTXO ใหม่ให้ผู้รับและสำหรับเงินทอน (ถ้ามี) ส่วนต่างระหว่างยอดรวมของ input กับ output คือค่าธรรมเนียมธุรกรรม
+start-practice: "ลองสร้างตัวอย่างเล็กๆ: สร้างที่อยู่รับเงิน หา UTXO สำหรับทดสอบ สร้างและลงนามการชำระเงิน จากนั้นเผยแพร่ (broadcast) บน Chipnet แล้วตรวจดูผลลัพธ์ เก็บคีย์สำหรับทดสอบแยกจากกระเป๋าที่มีเงินจริง"
+start-tools: เครือข่ายทดสอบและเครื่องมือ
+start-reference: ข้อมูลอ้างอิงธุรกรรม
+start-cashscript: เริ่มสร้างด้วย CashScript
+evm-title: มาจาก Ethereum หรือเชน EVM อื่นใช่ไหม?
+evm-concern: ประเด็นในการพัฒนา
+evm-bch: BCH / โมเดล UTXO
+evm-ethereum: Ethereum / โมเดล EVM
+evm-spending: การใช้จ่ายเงิน
+evm-spending-bch: เลือก output ที่มีอยู่แล้วสร้าง output ใหม่ รวมถึงเงินทอน
+evm-spending-ethereum: ส่งธุรกรรมจากบัญชีที่มียอดคงเหลือและ nonce
+evm-execution: การประมวลผล contract
+evm-execution-bch: สคริปต์ตรวจสอบว่าธุรกรรมที่เสนอมามีสิทธิ์ใช้จ่าย output นั้นหรือไม่
+evm-execution-ethereum: การประมวลผล contract อัปเดต storage แบบถาวรและเรียก contract อื่นได้
+evm-state: สถานะของแอปพลิเคชัน
+evm-state-bch: ส่งต่อสถานะไปใน output ใหม่ โดย covenant กำหนดข้อจำกัดของ output เหล่านั้นได้
+evm-state-ethereum: อัปเดตสถานะของแอปพลิเคชันที่เก็บอยู่ใน storage ของ contract
+evm-takeaway: บน BCH ให้ออกแบบธุรกรรมพร้อม input และ output ของมันก่อน ไวยากรณ์ภาษาที่คุ้นเคยไม่ได้ทำให้ contract ของ EVM ย้ายมาใช้ได้ทันที ควรทบทวนสมมติฐานของ contract นั้นในเรื่องสถานะ การให้สิทธิ์ และการสร้างธุรกรรม
+evm-references: ข้อมูลอ้างอิงเพื่อเปรียบเทียบ
+evm-accounts: บัญชี Ethereum
+evm-transactions: ธุรกรรม
+evm-vm: EVM
+libraries-title: ไลบรารีและเอกสาร
+libraries-text: เลือกเครื่องมือตามงานที่มันทำ SDK สำหรับกระเป๋า primitive ของธุรกรรม สภาพแวดล้อมสำหรับดีบัก และบริการบล็อกเชน ต่างแก้ปัญหาคนละส่วนของแอปพลิเคชัน
+libraries-wallets: เลือกการเชื่อมต่อที่กระเป๋าของผู้ใช้รองรับ WalletConnect สำหรับ BCH ขอที่อยู่และลายเซ็น CashConnect ใช้ template action WizardConnect รองรับเซสชันของกระเป๋าแบบ HD ส่วน XO Stack ประสานธุรกรรมระหว่างผู้เข้าร่วม ก่อนขอการอนุมัติ ให้ตรวจสอบเครือข่าย สิทธิ์ที่ขอ input และ output ของธุรกรรม และผู้รับผิดชอบการลงนาม
+libraries-more: ไลบรารี SDK และบริการอื่นๆ ในหน้าระบบนิเวศ
+contracts-text: เริ่มต้นด้วย CashScript สำหรับการพัฒนา dapp บน BCH กำหนดเงื่อนไขในการใช้จ่าย output แล้วสร้างธุรกรรมที่ตรงตามเงื่อนไขนั้น แยกกฎการใช้จ่ายที่สคริปต์บังคับใช้ออกจากส่วนอินเทอร์เฟซของแอปพลิเคชัน covenant กำหนดข้อจำกัดของ output ในธุรกรรมและส่งต่อสถานะได้ แต่ยังต้องมีกฎการให้สิทธิ์ตามที่แอปพลิเคชันของคุณต้องการ
+contracts-more: เครื่องมือ contract เพิ่มเติม
+contracts-limitations: ซอร์สโค้ดและข้อจำกัดของ SolidCash
+nodes-title: ซอฟต์แวร์โหนด
+nodes-text: implementation ของ full node ตรวจสอบกฎฉันทามติของ BCH ส่วน API ของโหนดแบบโฮสต์และ indexer ช่วยให้เข้าถึงข้อมูลได้สะดวก โดยมีสมมติฐานด้านความไว้วางใจและความพร้อมใช้งานของตนเอง ตรวจสอบรุ่นล่าสุดและข้อกำหนดการอัปเกรดจากแหล่งทางการของแต่ละโครงการ
+protocol-title: โปรโตคอลและ CHIPs
+protocol-text: ใช้ข้อกำหนดทางเทคนิคและ Cash Improvement Proposals เพื่อศึกษากฎของโปรโตคอลและการอัปเกรดที่มีการเสนอ แยกแยะข้อเสนอออกจากกฎที่เปิดใช้งานแล้ว และตรวจสอบวันเปิดใช้งานและความเข้ากันได้จากเอกสารฉบับปัจจุบันของโหนด
 aio: ครบในที่เดียว
 data: ข้อมูลและสารประโยชน์
 bc: เครือข่าย
 smart-contracts: การตรวจสอบ Smart Contract
 tokens: เหรียญ Token
 rest: REST APIs
+start-lab: ฝึกทำธุรกรรม
+start-glossary: อภิธานศัพท์สำหรับนักพัฒนา
+start-essentials: เรียนรู้สิ่งสำคัญ
+libraries-group-libraries: ไลบรารี
+libraries-group-middleware: มิดเดิลแวร์และข้อมูลเชน
+libraries-group-reference: การดีบักและข้อมูลอ้างอิง
+libraries-group-wallets: การเชื่อมต่อกระเป๋า
+libraries-infrastructure: เมื่อดูแลโครงสร้างพื้นฐานของตนเอง ให้เก็บการเข้าถึง RPC เป็นส่วนตัว ป้องกันการเชื่อมต่อสาธารณะด้วย TLS เฝ้าติดตามการซิงก์ของโหนดและ index และตรวจสอบรุ่นซอฟต์แวร์ให้สอดคล้องกับการอัปเกรดเครือข่าย
+libraries-infrastructure-link: คู่มือโครงสร้างพื้นฐาน
+libraries-wallets-link: คู่มือการเชื่อมต่อกระเป๋า
+contracts-testing: ทดสอบทั้งการใช้จ่ายที่สำเร็จและกรณีที่ถูกปฏิเสธ รวมถึงลายเซ็น timelock การจัดการโทเคน และการเปลี่ยนสถานะ ตรวจสอบขนาดสคริปต์และขีดจำกัดทรัพยากรของ VM เทียบกับกฎของเครือข่ายเป้าหมาย
+contracts-script: สคริปต์และ covenant
+contracts-examples: ตัวอย่าง contract และขั้นตอนการทำงานกับ SDK
+contracts-vm-limits: ขีดจำกัด VM
+reference-opcodes: ข้อมูลอ้างอิง opcode ของ CashVM
+reference-opcodes-desc: พฤติกรรมของ opcode ผลต่อ stack และขีดจำกัด VM
+reference-tokens: เอกสาร CashTokens
+reference-tokens-desc: primitive ของโทเคน metadata และข้อกำหนด
+essential-1-title: คีย์และที่อยู่
+essential-1-text: ทำความเข้าใจ private key การสำรองข้อมูลกระเป๋า และ derivation path ตรวจสอบ prefix ของ CashAddr และเครือข่ายจริงที่ client ของคุณเชื่อมต่ออยู่
+essential-1-link: กระเป๋าและที่อยู่
+essential-2-title: การซิงก์กระเป๋า
+essential-2-text: ค้นหาที่อยู่รับเงินและที่อยู่เงินทอน ติดตาม UTXO และปรับข้อมูลให้ตรงกันหลังการเชื่อมต่อใหม่หรือ chain reorganization (reorg)
+essential-2-link: การซิงก์กระเป๋า
+essential-3-title: ธุรกรรมและลายเซ็น
+essential-3-text: สร้าง input, output เงินทอน และค่าธรรมเนียมอย่างชัดแจ้ง ตรวจดูข้อมูลที่ลายเซ็น commit ไว้ และตรวจสอบสคริปต์เทียบกับ output ที่เป็นแหล่งเงิน
+essential-3-link: ธุรกรรมและ CashVM
+essential-4-title: CashTokens และ metadata
+essential-4-text: รักษาจำนวนโทเคนและ NFT ไว้ให้ครบเมื่อสร้าง output และเงินทอน ตรวจสอบ metadata ของโทเคนแยกจาก category และจำนวนที่อยู่ on-chain
+essential-4-link: CashTokens และ BCMR
+essential-5-title: วงจรชีวิตของการชำระเงิน
+essential-5-text: การเผยแพร่ (broadcast) การที่ mempool ยอมรับ และการยืนยัน เป็นสถานะที่ต่างกัน ต้องรับมือกับการใช้จ่ายที่ขัดแย้งกันและ reorganization ด้วย การชำระเงินที่ยังไม่ได้รับการยืนยันยังไม่ถือเป็นที่สิ้นสุด
+essential-5-link: เครือข่ายและการยืนยัน
+essential-6-title: ความเป็นส่วนตัว
+essential-6-text: ธุรกรรมสาธารณะอาจเชื่อมโยงที่อยู่และ UTXO เข้าด้วยกันได้ พิจารณาว่าเซิร์ฟเวอร์ของกระเป๋าคุณมองเห็นอะไรได้บ้าง หลีกเลี่ยงการใช้ที่อยู่ซ้ำโดยไม่จำเป็น และทำความเข้าใจข้อจำกัดของ reusable payment code และ CashFusion
+essential-6-link: ความเป็นส่วนตัว

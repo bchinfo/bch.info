@@ -1,0 +1,380 @@
+# The lines about the wallets, exchanges, projects and other entries written in
+# /data/, by their English text. layouts/_partials/name.html reads this file.
+"A BCH CashTokens automated market maker for token swaps and liquidity pools.":
+  "Автоматический маркет-мейкер для CashTokens на BCH: свопы токенов и пулы ликвидности."
+"A BCH and CashTokens exchange application with swaps and liquidity pools.":
+  Приложение-биржа для BCH и CashTokens со свопами и пулами ликвидности.
+"A BCH block explorer for looking up blocks, transactions and addresses.":
+  Обозреватель блоков BCH для поиска блоков, транзакций и адресов.
+"A BCH contract application for creating and trading future-dated payment coupons.":
+  Приложение на контрактах BCH для создания купонов на выплату с будущей датой и торговли ими.
+"A BCH explorer destination for blockchain data and lookups.":
+  Обозреватель BCH для просмотра данных блокчейна и поиска по ним.
+"A BCH explorer with transaction and CashTokens lookup routes.":
+  Обозреватель BCH с поиском транзакций и CashTokens.
+"A BCH marketplace that connects AI-agent shopping tools with merchants.":
+  Маркетплейс на BCH, который связывает инструменты для покупок с помощью ИИ-агентов с продавцами.
+"A BCH quest application for finding and collecting location-based cashdrops.":
+  Квест-приложение на BCH для поиска и сбора cashdrops с привязкой к местности.
+"A BCH smart-contract protocol for hedging and leveraged positions. Check the availability of applications using it.":
+  Протокол смарт-контрактов на BCH для хеджирования и позиций с кредитным плечом. Проверяйте доступность приложений, которые его используют.
+"A BCH wallet for mobile, desktop and the web, with CashAddr and QR-code payments.":
+  Кошелек BCH для мобильных устройств, компьютера и веба с поддержкой CashAddr и платежей по QR-коду.
+"A BCH-based social application with on-chain messages and native tipping.":
+  Социальное приложение на BCH с ончейн-сообщениями и встроенными чаевыми.
+"A BCH-collateralized CashToken stablecoin and borrowing application.":
+  Стейблкоин на CashTokens с залогом в BCH и приложение для займов.
+"A BCH-focused service for buying gift cards, prepaid cards and subscriptions.":
+  Ориентированный на BCH сервис для покупки подарочных карт, предоплаченных карт и подписок.
+"A Bitcoin Cash SPV wallet with desktop CashTokens support and optional CashFusion privacy tools.":
+  SPV-кошелек Bitcoin Cash с поддержкой CashTokens в десктопной версии и опциональными инструментами приватности CashFusion.
+"A Bitcoin Cash and CashTokens wallet with web, desktop and Android versions.":
+  Кошелек для Bitcoin Cash и CashTokens с веб-версией, десктопной версией и версией для Android.
+"A Bitcoin Cash application for creating perpetuity payment arrangements.":
+  Приложение на Bitcoin Cash для создания бессрочных выплат (перпетуитетов).
+"A Bitcoin Cash application for paying people and sharing money.":
+  Приложение на Bitcoin Cash, чтобы платить людям и делиться деньгами.
+"A Bitcoin Cash block-explorer destination at bchexplorer.cash.":
+  Обозреватель блоков Bitcoin Cash по адресу bchexplorer.cash.
+"A Bitcoin Cash payment processor for online merchants.":
+  Платежный процессор Bitcoin Cash для онлайн-продавцов.
+"A Bitcoin Cash project for holding a basket of assets as a single CashToken.":
+  Проект на Bitcoin Cash, позволяющий держать корзину активов в виде одного CashToken.
+"A Bitcoin Cash token-exchange application with swaps and liquidity pools.":
+  Приложение-биржа токенов на Bitcoin Cash со свопами и пулами ликвидности.
+"A Bitcoin Cash wallet for payments on Android and Linux.":
+  Кошелек Bitcoin Cash для платежей на Android и Linux.
+"A Bitcoin Cash-only shop for physical vinyl stickers.":
+  Магазин физических виниловых наклеек, принимающий только Bitcoin Cash.
+"A C++ BCH full node and development platform with language bindings.":
+  Полная нода BCH на C++ и платформа для разработки с привязками к языкам программирования.
+"A CashTokens NFT collection with collectible ninja characters.":
+  NFT-коллекция на CashTokens с коллекционными персонажами-ниндзя.
+"A CashTokens metadata indexer and API maintained by Paytaca.":
+  Индексатор метаданных CashTokens и API, которые поддерживает Paytaca.
+"A European cryptocurrency exchange with BCH markets.":
+  Европейская криптовалютная биржа с рынками BCH.
+"A Go implementation of a BCH full node with developer-facing APIs.":
+  Реализация полной ноды BCH на Go с API для разработчиков.
+"A Japanese cryptocurrency exchange with BCH markets.":
+  Японская криптовалютная биржа с рынками BCH.
+"A Nostr application with Bitcoin Cash integration.":
+  Приложение Nostr с интеграцией Bitcoin Cash.
+"A South Korean cryptocurrency exchange with BCH markets.":
+  Южнокорейская криптовалютная биржа с рынками BCH.
+"A South Korean cryptocurrency exchange with a BCH/KRW spot market.":
+  Южнокорейская криптовалютная биржа со спотовым рынком BCH/KRW.
+"A Thai cryptocurrency exchange with BCH markets.":
+  Тайская криптовалютная биржа с рынками BCH.
+"A Turkish cryptocurrency exchange with BCH markets in Turkish lira and USDT.":
+  Турецкая криптовалютная биржа с рынками BCH в турецких лирах и USDT.
+"A Vietnam-based crypto swap service with native BCH support.":
+  Вьетнамский сервис обмена криптовалют с поддержкой нативного BCH.
+"A browser-based environment for developing and inspecting BCH authentication templates.":
+  Браузерная среда для разработки и изучения authentication templates для BCH.
+"A client-side BCH paper-wallet generator. Key generation, printing and later sweeping require care.":
+  Генератор бумажных кошельков BCH, работающий на стороне клиента. Генерация ключей, печать и последующий sweep требуют осторожности.
+"A collectible NFT project in the Bitcoin Cash ecosystem.":
+  Коллекционный NFT-проект в экосистеме Bitcoin Cash.
+"A community hackathon programme for Bitcoin Cash builders, with workshops and project showcases. Check its site for each edition.":
+  Программа хакатонов сообщества для разработчиков на Bitcoin Cash с воркшопами и показами проектов. Информацию о каждом выпуске смотрите на сайте программы.
+"A community-maintained directory of BCH applications, tools and resources.":
+  Каталог приложений, инструментов и ресурсов BCH, который поддерживает сообщество.
+"A crypto swap service for exchanging native BCH with other cryptocurrencies.":
+  Сервис обмена криптовалют для обмена нативного BCH на другие криптовалюты.
+"A crypto swap service that quotes exchanges into native Bitcoin Cash.":
+  Сервис обмена криптовалют, который рассчитывает курсы обмена на нативный Bitcoin Cash.
+"A crypto swap service with native BCH pairs.":
+  Сервис обмена криптовалют с парами нативного BCH.
+"A crypto swap service with quotes for native BCH pairs.":
+  Сервис обмена криптовалют с котировками для пар нативного BCH.
+"A cryptocurrency exchange with BCH spot markets.":
+  Криптовалютная биржа со спотовыми рынками BCH.
+"A cryptocurrency exchange with a BCH market priced in Australian dollars.":
+  Криптовалютная биржа с рынком BCH в австралийских долларах.
+"A cryptocurrency exchange with a BCH market priced in Chilean pesos.":
+  Криптовалютная биржа с рынком BCH в чилийских песо.
+"A cryptocurrency exchange with a BCH/USD spot market.":
+  Криптовалютная биржа со спотовым рынком BCH/USD.
+"A cryptocurrency exchange with a BCH/USDT spot market.":
+  Криптовалютная биржа со спотовым рынком BCH/USDT.
+"A curated collection of Bitcoin Cash projects and developer resources.":
+  Избранная коллекция проектов Bitcoin Cash и ресурсов для разработчиков.
+"A dashboard of Bitcoin Cash node and network statistics.":
+  Панель со статистикой нод и сети Bitcoin Cash.
+"A developer framework for building applications on the BCH UTXO network.":
+  Фреймворк для разработки приложений в UTXO-сети BCH.
+"A directory of Bitcoin Cash applications, tools and learning resources.":
+  Каталог приложений, инструментов и обучающих ресурсов Bitcoin Cash.
+"A full-node implementation for validating and relaying Bitcoin Cash transactions and blocks.":
+  Реализация полной ноды для проверки и ретрансляции транзакций и блоков Bitcoin Cash.
+"A hardware signing device for BCH and other supported assets, used with companion software.":
+  Аппаратное устройство для подписи, которое поддерживает BCH и другие активы и работает вместе с сопутствующим ПО.
+"A liquidity protocol for native cross-chain swaps, including BCH routes.":
+  Протокол ликвидности для нативных кроссчейн-свопов, включая маршруты с BCH.
+"A map for discovering Bitcoin Cash merchants.":
+  Карта для поиска продавцов, принимающих Bitcoin Cash.
+"A map of Bitcoin Cash merchants.":
+  Карта продавцов, принимающих Bitcoin Cash.
+"A market-data explorer for CashTokens on Bitcoin Cash.":
+  Обозреватель рыночных данных CashTokens в Bitcoin Cash.
+"A marketplace for buying products with Bitcoin Cash through other users.":
+  Маркетплейс для покупки товаров за Bitcoin Cash через других пользователей.
+"A merchant map for finding places to use Bitcoin Cash.":
+  Карта продавцов для поиска мест, где можно использовать Bitcoin Cash.
+"A mobile multi-currency wallet that supports sending and receiving Bitcoin Cash.":
+  Мобильный мультивалютный кошелек с поддержкой отправки и получения Bitcoin Cash.
+"A multi-asset mobile wallet with Bitcoin Cash support on iPhone and Android.":
+  Мобильный кошелек для множества активов с поддержкой Bitcoin Cash на iPhone и Android.
+"A multi-device BCH wallet with shared multisignature accounts and configurable spending policies.":
+  Кошелек BCH для нескольких устройств с общими аккаунтами с мультиподписью и настраиваемыми политиками расходования.
+"A peer-to-peer credit-market application on Bitcoin Cash.":
+  Приложение рынка P2P-кредитования на Bitcoin Cash.
+"A platform for organizing gaming sessions and competitions with BCH integration.":
+  Платформа для организации игровых сессий и соревнований с интеграцией BCH.
+"A prediction-market application in the Bitcoin Cash ecosystem.":
+  Приложение рынка предсказаний в экосистеме Bitcoin Cash.
+"A programming language that compiles contracts to Script.":
+  Язык программирования, который компилирует контракты в Script.
+"A public metadata registry for CashTokens names, icons and token information.":
+  "Публичный реестр метаданных CashTokens: названия, значки и сведения о токенах."
+"A public status listing for Bitcoin Cash Electrum servers.":
+  Публичный список статусов серверов Electrum для Bitcoin Cash.
+"A publishing platform for articles, discussion and Bitcoin Cash tips.":
+  Платформа для публикации статей, обсуждений и чаевых в Bitcoin Cash.
+"A resource for developing and comparing zero-knowledge verifiers on Bitcoin Cash.":
+  Ресурс для разработки и сравнения верификаторов доказательств с нулевым разглашением на Bitcoin Cash.
+"A resource for exploring Bitcoin Cash technology, applications and the network.":
+  Ресурс для изучения технологии, приложений и сети Bitcoin Cash.
+"A self-custodial BCH and CashTokens wallet for mobile devices and the Chrome browser.":
+  Некастодиальный кошелек для BCH и CashTokens для мобильных устройств и браузера Chrome.
+"A self-custodial interface for swapping native BCH across blockchains.":
+  Некастодиальный интерфейс для свопов нативного BCH между блокчейнами.
+"A self-custodial mobile wallet for native BCH payments and other supported cryptocurrencies.":
+  Некастодиальный мобильный кошелек для платежей в нативном BCH и других поддерживаемых криптовалютах.
+"A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.":
+  Некастодиальный мобильный кошелек для отправки и получения BCH наряду с другими поддерживаемыми криптовалютами.
+"A self-custodial swap interface that routes native BCH trades across chains.":
+  Некастодиальный интерфейс для свопов, который проводит сделки с нативным BCH между цепями.
+"A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.":
+  Некастодиальный кошелек для BCH и других криптовалют с опциональными аккаунтами с мультиподписью.
+"A smart-contract language, compiler and TypeScript SDK for Bitcoin Cash.":
+  Язык смарт-контрактов, компилятор и TypeScript SDK для Bitcoin Cash.
+"A smartcard hardware wallet that can be used with Electron Cash to manage BCH.":
+  Аппаратный кошелек в виде смарт-карты, который можно использовать с Electron Cash для управления BCH.
+"A tool for creating Bitcoin Cash Metadata Registry files for tokens.":
+  Инструмент для создания файлов Bitcoin Cash Metadata Registry для токенов.
+"A tool for distributing BCH and CashTokens to multiple recipients.":
+  Инструмент для рассылки BCH и CashTokens нескольким получателям.
+"A tool for provably burning CashTokens on Bitcoin Cash.":
+  Инструмент для доказуемого сжигания CashTokens в Bitcoin Cash.
+"A topic-based publishing application with Bitcoin Cash contributions.":
+  Приложение для публикаций по темам с взносами в Bitcoin Cash.
+"A visual explorer for following Bitcoin Cash transaction flows.":
+  Визуальный обозреватель для отслеживания потоков транзакций Bitcoin Cash.
+"A visual representation of blockchain transactions, including Bitcoin Cash.":
+  Визуальное представление транзакций блокчейна, включая Bitcoin Cash.
+"Access restrictions prevented current lookup verification.":
+  Ограничения доступа не позволили проверить, работает ли сейчас поиск.
+"An Android wallet for Bitcoin Cash and CashTokens.":
+  Кошелек для Android с поддержкой Bitcoin Cash и CashTokens.
+"An IPFS storage and pinning service with Bitcoin Cash integration.":
+  Сервис хранения и pinning в IPFS с интеграцией Bitcoin Cash.
+"An NFT collection originally on SmartBCH and now represented on CashTokens.":
+  NFT-коллекция, изначально выпущенная на SmartBCH и теперь представленная на CashTokens.
+"An NFT marketplace for CashTokens on Bitcoin Cash.":
+  NFT-маркетплейс для CashTokens в Bitcoin Cash.
+"An annual conference in Ljubljana, Slovenia, celebrating the Bitcoin Cash network upgrade with talks on current and upcoming projects.":
+  Ежегодная конференция в Любляне (Словения), посвященная обновлению сети Bitcoin Cash, с докладами о текущих и будущих проектах.
+"An aquarium-style visualization of Bitcoin Cash transactions.":
+  Визуализация транзакций Bitcoin Cash в виде аквариума.
+"An educational and advocacy site explaining the case for Bitcoin Cash.":
+  Образовательный сайт в поддержку Bitcoin Cash, объясняющий доводы в его пользу.
+"An event-booking and dance-ticketing application with BCH payments.":
+  Приложение для бронирования мероприятий и продажи билетов на танцы с оплатой в BCH.
+"An experimental fixed-amount privacy-pool application for BCH and CashTokens.":
+  Экспериментальное приложение privacy pool с фиксированными суммами для BCH и CashTokens.
+"An independent Discord community for Bitcoin Cash discussion.":
+  Независимое Discord-сообщество для обсуждения Bitcoin Cash.
+"An independent Reddit community discussing Bitcoin Cash.":
+  Независимое сообщество на Reddit, обсуждающее Bitcoin Cash.
+"An independent Telegram discussion group for BCH topics.":
+  Независимая группа в Telegram для обсуждения тем, связанных с BCH.
+"An independent discussion forum covering Bitcoin and Bitcoin Cash.":
+  Независимый форум для обсуждения Bitcoin и Bitcoin Cash.
+"An independent discussion forum for CashTokens users and builders.":
+  Независимый форум для пользователей CashTokens и разработчиков.
+"An independently maintained directory of Bitcoin Cash ecosystem projects.":
+  Независимо поддерживаемый каталог проектов экосистемы Bitcoin Cash.
+"An online multiplayer browser game with Bitcoin Cash integration.":
+  Многопользовательская онлайн-игра в браузере с интеграцией Bitcoin Cash.
+"An online poker application with Bitcoin Cash support.":
+  Приложение для онлайн-покера с поддержкой Bitcoin Cash.
+"An open-source, browser-based BCH address and paper-wallet generator that can run offline.":
+  Браузерный генератор адресов и бумажных кошельков BCH с открытым исходным кодом, который может работать офлайн.
+"An open-source, non-custodial multi-currency wallet with BCH support on mobile and desktop.":
+  Некастодиальный мультивалютный кошелек с открытым исходным кодом и поддержкой BCH на мобильных устройствах и компьютере.
+"An open-source, non-custodial multi-currency wallet with Bitcoin Cash support.":
+  Некастодиальный мультивалютный кошелек с открытым исходным кодом и поддержкой Bitcoin Cash.
+"An open-source, self-custodial Bitcoin Cash wallet for everyday payments.":
+  Некастодиальный кошелек Bitcoin Cash с открытым исходным кодом для повседневных платежей.
+"Analytics for BCH CashTokens, Cauldron pools and exchange activity.":
+  Аналитика по CashTokens на BCH, пулам Cauldron и биржевой активности.
+"BCH blockchain API services and supporting software.":
+  API-сервисы блокчейна BCH и вспомогательное ПО.
+"BCH infrastructure software including the Hub full node and indexing tools.":
+  Инфраструктурное ПО для BCH, включая полную ноду Hub и инструменты индексации.
+"BCH network crawler and DNS-seeder software written in Go.":
+  ПО краулера сети BCH и DNS seeder, написанное на Go.
+"BCH payment processing API for merchant applications.":
+  API обработки платежей в BCH для приложений продавцов.
+"BCH payment tools for merchants and application integrations.":
+  Платежные инструменты BCH для продавцов и интеграции в приложения.
+"Beta application.":
+  Бета-версия приложения.
+"Beta infrastructure.":
+  Инфраструктура в бета-версии.
+"Bitcoin Cash blockchain indexing and application infrastructure.":
+  Индексация блокчейна Bitcoin Cash и инфраструктура для приложений.
+"Bitcoin Cash ecosystem intelligence and a small Core Fund.":
+  Аналитика экосистемы Bitcoin Cash и небольшой фонд Core Fund.
+"Bitcoin Cash market information and charts from Blockchain.com.":
+  Рыночная информация и графики Bitcoin Cash от Blockchain.com.
+"Bitcoin Cash network statistics, block data and visualizations.":
+  Статистика сети Bitcoin Cash, данные о блоках и визуализации.
+"Blockchain indexer and GraphQL API for querying BCH data.":
+  Индексатор блокчейна и GraphQL API для запросов к данным BCH.
+"Blockchain infrastructure services and open-source tools; check the network of each service.":
+  Сервисы блокчейн-инфраструктуры и инструменты с открытым исходным кодом; проверяйте, в какой сети работает каждый сервис.
+"Brokerage platform with BCH markets; asset ownership and withdrawal options vary by product and region.":
+  Брокерская платформа с рынками BCH; права на активы и возможности вывода зависят от продукта и региона.
+"Browse Cryptwerk’s Bitcoin Cash merchant listings by category.":
+  Просматривайте список продавцов, принимающих Bitcoin Cash, на Cryptwerk по категориям.
+"Browse businesses on a worldwide map and check which ones list Bitcoin Cash as a payment option.":
+  Просматривайте компании на карте мира и проверяйте, какие из них указывают Bitcoin Cash как способ оплаты.
+"Browse stores and gift cards in BitPay’s merchant directory.":
+  Просматривайте магазины и подарочные карты в каталоге продавцов BitPay.
+"Browser verification challenge; current lookup availability unverified.":
+  Сайт требует проверки браузера; доступность поиска на данный момент не проверена.
+"Browser-based environment for editing scripts and inspecting execution step by step.":
+  Браузерная среда для редактирования скриптов и пошагового изучения их выполнения.
+"Browser-based games using Bitcoin Cash.":
+  Браузерные игры с использованием Bitcoin Cash.
+"CashVM opcode reference; its deployment was paused when checked on 3 December 2026.":
+  Справочник опкодов CashVM; на момент проверки 3 декабря 2026 года его развертывание было приостановлено.
+"Command-line BCH Script debugger.":
+  Отладчик BCH Script для командной строки.
+"Command-line tools for working with Paytaca and Bitcoin Cash.":
+  Инструменты командной строки для работы с Paytaca и Bitcoin Cash.
+"Compile contracts and build and evaluate transactions in the browser.":
+  Компилируйте контракты, собирайте и проверяйте транзакции в браузере.
+"Contract infrastructure and developer resources built for Bitcoin Cash.":
+  Инфраструктура контрактов и ресурсы для разработчиков, созданные для Bitcoin Cash.
+"Create distributable BCH paper wallets with reclaimable unclaimed balances.":
+  Создавайте бумажные кошельки BCH для раздачи с возможностью вернуть невостребованные средства.
+"Crypto conversion service offering BCH routes; check current pairs, quotes and availability.":
+  Сервис конвертации криптовалют с маршрутами BCH; проверяйте актуальные пары, котировки и доступность.
+"Crypto conversion service with BCH pairs; check current maintenance notices and availability.":
+  Сервис конвертации криптовалют с парами BCH; проверяйте актуальные уведомления о техработах и доступность.
+"Current captured link shows market data rather than transaction lookup.":
+  Сохраненная ссылка сейчас показывает рыночные данные, а не поиск транзакций.
+"Current lookup availability unverified.":
+  Доступность поиска на данный момент не проверена.
+"Dart SDK for building BCH applications with Flutter.":
+  Dart SDK для создания приложений BCH на Flutter.
+"Documentation availability and current integration support unverified.":
+  Доступность документации и текущая поддержка интеграции не проверены.
+"Educational articles and a directory of Bitcoin Cash resources.":
+  Образовательные статьи и каталог ресурсов Bitcoin Cash.
+"Experimental Haskell tools for BCH contract development and testing.":
+  Экспериментальные инструменты на Haskell для разработки и тестирования контрактов BCH.
+"Experimental; explicitly not human-audited.":
+  Экспериментальный проект; прямо указано, что аудит человеком не проводился.
+"For developers bringing Solidity/EVM experience to BCH: Solidity-inspired syntax, the solidc compiler and a TypeScript SDK. Contracts run on BCH's UTXO/Script model; familiar syntax does not make existing EVM contracts directly portable. Experimental; review its documented security and network limitations before use.":
+  "Для разработчиков, которые приходят в BCH с опытом Solidity/EVM: синтаксис в духе Solidity, компилятор solidc и TypeScript SDK. Контракты работают в модели UTXO/Script сети BCH; знакомый синтаксис не делает существующие EVM-контракты напрямую переносимыми. Экспериментальный проект; перед использованием изучите описанные в документации ограничения по безопасности и сети."
+"Full-node-backed wallet server providing indexed history, UTXO queries and subscriptions through the Electrum protocol.":
+  "Сервер кошельков на базе полной ноды: индексированная история, запросы UTXO и подписки по протоколу Electrum."
+"Go convenience functions and types for Bitcoin Cash applications.":
+  Вспомогательные функции и типы на Go для приложений Bitcoin Cash.
+"Hardware wallets for managing BCH with Trezor Suite or compatible wallet software.":
+  Аппаратные кошельки для управления BCH через Trezor Suite или совместимое ПО кошельков.
+"Hardware wallets that keep signing keys on a separate device and manage BCH through companion software.":
+  Аппаратные кошельки, которые хранят ключи подписи на отдельном устройстве и управляют BCH через сопутствующее ПО.
+"Haskell library for Bitcoin and Bitcoin Cash applications.":
+  Библиотека на Haskell для приложений Bitcoin и Bitcoin Cash.
+"Hosted BCH data API for application developers.":
+  API данных BCH, размещенный у провайдера, для разработчиков приложений.
+"Hosted BCH node API service, distinct from a full-node implementation.":
+  Сервис API ноды BCH, размещенный у провайдера; это не реализация полной ноды.
+"In development; distinct from XO Wallet.":
+  В разработке; не то же самое, что XO Wallet.
+"Interviews, news discussions and educational resources from the BCH community.":
+  Интервью, обсуждения новостей и образовательные материалы от сообщества BCH.
+"JavaScript library for BCH transactions, keys and related primitives.":
+  JavaScript-библиотека для транзакций BCH, ключей и связанных примитивов.
+"JavaScript library for translating Bitcoin Cash address formats.":
+  JavaScript-библиотека для преобразования форматов адресов Bitcoin Cash.
+"JavaScript library for working with the Bitcoin Cash blockchain.":
+  JavaScript-библиотека для работы с блокчейном Bitcoin Cash.
+"JavaScript/TypeScript SDK for wallet, payment and CashTokens workflows.":
+  JavaScript/TypeScript SDK для работы с кошельками, платежами и CashTokens.
+"JavaScript/TypeScript client for Electrum protocol servers and subscriptions.":
+  JavaScript/TypeScript-клиент для серверов протокола Electrum и подписок.
+"Kotlin library with BCH SPV-wallet functionality for Android.":
+  Библиотека на Kotlin с функциями SPV-кошелька BCH для Android.
+"Libraries and templates for connecting BCH wallets and decentralized applications.":
+  Библиотеки и шаблоны для подключения кошельков BCH к децентрализованным приложениям.
+"Non-custodial BCH crowdfunding tools and guidance for campaign creators and supporters.":
+  Некастодиальные инструменты краудфандинга на BCH и рекомендации для создателей кампаний и тех, кто их поддерживает.
+"Opcode behavior, stack effects and VM limits.":
+  Поведение опкодов, влияние на стек и лимиты VM.
+"Open-source tools for creating and managing CashTokens.":
+  Инструменты с открытым исходным кодом для создания CashTokens и управления ими.
+"Optional transaction privacy software for compatible Bitcoin Cash wallets.":
+  Опциональное ПО для приватности транзакций в совместимых кошельках Bitcoin Cash.
+"Our recommended starting point for BCH dapps and smart contracts, with a contract language, TypeScript SDK and debugging tools.":
+  "Рекомендуемая нами отправная точка для dApp и смарт-контрактов на BCH: язык контрактов, TypeScript SDK и инструменты отладки."
+"Payment tags that express a BCH payment amount in a chosen fiat currency.":
+  Платежные метки, которые выражают сумму платежа в BCH в выбранной фиатной валюте.
+"Peer-to-peer BCH trading built into the Paytaca wallet.":
+  P2P-торговля BCH, встроенная в кошелек Paytaca.
+"Peg, backing and redemption claims have not been independently verified.":
+  Заявления о привязке, обеспечении и погашении не проходили независимой проверки.
+"Point-of-sale software for accepting Bitcoin Cash payments.":
+  Кассовое ПО (POS) для приема платежей в Bitcoin Cash.
+"Protocol documentation for fungible and non-fungible tokens on Bitcoin Cash.":
+  Документация протокола взаимозаменяемых и невзаимозаменяемых токенов в Bitcoin Cash.
+"Protocol reference for transactions, Script, addresses and network messages.":
+  "Справочник по протоколу: транзакции, Script, адреса и сетевые сообщения."
+"Python SDK for developing and interacting with BCH smart contracts.":
+  Python SDK для разработки смарт-контрактов BCH и взаимодействия с ними.
+"Python library for BCH keys, transactions and CashTokens.":
+  Python-библиотека для ключей BCH, транзакций и CashTokens.
+"Python tools for the Bitcoin Cash protocol.":
+  Инструменты на Python для протокола Bitcoin Cash.
+"R interface for querying and analysing BCH node data through RPC.":
+  Интерфейс на R для запросов к данным ноды BCH через RPC и их анализа.
+"Riften Labs tooling for connecting wallets and decentralized applications.":
+  Инструменты Riften Labs для подключения кошельков к децентрализованным приложениям.
+"Rust library for creating and parsing Bitcoin Cash transactions.":
+  Библиотека на Rust для создания и разбора транзакций Bitcoin Cash.
+"Software resources for building applications on Bitcoin Cash.":
+  Программные ресурсы для создания приложений на Bitcoin Cash.
+"Technical introduction and specifications for native BCH tokens.":
+  Техническое введение и спецификации нативных токенов BCH.
+"The project documents a mainnet registry and lists the public mainnet app as coming soon.":
+  Проект описывает реестр в основной сети и указывает, что публичное приложение для основной сети скоро появится.
+"Third-party BCH RPC-over-HTTP service and API reference.":
+  Сторонний сервис RPC-over-HTTP для BCH и справочник по API.
+"Token primitives, metadata and specifications.":
+  Примитивы токенов, метаданные и спецификации.
+"Tooling for distributing CashTokens.":
+  Инструменты для распределения CashTokens.
+"Tools for autonomous agents and their records on Bitcoin Cash.":
+  Инструменты для автономных агентов и их записей в Bitcoin Cash.
+"Trading or conversion service with BCH information; check regional access, fees and withdrawals.":
+  Сервис торговли или конвертации с информацией о BCH; проверяйте доступность в регионе, комиссии и условия вывода.
+"TypeScript program for updating BCMR token metadata on chain.":
+  Программа на TypeScript для обновления метаданных токенов BCMR в блокчейне.
+"Work directly with transactions, Script and the VM: construct and verify transactions, inspect bytecode and debug execution.":
+  "Работайте напрямую с транзакциями, Script и VM: создавайте и проверяйте транзакции, изучайте байт-код и отлаживайте выполнение."

@@ -22,3 +22,5 @@ paper:
 web:
   title: 网页钱包
   sub: 快速上手
+search: 按名称搜索钱包
+filter-help: 选择你使用的平台。全部不勾选则显示所有平台。

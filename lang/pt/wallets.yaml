@@ -22,3 +22,5 @@ paper:
 web:
   title: Carteiras web
   sub: Comece rapidamente
+search: Buscar carteiras por nome
+filter-help: Selecione as plataformas que você usa. Deixe todas desmarcadas para mostrar todas as plataformas.

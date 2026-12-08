@@ -22,3 +22,5 @@ paper:
 web:
   title: Carteras web
   sub: Comience rápidamente
+search: Busca carteras por nombre
+filter-help: Selecciona las plataformas que uses. Deja todas las plataformas sin marcar para ver todas.

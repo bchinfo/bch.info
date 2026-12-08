@@ -1,5 +1,5 @@
 ---
-title: À propos de Bitcoin Cash
+title: Pourquoi Bitcoin Cash
 sections:
   history:
     title: 'L''épreuve du feu : pourquoi BCH existe-t-il ?'
@@ -87,3 +87,68 @@ sections:
       vigilants.</p> <p>Nous pensons être ceux qui maintiennent le mieux en vie l'héritage de Satoshi. Vous
       pouvez nous rejoindre : téléchargez simplement un <a href="/wallets/">portefeuille</a>, c'est aussi
       simple que ça.</p>
+      <h3 id="mission">La mission de Satoshi</h3> <p>Bitcoin est né d'une question pratique : pourquoi faudrait-il
+      qu'une institution financière s'interpose entre vous et la personne que vous payez en ligne ?</p> <p>La réponse
+      de Satoshi Nakamoto fut une forme d'argent électronique que chacun pourrait détenir et envoyer soi-même. Le
+      whitepaper en a exposé la conception. Ses e-mails et ses messages sur les forums, réunis plus tard dans The Book
+      of Satoshi, expliquent l'ambition qui l'animait : une monnaie capable d'atteindre des gens partout dans le monde
+      sans placer un opérateur central aux commandes.</p> <h4>Une monnaie que l'on envoie directement</h4>
+      <figure><blockquote cite="/bitcoin.pdf"><p>« Ce qu'il faut, c'est un système de paiement électronique fondé sur
+      la preuve cryptographique plutôt que sur la confiance »</p></blockquote><figcaption><a href="/bitcoin.pdf"
+      target="_blank" rel="noopener">Satoshi Nakamoto · Whitepaper de Bitcoin, section 1 ·
+      2008</a></figcaption></figure> <p>Avec de l'argent liquide, vous pouvez payer quelqu'un en le lui remettant en
+      main propre. Les paiements en ligne demandent généralement à une banque ou à une société de paiement de tenir
+      les comptes, d'approuver le transfert et de régler les litiges.</p> <p>Bitcoin a introduit une autre manière
+      d'établir la propriété et d'empêcher que le même argent soit dépensé deux fois. Chacun pouvait contrôler ses
+      fonds à l'aide de clés cryptographiques, tandis qu'un réseau partagé vérifiait les transactions.</p> <p>Le
+      whitepaper expliquait aussi pourquoi cela comptait pour les petits paiements. Les intermédiaires ajoutent des
+      coûts, et ces coûts peuvent rendre trop chère une transaction qui serait autrement utile. Les dépenses du
+      quotidien faisaient partie du problème que Bitcoin entendait résoudre.</p> <h4>Conçu pour grandir avec le
+      monde</h4> <figure><blockquote cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>« Il n'y a qu'une
+      seule chaîne mondiale. »</p></blockquote><figcaption><a
+      href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">Satoshi Nakamoto ·
+      E-mail à Mike Hearn · 12 avril 2009</a></figcaption></figure> <p>Lorsque Mike Hearn a demandé comment Bitcoin
+      pourrait faire face à un usage à l'échelle de la planète, Satoshi a décrit un réseau qui grandirait au-delà des
+      volumes de paiement de Visa. Il s'attendait à ce que les progrès de l'informatique et de la bande passante
+      soutiennent cette croissance.</p> <figure><blockquote
+      cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>« Il n'atteint jamais vraiment de plafond
+      d'échelle. »</p></blockquote><figcaption><a href="https://plan99.net/~mike/satoshi-emails/thread1.html"
+      target="_blank" rel="noopener">Satoshi Nakamoto · E-mail à Mike Hearn · 12 avril 2009</a></figcaption></figure>
+      <p>Sa réponse traitait le passage à l'échelle comme un travail d'ingénierie qui pouvait continuer de progresser.
+      L'ambition était un réseau monétaire partagé, capable d'accueillir davantage de monde à mesure que la
+      technologie s'améliorait.</p> <h4>Des paiements abordables</h4> <figure><blockquote
+      cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>« Les frais sur lesquels le marché se fixerait
+      devraient être minimes. »</p></blockquote><figcaption><a
+      href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">Satoshi Nakamoto ·
+      E-mail à Mike Hearn · 12 avril 2009</a></figcaption></figure> <p>Satoshi s'attendait à ce que la concurrence
+      entre ceux qui traitent les transactions maintienne les frais à un bas niveau. L'accès à un coût abordable
+      faisait partie de la conception dès le début.</p> <h4>Des gens ordinaires pouvaient participer</h4>
+      <figure><blockquote cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>« La conception permet de laisser les
+      utilisateurs n'être que des utilisateurs. »</p></blockquote><figcaption><a
+      href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank" rel="noopener">Satoshi Nakamoto · 29 juillet
+      2010 · The Book of Satoshi, chapitre 47</a></figcaption></figure> <p>Chacun devrait pouvoir envoyer et recevoir
+      de l'argent sans exploiter soi-même toute l'infrastructure.</p> <h4>Pas de gardien central</h4>
+      <figure><blockquote cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>« pas de serveur central ni de tiers de
+      confiance »</p></blockquote><figcaption><a href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank"
+      rel="noopener">Satoshi Nakamoto · 11 février 2009 · The Book of Satoshi, chapitre 21 ·
+      Extrait</a></figcaption></figure> <p>Cela décrit l'indépendance que voulait Satoshi : des personnes qui
+      détiennent leurs propres clés, et un réseau qui vérifie les transactions à la place d'un teneur de comptes
+      central.</p> <h4>Une liberté qui vaut d'être construite</h4> <figure><blockquote
+      cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>« gagner un nouveau territoire de liberté pour plusieurs
+      années. »</p></blockquote><figcaption><a href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank"
+      rel="noopener">Satoshi Nakamoto · 7 novembre 2008 · The Book of Satoshi, chapitre 6 ·
+      Extrait</a></figcaption></figure> <p>Satoshi comprenait que l'indépendance rencontrerait des résistances. Sa
+      réponse fut de construire une technologie qui donnait aux gens plus de latitude pour agir librement.</p> <h4>Le
+      travail que Bitcoin Cash poursuit</h4> <p>La communauté de Bitcoin Cash considère les paiements directs et
+      abordables comme essentiels à cet objectif d'origine. Un réseau monétaire devrait avoir de la place pour de
+      nouveaux utilisateurs, rester pratique pour les petits achats et laisser chacun garder le contrôle de ses
+      fonds.</p> <p>Cet engagement aide à comprendre le développement de BCH : accroître la capacité sur la chaîne de
+      base, conserver les fondements monétaires de Bitcoin, et ajouter des contrats et des jetons qui permettent de
+      créer des services sans confier automatiquement la garde à un intermédiaire.</p> <p>Les mises à jour propres à
+      BCH sont des décisions prises par ses participants, des années après l'engagement public de Satoshi. La question
+      directrice reste pratique : cela rend-il l'argent électronique plus utile, plus accessible et moins dépendant de
+      la permission de quelqu'un d'autre ?</p> <h4>Lire les écrits originaux</h4> <ul><li><a
+      href="/bitcoin.pdf">Whitepaper de Bitcoin</a></li><li><a
+      href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">E-mail de Satoshi à
+      Mike Hearn</a></li><li><a href="https://www.bookofsatoshi.com/" target="_blank" rel="noopener">The Book of
+      Satoshi</a></li></ul>

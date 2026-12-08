@@ -1,0 +1,17 @@
+title: Bitcoin Cash kennenlernen
+sub: Verstehe elektronisches Peer-to-Peer-Bargeld, seine Geschichte und seine Technologie.
+what:
+  title: Was ist Bitcoin Cash?
+  text: Bitcoin Cash (BCH) ist eine digitale Währung für Peer-to-Peer-Zahlungen. Mit einer Wallet kannst du sie empfangen, halten und senden, ohne ein Konto bei einem zentralen Betreiber zu brauchen. Transaktionen werden auf einer öffentlichen Blockchain festgehalten und von Proof-of-Work-Minern bestätigt. BCH läuft seit August 2017 als eigenes Netzwerk und teilt Bitcoins frühere Transaktionshistorie.
+different:
+  title: Warum ist Bitcoin Cash anders?
+  text: Vergleiche, wie Bitcoin Cash, Bitcoin und Ethereum mit Zahlungen, Skalierung und programmierbarem Geld umgehen. Verstehe die Unterschiede zwischen On-Chain-Transaktionen, Lightning-Kanälen und Ethereum-Rollups – und was sie für Gebühren, Anwendungsdesign und Settlement bedeuten.
+mission:
+  title: Satoshis Mission
+  text: Das Bitcoin-Whitepaper beschreibt elektronisches Bargeld, das direkt zwischen Parteien gesendet werden kann, ohne dass ein Finanzinstitut die Zahlung abwickelt. Seine Proof-of-Work-Kette begegnet dem Double Spending ohne zentrale Transaktionsinstanz. Lies das Originalpapier, um dieses Design zu verstehen, und erkunde dann, wie die BCH-Community die Bargeld-Mission weiterträgt.
+history:
+  title: Vollständige Upgrade-Zeitleiste
+  text: Bitcoin Cash teilt Bitcoins Geschichte vor der Aufspaltung von 2017 und hat sich durch die folgenden Netzwerk-Upgrades weiterentwickelt. In der bestehenden Chronologie findest du Termine, Konsensänderungen und Änderungen der Relay-Policy. Die Zeitleiste hält diese Kategorien auseinander und verlinkt technische Details, wo es sie gibt.
+stack:
+  title: Der vollständige Technologie-Stack
+  text: "Bitcoin Cash verbindet ein Zahlungsnetzwerk mit nativen Token, programmierbaren Contracts und optionalen Privatsphäre-Tools. Seine Technologie hat sich weit über den geerbten Bitcoin-Code hinaus entwickelt: Anwendungen können heute direkt auf BCH Assets tauschen, finanzielle Vereinbarungen durchsetzen und komplexe Beweise verifizieren."

@@ -50,12 +50,12 @@
 {{- $anchor := "" }}
 {{- if in (slice "groups" "developers") $page.Layout }}{{ $anchor = printf "#%s" (index (split .title ".") 1) }}{{ end }}
 {{- range where .items "review" "ne" "needs-review" }}
-{{- $entries = $entries | append (dict "t" .name "x" (printf "%s %s" $group (.desc | default "")) "s" $title "u" (printf "%s%s" $url $anchor)) }}
+{{- $entries = $entries | append (dict "t" .name "x" (printf "%s %s" $group (partial "name.html" (.desc | default ""))) "s" $title "u" (printf "%s%s" $url $anchor)) }}
 {{- end }}
 {{- else if ne .category "resources" }}
 {{- $target := $url }}
 {{- if eq $page.Layout "community" }}{{ $target = printf "%s#%s" $url .category }}{{ end }}
-{{- $entries = $entries | append (dict "t" .name "x" (.desc | default "") "s" $title "u" $target) }}
+{{- $entries = $entries | append (dict "t" .name "x" (partial "name.html" (.desc | default "")) "s" $title "u" $target) }}
 {{- end }}
 {{- end }}
 {{- end }}
@@ -67,13 +67,13 @@
 {{- $kinds := slice }}
 {{- range .devices }}{{ $kinds = $kinds | append (partial "t.html" (printf "wallets.%s.title" .)) }}{{ end }}
 {{- if .cashtokens }}{{ $kinds = $kinds | append "CashTokens" }}{{ end }}
-{{- $entries = $entries | append (dict "t" .name "x" (.desc | default "") "k" (delimit $kinds " ") "s" $title "u" $url) }}
+{{- $entries = $entries | append (dict "t" .name "x" (partial "name.html" (.desc | default "")) "k" (delimit $kinds " ") "s" $title "u" $url) }}
 {{- end }}
 {{- end }}
 
 {{- if eq .Layout "exchanges" }}
 {{- range where hugo.Data.exchanges "review" "ne" "needs-review" }}
-{{- $entries = $entries | append (dict "t" .name "x" (.desc | default "") "k" (partial "t.html" (printf "exchanges.%s.title" .type)) "s" $title "u" $url) }}
+{{- $entries = $entries | append (dict "t" .name "x" (partial "name.html" (.desc | default "")) "k" (partial "t.html" (printf "exchanges.%s.title" .type)) "s" $title "u" $url) }}
 {{- end }}
 {{- end }}
 
@@ -133,7 +133,7 @@
 {{- range partial "ecosystem-entries.html" . }}
 {{- $anchor := printf "%s-%s" .kind .name | anchorize }}
 {{- with .id }}{{ $anchor = printf "entry-%s" . }}{{ end }}
-{{- $entries = $entries | append (dict "t" .name "x" .desc "k" (printf "%s %s" .kind (delimit .categories " ")) "s" $title "u" (printf "%s#%s" $url $anchor)) }}
+{{- $entries = $entries | append (dict "t" .name "x" (partial "name.html" .desc) "k" (printf "%s %s" (partial "name.html" .kind) (delimit .categories " ")) "s" $title "u" (printf "%s#%s" $url $anchor)) }}
 {{- end }}
 {{- end }}
 

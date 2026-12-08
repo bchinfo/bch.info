@@ -1,0 +1,53 @@
+title: Ottieni e usa
+sub: Scegli un portafoglio, ottieni dei BCH e inizia a usarli.
+wallets:
+  title: Scegli un portafoglio
+  text: Scegli le piattaforme e le funzioni che ti servono. Conserva un backup privato della tua frase di recupero e scarica il software dalla sua fonte ufficiale. I tag delle funzionalità indicano un supporto confermato; l'assenza di un tag non significa che una funzione non sia supportata.
+send-receive:
+  title: Invia e ricevi
+  text: Trova il tuo indirizzo di ricezione BCH, condividilo con chi ti paga e controlla il pagamento nel tuo portafoglio.
+exchanges:
+  title: Compra o vendi BCH
+spend:
+  title: Spendi Bitcoin Cash
+  text: Trova un commerciante, verifica che al momento accetti BCH e segui le istruzioni della sua richiesta di pagamento o del checkout. Controlla l'importo, la conversione di valuta e la scadenza del pagamento prima di inviare. Conserva l'ID della transazione per l'assistenza sul pagamento.
+defi:
+  title: Esplora la DeFi
+  text: Le applicazioni BCH usano smart contract per attività come lo scambio di token, la fornitura di liquidità e la copertura (hedging). Parti dalla documentazione dell'applicazione e verificane la disponibilità attuale. Bug nei contratti, scarsa liquidità, oracoli di prezzo e liquidazioni possono causare perdite; la self-custody non elimina questi rischi.
+tokens:
+  title: Esplora i token
+  text: I CashTokens sono asset digitali nativi di Bitcoin Cash, e comprendono token fungibili e NFT. Usa un portafoglio compatibile e il suo indirizzo di ricezione compatibile con i token. Controlla l'ID della categoria del token e le informazioni sull'emittente; il nome o il logo di un token non ne dimostrano l'identità, la garanzia o il valore. Tieni da parte un po' di BCH per le commissioni di transazione.
+use-bitcoin-cash:
+  title: Spendi
+  text: Trova posti dove spendere i tuoi BCH in beni e servizi di tutti i giorni.
+activities:
+  spend:
+    title: Spendi in beni e servizi
+    text: Cerchi un posto dove spendere i tuoi primi BCH? Trova un negozio vicino a te oppure sfoglia online beni, gift card e servizi di viaggio. Verifica che il venditore offra BCH per il tuo acquisto. Al momento di pagare, scansiona la richiesta di pagamento con il tuo portafoglio e conferma l'importo prima di inviare.
+  debit-cards:
+    title: Paga con carta nei negozi e online
+    text: Una carta di debito crypto può permetterti di spendere BCH nei negozi che accettano i normali pagamenti con carta. Il fornitore converte le tue criptovalute e il negozio riceve un pagamento con carta. Confronta le carte, poi verifica le commissioni dell'emittente, la disponibilità nel tuo paese e se puoi selezionare BCH per le spese. Coinbase Card è un esempio.
+  merchant-maps:
+    title: Trova un negozio vicino a te
+    text: Esplora una mappa della tua zona prima di uscire. Sulla mappa di Cryptwerk, cerca Bitcoin Cash tra le opzioni di pagamento di ciascun negozio. Quando ci vai, chiedi al negozio di confermare che accetta BCH.
+  spending-directories:
+    title: Trova dove spendere online
+    text: Sfoglia per categoria gli elenchi BCH di Cryptwerk, oppure usa la directory di BitPay per trovare negozi e gift card. Verifica quali opzioni di pagamento sono disponibili per il tuo ordine.
+spending-close: Questi sono solo esempi. Continua a esplorare le mappe, le directory e i link della community per trovare altri posti dove spendere Bitcoin Cash.
+discover: Scopri altri progetti BCH
+token-guidance:
+  wallet: Prima di ricevere token, verifica che la versione del portafoglio che hai installato supporti CashTokens sul tuo dispositivo. Tra gli esempi ci sono Electron Cash, Selene Wallet, Cashonize, Paytaca e OPTN Wallet. Anche altri portafogli potrebbero supportarli.
+  address: Nella schermata Ricevi del tuo portafoglio, scegli l'indirizzo di ricezione o il codice QR per CashTokens. L'indirizzo BCH ordinario e il suo equivalente compatibile con i token puntano alla stessa destinazione su Bitcoin Cash. Il formato compatibile con i token dice a chi invia che il destinatario è in grado di gestire i token. Un portafoglio che segue lo standard CashTokens rifiuterà di inviare token a un indirizzo BCH ordinario.
+  transfer: Se una transazione ha comunque consegnato dei token a un indirizzo BCH ordinario, il formato dell'indirizzo da solo non li distrugge. Controlla l'ID della transazione in un explorer che supporta CashTokens. Se i token sono ancora lì, per spenderli servono un software che supporti CashTokens e il controllo di quell'indirizzo. Per un deposito su un exchange, contatta l'exchange indicando l'ID della transazione. Solo l'exchange controlla l'indirizzo e può dire se è in grado di accreditare i token.
+tokens-defi:
+  title: Token e DeFi
+  text: Bitcoin Cash ha un ecosistema DeFi piccolo ma in crescita. CashTokens e le più recenti funzionalità per gli smart contract permettono agli sviluppatori di costruire exchange, marketplace e app di prestito direttamente su BCH. Ecco quattro punti da cui partire.
+  projects: Scambia, colleziona o prendi in prestito
+  receive: Ricevi CashTokens nel tuo portafoglio
+  choose: Scegli un portafoglio compatibile
+  address: Condividi il tuo indirizzo di ricezione per i token
+  transfer: Hai già inviato token a un normale indirizzo BCH?
+  cauldron: Esplora coppie di trading di token e pool di liquidità su Bitcoin Cash.
+  cashmint: Sfoglia gli NFT e scopri le collezioni emesse su BCH.
+  guanaco-dex: Confronta le coppie di token ed esplora un secondo exchange BCH.
+  paryonusd: Scopri come le persone usano BCH come collaterale per prendere in prestito un token denominato in dollari.

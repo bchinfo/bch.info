@@ -1,6 +1,22 @@
 ---
 title: Giełdy
 sub: Kup Bitcoin Cash
+guide: Bitcoin Cash obsługuje ponad 100 giełd na całym świecie. Nasza lista giełd to starannie dobrany wybór i nie jest wyczerpująca. Porównaj usługi dostępne w twoim kraju, ich opłaty, metody płatności i zasady wypłat. Przy wypłacie wybierz natywny Bitcoin Cash (BCH) i sprawdź adres odbiorczy. Konto na giełdzie i portfel, w którym to ty trzymasz klucze, różnią się tym, kto przechowuje środki.
+full-list-start: Aby zobaczyć pełną listę,
+full-list-link: kliknij tutaj
+full-list-end: (lista niezweryfikowana przez tę stronę).
+search: Szukaj giełd po nazwie
+type: Typ
+none: Żadna giełda nie pasuje do tych filtrów.
+centralized:
+  title: Giełdy scentralizowane
+  sub: Załóż konto i handluj, często w swojej lokalnej walucie
+swap:
+  title: Serwisy swap
+  sub: Wymień inną kryptowalutę na BCH
+p2p:
+  title: Giełdy peer-to-peer
+  sub: Handluj bezpośrednio z innymi ludźmi
 recommended: Rekomendowane giełdy
 kraken:
   desc: Kraken działa w Ameryce Północnej i Europie.

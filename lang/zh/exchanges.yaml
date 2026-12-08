@@ -1,6 +1,22 @@
 ---
 title: 交易所
 sub: 购入Bitcoin Cash
+guide: 全球有 100 多家交易所支持 Bitcoin Cash。我们的交易所列表是精选的，并不完整。请比较你所在国家可用的服务，以及它们的手续费、支付方式和提币规则。提币时，请选择原生 Bitcoin Cash (BCH)，并核对收款地址。交易所账户与你自己掌握密钥的钱包，托管方式并不相同。
+full-list-start: 如需完整列表，
+full-list-link: 请点击这里
+full-list-end: （本网站未经核实）。
+search: 按名称搜索交易所
+type: 类型
+none: 没有符合这些筛选条件的交易所。
+centralized:
+  title: 中心化交易所
+  sub: 开立账户进行交易，通常支持你的本地货币
+swap:
+  title: 兑换服务
+  sub: 把其他加密货币兑换成 BCH
+p2p:
+  title: 点对点交易所
+  sub: 直接与他人交易
 recommended: 交易所推荐
 kraken:
   desc: Kraken在北美与欧洲营运。

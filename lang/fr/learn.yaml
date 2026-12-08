@@ -1,0 +1,17 @@
+title: Découvrir Bitcoin Cash
+sub: Comprenez l'argent électronique pair-à-pair, son histoire et sa technologie.
+what:
+  title: Qu'est-ce que Bitcoin Cash ?
+  text: Bitcoin Cash (BCH) est une monnaie numérique pour les paiements pair-à-pair. Un portefeuille vous permet de la recevoir, de la détenir et de l'envoyer sans avoir besoin d'un compte auprès d'un opérateur central. Les transactions sont enregistrées sur une blockchain publique et confirmées par des mineurs au moyen de la preuve de travail. BCH fonctionne comme un réseau distinct depuis août 2017 et partage l'historique de transactions antérieur de Bitcoin.
+different:
+  title: Pourquoi Bitcoin Cash est-il différent ?
+  text: Comparez la façon dont Bitcoin Cash, Bitcoin et Ethereum gèrent les paiements, le passage à l'échelle et la monnaie programmable. Comprenez les différences entre les transactions on-chain, les canaux Lightning et les rollups d'Ethereum, et ce qu'elles impliquent pour les frais, la conception des applications et le règlement.
+mission:
+  title: La mission de Satoshi
+  text: Le whitepaper de Bitcoin décrit un argent électronique qui peut être envoyé directement d'une partie à une autre sans qu'une institution financière traite le paiement. Sa chaîne à preuve de travail répond au problème de la double dépense sans autorité centrale de transaction. Lisez le document original pour comprendre cette conception, puis découvrez comment la communauté BCH poursuit la mission de l'argent électronique.
+history:
+  title: Historique complet des mises à jour
+  text: Bitcoin Cash partage l'histoire de Bitcoin d'avant la scission de 2017 et s'est développé au fil des mises à jour du réseau qui ont suivi. Explorez la chronologie existante pour retrouver les dates, les changements de consensus et les changements des règles de relais. La chronologie distingue ces catégories et renvoie aux détails techniques lorsqu'ils sont disponibles.
+stack:
+  title: La pile technologique complète
+  text: "Bitcoin Cash associe un réseau de paiement à des jetons natifs, des contrats programmables et des outils de confidentialité facultatifs. Sa technologie s'est développée bien au-delà du code Bitcoin dont elle a hérité : les applications peuvent désormais échanger des actifs, faire respecter des accords financiers et vérifier des preuves complexes directement sur BCH."

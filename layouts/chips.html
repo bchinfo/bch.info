@@ -13,7 +13,7 @@
 		<div class="tag-row" id="chip-tags">
 			<button class="tag is-active" type="button" data-tag="">{{ partial "t.html" "chips.all" }}</button>
 			{{- range $tags }}
-				<button class="tag" type="button" data-tag="{{ . }}">{{ replace . "-" " " }}</button>
+				<button class="tag" type="button" data-tag="{{ . }}">{{ partial "name.html" (replace . "-" " ") }}</button>
 			{{- end }}
 		</div>
 	{{- end }}
@@ -37,7 +37,9 @@
 						<td class="nowrap">{{ .lastUpdated }}</td>
 						<td>{{ partial "t.html" (printf "chips.values.%s" (lower .consensus)) }}</td>
 						<td>{{ partial "t.html" (printf "chips.values.%s" (lower .activated)) }}</td>
-						<td>{{ delimit $own ", " }}</td>
+						{{- $shown := slice }}
+						{{- range $own }}{{ $shown = $shown | append (partial "name.html" (replace . "-" " ")) }}{{ end }}
+						<td>{{ delimit $shown ", " }}</td>
 					</tr>
 				{{- end }}
 			</tbody>

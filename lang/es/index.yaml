@@ -11,6 +11,10 @@ upgrade:
   p1: La red Bitcoin Cash llevará a cabo su actualización programada el 15 de Noviembre de 2020. La mayoría de los usuarios no deberían verse afectados, pero recomendamos seguir las instrucciones de actualización de sus correspondiente aplicaciones o proveedores de servicios.
   p2: Los operadores y desarrolladores de nodos que mantienen librerías SPV necesitarán actualizar su software.
   btn: Ver notas de actualización
+permissionless: Sin permisos
+programmable: Programable
+scalable: Escalable
+bitcoin-design: El diseño de Bitcoin
 overdraft: Sin sobregiros
 border: Sin fronteras
 chargeback: Sin contracargos
@@ -19,7 +23,7 @@ pools-exch: Pools y Sitios de Cambio
 run: Corre un nodo completo
 upgrade-node: Actualiza tu nodo
 box:
-  intro: Bitcoin Cash lleva consigo tanto la misión original de Satoshi, el efectivo electrónico entre pares, como la cadena ininterrumpida de Bitcoin desde el Génesis.
+  intro: Bitcoin Cash lleva consigo tanto la misión original de Satoshi, el **efectivo electrónico entre pares**, como la cadena ininterrumpida de Bitcoin desde el Génesis.
   kings: No toleramos reyes ni amos.
   kings-link: Historia
   transact: No elegimos quién puede hacer transacciones.
@@ -27,3 +31,58 @@ box:
   middlemen: No creemos en los intermediarios ni en la custodia.
   middlemen-link: UTXO Script
   closing: "Bitcoin es dinero en efectivo, es [fácil de usar], es [confiable], [lleva la antorcha de Satoshi] y es *libertad*."
+use-sub: Haz un pago o encuentra dónde gastar BCH
+mission: Misión
+what-is-bch: Qué es Bitcoin Cash
+heritage:
+  title: Herencia de Bitcoin
+  genesis:
+    value: "2009"
+    caption: Bloque génesis compartido con Bitcoin
+  operation:
+    value: "2017"
+    caption: Nace la red BCH
+  exchanges:
+    value: "+100"
+    caption: sitios de cambio operan con BCH
+features:
+  title: Hecho para ser efectivo electrónico
+  bitcoin:
+    title: El diseño de Bitcoin
+    text: BCH conserva el modelo UTXO de Bitcoin y su límite de oferta de 21 millones de monedas.
+  privacy:
+    title: Privacidad a elección
+    text: CashFusion hace más difícil rastrear los pagos. Hay investigadores que exploran nuevas herramientas de privacidad con pruebas de conocimiento cero.
+  contracts:
+    title: Efectivo programable
+    text: Los contratos inteligentes pueden liberar fondos según las condiciones acordadas. CashTokens permite que esos contratos trabajen con tokens y NFT.
+  payments:
+    title: Pagos rápidos que escalan
+    text: Paga en segundos con comisiones que suelen ser inferiores a un centavo. La capacidad de los bloques se ajusta a medida que crece el uso de la red.
+  one-chain:
+    title: Una sola cadena para efectivo y tokens
+    text: Una sola transacción puede mover BCH, transferir tokens y hacer cumplir las reglas de un intercambio.
+  decentralized:
+    title: Una red sin un dueño único
+    text: Cualquiera puede correr un nodo y comprobar por su cuenta que las transacciones siguen las reglas de la red.
+timeline:
+  title: Actualizaciones de red
+  headline: Actualizada a la vista de todos, una vez al año.
+  genesis: Primer bloque
+  fork: Bifurcación de bloques grandes
+  tokens: CashTokens
+  adaptive: Bloques adaptativos
+  vm: Límites de la VM, BigInts
+  loops: Bucles, funciones
+  now: Ahora
+  payment: Pagos más rápidos
+  cta: Cronología completa de actualizaciones
+ecosystem:
+  title: Explora el ecosistema
+  explorers: Exploradores de bloques
+  exchanges: Sitios de cambio
+  wallets: Carteras
+  defi: DeFi y CashTokens
+  apps: Juegos y redes sociales
+  tools: Herramientas e infraestructura
+exchange-evidence: Ver listados de mercados
