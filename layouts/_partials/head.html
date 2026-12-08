@@ -2,7 +2,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{- $title := site.Title -}}
 {{- if not .IsHome }}{{ $title = printf "%s | %s" (partial "title.html" .) site.Title }}{{ end }}
-{{- $description := .Description | default (partial "t.html" "index.desc") }}
+{{- /* The description is the line under the page's title, when it has one. */}}
+{{- $description := .Description }}
+{{- if not $description }}{{ with .Params.subKey }}{{ $description = partial "t.html" . | plainify | htmlUnescape }}{{ end }}{{ end }}
+{{- $description = $description | default (partial "t.html" "index.desc") }}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $description }}">
 <meta name="author" content="{{ site.Params.author }}">
