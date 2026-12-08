@@ -359,48 +359,47 @@ svg {
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
 }
 
-/* The menus fade and move a few pixels into place when they open, and fade
-   out when they close (closing only where the browser can animate it). Only
-   opacity and transform change, so the page is not laid out again. */
+/* The menus fade and move a few pixels into place when they open, and back
+   when they close (closing only where the browser can keep them shown while
+   they fade). One transition does both, so a menu that is clicked again while
+   it moves turns round from where it is. Only opacity and transform change, so
+   the page is not laid out again. */
 
 @media (prefers-reduced-motion: no-preference) {
-  .nav-group[open] > .nav-menu,
-  .menu-toggle[open] > .menu-panel {
-    animation: menu-in 0.14s cubic-bezier(0.2, 0.8, 0.2, 1);
+  .nav-menu,
+  .menu-panel {
+    opacity: 0;
+    transform: translateY(var(--menu-shift, -6px));
+    pointer-events: none;
+    transition:
+      opacity 0.1s ease-in,
+      transform 0.1s ease-in;
   }
 
-  .lang-picker--up[open] > .nav-menu {
-    animation-name: menu-in-up;
+  .lang-picker--up {
+    --menu-shift: 6px;
+  }
+
+  .nav-group[open] > .nav-menu,
+  .menu-toggle[open] > .menu-panel {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    transition-duration: 0.14s;
+    transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  @starting-style {
+    .nav-group[open] > .nav-menu,
+    .menu-toggle[open] > .menu-panel {
+      opacity: 0;
+      transform: translateY(var(--menu-shift, -6px));
+    }
   }
 
   .nav-group::details-content,
   .menu-toggle::details-content {
-    opacity: 0;
-    pointer-events: none;
-    transition:
-      opacity 0.1s ease-in,
-      content-visibility 0.1s allow-discrete;
-  }
-
-  .nav-group[open]::details-content,
-  .menu-toggle[open]::details-content {
-    opacity: 1;
-    pointer-events: auto;
-    transition: none;
-  }
-}
-
-@keyframes menu-in {
-  from {
-    opacity: 0;
-    transform: translateY(-6px);
-  }
-}
-
-@keyframes menu-in-up {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
+    transition: content-visibility 0.1s allow-discrete;
   }
 }
 
