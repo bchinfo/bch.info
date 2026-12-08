@@ -42,7 +42,7 @@ disableKinds = ["taxonomy", "term"]
 [params]
   author = "The Bitcoin Cash Community"
   github = "https://github.com/bchinfo/bch.info"
-  image = "/img/thumbnail.png"
+  image = "/img/share.png"
 
 # The specifications and upgrade pages are written as HTML files in content/.
 [security]
