@@ -163,6 +163,10 @@
     } else if (event.key === "Enter" && list.children[active]) {
       event.preventDefault();
       list.children[active].click();
+    } else if (event.key === "Escape") {
+      // A search field clears its text on Escape before the box gets to close.
+      event.preventDefault();
+      dialog.close();
     }
   });
 
