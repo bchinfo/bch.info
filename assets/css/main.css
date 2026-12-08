@@ -759,6 +759,10 @@ li .ext-icon {
   display: block;
 }
 
+.site-header--tight .site-actions__cta {
+  display: none;
+}
+
 /* The search button inside the menu panel, shown on phones only. */
 
 .menu-search {
@@ -1091,9 +1095,11 @@ li .ext-icon {
 }
 
 .strip span {
+  min-width: 0;
   padding: 16px 8px;
   padding-inline-start: clamp(16px, 4vw, 40px);
   text-align: center;
+  overflow-wrap: anywhere;
 }
 
 .strip b {
@@ -2064,6 +2070,11 @@ a.box__row:hover {
   letter-spacing: -0.045em;
   line-height: 1;
   text-wrap: balance;
+  /* A very long word, as some languages have, breaks instead of running off
+     the screen. */
+  overflow-wrap: break-word;
+  hyphens: auto;
+  hyphenate-limit-chars: 16 6 6;
 }
 
 .page-head__sub {
@@ -3115,6 +3126,12 @@ a.opt {
   color: var(--green-text);
 }
 
+@media (max-width: 640px) {
+  .jump-link {
+    white-space: normal;
+  }
+}
+
 .jump-link:hover {
   color: var(--fg);
 }
@@ -3272,6 +3289,8 @@ a.opt {
   font-size: 22px;
   letter-spacing: -0.03em;
   line-height: 1.25;
+  /* A long name without spaces, such as an opcode, wraps on a phone. */
+  overflow-wrap: anywhere;
 }
 
 .up-link {
@@ -3703,3 +3722,22 @@ a.opt {
 /* Approved mint coin markers in the homepage principles strip. */
 .strip > span { display: flex; align-items: center; gap: 10px; }
 .strip .principle-mint-coin { display: block; flex: 0 0 24px; width: 24px; height: 24px; }
+
+/* Room for the longer words of some languages on a small phone. */
+
+@media (max-width: 380px) {
+  .strip {
+    font-size: 12px;
+  }
+
+  .strip > span {
+    gap: 8px;
+    padding-inline: 12px 6px;
+  }
+}
+
+@media (max-width: 340px) {
+  .strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

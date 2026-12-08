@@ -18,12 +18,16 @@
   var actions = header.querySelector(".site-actions");
 
   function fitHeader() {
-    header.classList.remove("site-header--compact");
-    if (!nav.offsetParent) return;
+    header.classList.remove("site-header--compact", "site-header--tight");
     var line = brand.getBoundingClientRect().bottom;
-    var wraps = nav.getBoundingClientRect().top >= line || actions.getBoundingClientRect().top >= line ||
-      nav.lastElementChild.offsetTop > nav.firstElementChild.offsetTop;
-    header.classList.toggle("site-header--compact", wraps);
+    if (nav.offsetParent) {
+      var wraps = nav.getBoundingClientRect().top >= line || actions.getBoundingClientRect().top >= line ||
+        nav.lastElementChild.offsetTop > nav.firstElementChild.offsetTop;
+      header.classList.toggle("site-header--compact", wraps);
+    }
+    // When the buttons still do not fit beside the logo, the call to action
+    // goes, as on a phone.
+    header.classList.toggle("site-header--tight", actions.getBoundingClientRect().top >= line);
   }
   fitHeader();
   window.addEventListener("resize", fitHeader);
