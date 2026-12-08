@@ -23,7 +23,7 @@
 {{- end }}
 
 {{- range where site.Pages "Kind" "in" (slice "page" "section") }}
-{{- if and (not .Params.redirectTo) (or (ne .Section "news") (eq .Kind "section")) }}
+{{- if and (not .Params.redirectTo) (not .Sitemap.Disable) (or (ne .Section "news") (eq .Kind "section")) }}
 {{- $page := . }}
 {{- $title := partial "title.html" . }}
 {{- $url := .RelPermalink }}

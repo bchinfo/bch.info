@@ -1,0 +1,67 @@
+# Presentation and relationships only. Explanations live in lang/en/technology-stack.yaml.
+# Existing project inventories remain canonical; this is not another directory.
+- id: core
+  icon: chip
+  components:
+    - id: cashvm
+      icon: chip
+      connections: [cashscript, cashtokens, utxos]
+      links:
+        - name: Upgrade history
+          url: /upgrade-history/
+    - id: cashtokens
+      icon: token
+      connections: [cashvm, cashscript]
+      links:
+        - name: CashTokens
+          url: https://cashtokens.org/
+    - id: utxos
+      icon: chain
+      connections: [cashvm, cashtokens]
+      links:
+        - name: CashScript documentation
+          url: https://cashscript.org/docs/
+- id: middleware
+  icon: layers
+  components:
+    - id: cashscript
+      icon: document
+      connections: [cashvm, cashtokens, infrastructure]
+      links:
+        - name: CashScript
+          url: https://cashscript.org/docs/
+    - id: cashfusion
+      icon: shield
+      connections: [payments]
+      links:
+        - name: CashFusion
+          url: https://cashfusion.org/
+    - id: infrastructure
+      icon: layers
+      connections: [cashscript, cashvm]
+      links:
+        - name: Developer resources
+          url: /developers/
+    - id: cryptography
+      icon: lock
+      connections: [cashvm]
+      links:
+        - name: Quantumroot
+          url: https://bitcoincashresearch.org/t/quantumroot-quantum-secure-vaults-for-bitcoin-cash/1663
+        - name: Shielded-payment preview
+          url: https://bitcoincashresearch.org/t/hush-your-money-introducing-shielded-stablecoin-payments-for-bitcoin/2666
+- id: scale
+  icon: expand
+  components:
+    - id: abla
+      icon: expand
+      connections: [cashvm, cashtokens, payments]
+      links:
+        - name: ABLA specification
+          url: https://gitlab.com/0353F40E/ebaa
+    - id: payments
+      icon: clock
+      connections: [utxos, abla]
+      links:
+        - name: FABLOUS specification
+          url: https://gitlab.com/0353F40E/fablous
