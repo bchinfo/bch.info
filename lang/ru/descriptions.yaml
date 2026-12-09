@@ -272,6 +272,8 @@
   Инфраструктура контрактов и ресурсы для разработчиков, созданные для Bitcoin Cash.
 "Create distributable BCH paper wallets with reclaimable unclaimed balances.":
   Создавайте бумажные кошельки BCH для раздачи с возможностью вернуть невостребованные средства.
+"Crowdfunding on Bitcoin Cash where a smart contract holds the pledges. The creator is paid only if the goal is met, otherwise backers are refunded.":
+  Краудфандинг на Bitcoin Cash, в котором взносы хранит смарт-контракт. Создатель получает средства, только если цель достигнута, иначе взносы возвращаются тем, кто их внёс.
 "Crypto conversion service offering BCH routes; check current pairs, quotes and availability.":
   Сервис конвертации криптовалют с маршрутами BCH; проверяйте актуальные пары, котировки и доступность.
 "Crypto conversion service with BCH pairs; check current maintenance notices and availability.":

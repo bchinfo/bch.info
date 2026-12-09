@@ -272,6 +272,8 @@
   Bitcoin Cash向けに作られたコントラクトインフラと開発者向けリソース。
 "Create distributable BCH paper wallets with reclaimable unclaimed balances.":
   受け取られなかった残高を回収できる、配布用のBCHペーパーウォレットを作成します。
+"Crowdfunding on Bitcoin Cash where a smart contract holds the pledges. The creator is paid only if the goal is met, otherwise backers are refunded.":
+  スマートコントラクトが支援金を保持する、Bitcoin Cash上のクラウドファンディング。目標額に達した場合にのみ作成者に支払われ、達しなければ支援者に返金されます。
 "Crypto conversion service offering BCH routes; check current pairs, quotes and availability.":
   BCHのルートを提供する暗号通貨の交換サービス。現在のペア、見積もり、提供状況を確認してください。
 "Crypto conversion service with BCH pairs; check current maintenance notices and availability.":

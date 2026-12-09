@@ -272,6 +272,8 @@
   โครงสร้างพื้นฐานด้าน contract และแหล่งข้อมูลสำหรับนักพัฒนาที่สร้างมาเพื่อ Bitcoin Cash
 "Create distributable BCH paper wallets with reclaimable unclaimed balances.":
   สร้างกระเป๋ารูปแบบกระดาษของ BCH สำหรับแจกจ่าย โดยเรียกคืนยอดที่ไม่มีผู้มารับได้
+"Crowdfunding on Bitcoin Cash where a smart contract holds the pledges. The creator is paid only if the goal is met, otherwise backers are refunded.":
+  คราวด์ฟันดิงบน Bitcoin Cash ที่ Smart Contract เป็นผู้ถือเงินสนับสนุน ผู้สร้างแคมเปญจะได้รับเงินก็ต่อเมื่อถึงเป้าหมาย มิฉะนั้นผู้สนับสนุนจะได้รับเงินคืน
 "Crypto conversion service offering BCH routes; check current pairs, quotes and availability.":
   บริการแปลงคริปโตที่มีเส้นทางของ BCH โปรดตรวจสอบคู่เทรด ราคาเสนอ และความพร้อมให้บริการในปัจจุบัน
 "Crypto conversion service with BCH pairs; check current maintenance notices and availability.":

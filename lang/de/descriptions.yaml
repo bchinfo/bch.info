@@ -272,6 +272,8 @@
   Contract-Infrastruktur und Entwickler-Ressourcen, gebaut für Bitcoin Cash.
 "Create distributable BCH paper wallets with reclaimable unclaimed balances.":
   Erstelle verteilbare BCH-Paper-Wallets, deren nicht abgeholtes Guthaben sich zurückholen lässt.
+"Crowdfunding on Bitcoin Cash where a smart contract holds the pledges. The creator is paid only if the goal is met, otherwise backers are refunded.":
+  Crowdfunding auf Bitcoin Cash, bei dem ein Smart Contract die zugesagten Beträge hält. Der Initiator wird nur ausgezahlt, wenn das Ziel erreicht wird, andernfalls erhalten die Unterstützer ihr Geld zurück.
 "Crypto conversion service offering BCH routes; check current pairs, quotes and availability.":
   Krypto-Umtauschdienst mit BCH-Routen; prüfe aktuelle Paare, Angebote und Verfügbarkeit.
 "Crypto conversion service with BCH pairs; check current maintenance notices and availability.":

@@ -127,6 +127,15 @@
   review: source-checked
   sources:
   - https://flipstarter.cash/
+- name: FundMe.Cash
+  url: https://fundme.cash/
+  category: funding
+  desc: Crowdfunding on Bitcoin Cash where a smart contract holds the pledges. The
+    creator is paid only if the goal is met, otherwise backers are refunded.
+  checked: '2026-12-09'
+  review: source-checked
+  sources:
+  - https://fundme.cash/
 - name: Awesome Bitcoin Cash
   url: https://awesomebitcoin.cash/
   desc: A curated collection of Bitcoin Cash projects and developer resources.

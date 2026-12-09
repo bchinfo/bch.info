@@ -272,6 +272,8 @@
   为 Bitcoin Cash 打造的合约基础设施和开发者资源。
 "Create distributable BCH paper wallets with reclaimable unclaimed balances.":
   创建可分发的 BCH 纸上钱包，无人领取的余额可以收回。
+"Crowdfunding on Bitcoin Cash where a smart contract holds the pledges. The creator is paid only if the goal is met, otherwise backers are refunded.":
+  Bitcoin Cash 上的众筹，由智能合约保管支持者的资金。只有达到目标时发起人才能收到款项，否则资金将退还给支持者。
 "Crypto conversion service offering BCH routes; check current pairs, quotes and availability.":
   提供 BCH 路线的加密货币兑换服务；请查看当前的交易对、报价和可用性。
 "Crypto conversion service with BCH pairs; check current maintenance notices and availability.":
