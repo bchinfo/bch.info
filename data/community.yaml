@@ -99,7 +99,7 @@
   review: source-checked
   sources:
   - https://bliss.cash/2026
-  category: social
+  category: organizations
 - name: BCH-1
   url: https://www.bch-1.org/
   category: organizations
