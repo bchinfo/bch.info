@@ -1,25 +1,5 @@
 [
   {
-    "id": "bchd",
-    "category": "nodes",
-    "logo_key": "bchd",
-    "source_refs": [
-      "source-row-0002",
-      "source-row-0135",
-      "source-row-0274",
-      "source-row-0790",
-      "source-row-0791",
-      "source-row-0792",
-      "source-row-1035"
-    ],
-    "source_entity_id": "existing-nodes-bchd",
-    "canonical_ref": {
-      "inventory": "nodes",
-      "name": "BCHD"
-    },
-    "url": "https://bchd.cash/"
-  },
-  {
     "id": "bitcoin-cash-node-bchn",
     "category": "nodes",
     "logo_key": "bitcoin-cash-node-bchn",
@@ -38,6 +18,26 @@
       "name": "Bitcoin Cash Node (BCHN)"
     },
     "url": "https://bitcoincashnode.org/"
+  },
+  {
+    "id": "bchd",
+    "category": "nodes",
+    "logo_key": "bchd",
+    "source_refs": [
+      "source-row-0002",
+      "source-row-0135",
+      "source-row-0274",
+      "source-row-0790",
+      "source-row-0791",
+      "source-row-0792",
+      "source-row-1035"
+    ],
+    "source_entity_id": "existing-nodes-bchd",
+    "canonical_ref": {
+      "inventory": "nodes",
+      "name": "BCHD"
+    },
+    "url": "https://bchd.cash/"
   },
   {
     "id": "knuth",
