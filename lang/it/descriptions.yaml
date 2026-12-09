@@ -106,8 +106,6 @@
   Un framework per sviluppatori per costruire applicazioni sulla rete UTXO di BCH.
 "A directory of Bitcoin Cash applications, tools and learning resources.":
   Una directory di applicazioni, strumenti e risorse didattiche su Bitcoin Cash.
-"A full-node implementation for validating and relaying Bitcoin Cash transactions and blocks.":
-  Un'implementazione di nodo completo per validare e inoltrare transazioni e blocchi di Bitcoin Cash.
 "A hardware signing device for BCH and other supported assets, used with companion software.":
   Un dispositivo hardware di firma per BCH e altri asset supportati, da usare con il software associato.
 "A liquidity protocol for native cross-chain swaps, including BCH routes.":
@@ -364,6 +362,8 @@
   Risorse software per costruire applicazioni su Bitcoin Cash.
 "Technical introduction and specifications for native BCH tokens.":
   Introduzione tecnica e specifiche dei token nativi di BCH.
+"The default node for miners and newcomers looking to run nodes right now.":
+  Il nodo predefinito per i miner e i nuovi arrivati che vogliono gestire nodi adesso.
 "The project documents a mainnet registry and lists the public mainnet app as coming soon.":
   Il progetto documenta un registro su mainnet e indica come in arrivo l'app pubblica su mainnet.
 "Third-party BCH RPC-over-HTTP service and API reference.":

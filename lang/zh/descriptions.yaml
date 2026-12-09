@@ -106,8 +106,6 @@
   一个开发者框架，用于在 BCH UTXO 网络上构建应用。
 "A directory of Bitcoin Cash applications, tools and learning resources.":
   收录 Bitcoin Cash 应用、工具和学习资源的目录。
-"A full-node implementation for validating and relaying Bitcoin Cash transactions and blocks.":
-  一个全节点实现，用于验证和转发 Bitcoin Cash 交易和区块。
 "A hardware signing device for BCH and other supported assets, used with companion software.":
   一款硬件签名设备，支持 BCH 和其他受支持的资产，需搭配配套软件使用。
 "A liquidity protocol for native cross-chain swaps, including BCH routes.":
@@ -364,6 +362,8 @@
   用于在 Bitcoin Cash 上构建应用的软件资源。
 "Technical introduction and specifications for native BCH tokens.":
   原生 BCH 代币的技术介绍和规范。
+"The default node for miners and newcomers looking to run nodes right now.":
+  面向矿工和想立即运行节点的新手的默认节点。
 "The project documents a mainnet registry and lists the public mainnet app as coming soon.":
   该项目的文档记载了一个主网注册表，并把面向公众的主网应用列为即将推出。
 "Third-party BCH RPC-over-HTTP service and API reference.":

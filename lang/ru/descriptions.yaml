@@ -106,8 +106,6 @@
   Фреймворк для разработки приложений в UTXO-сети BCH.
 "A directory of Bitcoin Cash applications, tools and learning resources.":
   Каталог приложений, инструментов и обучающих ресурсов Bitcoin Cash.
-"A full-node implementation for validating and relaying Bitcoin Cash transactions and blocks.":
-  Реализация полной ноды для проверки и ретрансляции транзакций и блоков Bitcoin Cash.
 "A hardware signing device for BCH and other supported assets, used with companion software.":
   Аппаратное устройство для подписи, которое поддерживает BCH и другие активы и работает вместе с сопутствующим ПО.
 "A liquidity protocol for native cross-chain swaps, including BCH routes.":
@@ -364,6 +362,8 @@
   Программные ресурсы для создания приложений на Bitcoin Cash.
 "Technical introduction and specifications for native BCH tokens.":
   Техническое введение и спецификации нативных токенов BCH.
+"The default node for miners and newcomers looking to run nodes right now.":
+  Нода по умолчанию для майнеров и новичков, которые хотят запускать ноды уже сейчас.
 "The project documents a mainnet registry and lists the public mainnet app as coming soon.":
   Проект описывает реестр в основной сети и указывает, что публичное приложение для основной сети скоро появится.
 "Third-party BCH RPC-over-HTTP service and API reference.":
