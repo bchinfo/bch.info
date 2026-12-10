@@ -14,12 +14,6 @@
 [context.branch-deploy]
   command = "hugo --gc --minify --baseURL $DEPLOY_PRIME_URL"
 
-[[redirects]]
-  from = "/:lang/technology-stack/"
-  to = "/:lang/technology/"
-  status = 301
-  force = true
-
 # Images and downloads used to live under /static/.
 [[redirects]]
   from = "/static/*"
