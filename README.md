@@ -18,7 +18,7 @@
 
 ### 💻 Run the development server
 
-The site is built with [Hugo](https://gohugo.io). Install Hugo 0.170 or newer, then run:
+The site is built with [Hugo](https://gohugo.io). Install the version pinned in [`netlify.toml`](netlify.toml), then run:
 
 ```shell
 hugo server
