@@ -1,0 +1,63 @@
+{{ define "main" }}
+{{ with resources.Get "css/technology.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{ end }}
+<div class="technology">
+	{{ partial "page-head.html" . }}
+	<section class="section tech-overview padded">
+		<div>
+			<p>{{ partial "t.html" "technology.intro-1" }}</p>
+			<p>{{ partial "t.html" "technology.intro-2" }}</p>
+		</div>
+		<figure>
+			<figcaption><strong id="technology-map-name">{{ partial "t.html" "technology.map-name" }}</strong><span>{{ partial "t.html" "technology.map-hint" }}</span></figcaption>
+			{{ partial "technology-map.html" . }}
+		</figure>
+	</section>
+	{{ range hugo.Data.technology }}
+	<div class="hatch" aria-hidden="true"></div>
+	<section class="section tech-layer" id="{{ .id }}" tabindex="-1" aria-labelledby="{{ .id }}-title">
+		<div class="section__head">
+			<div><span class="tech-number">{{ partial "t.html" (print "technology." .number) }}</span>
+				<h2 id="{{ .id }}-title">{{ partial "t.html" (printf "technology.%s-title" .id) }}</h2>
+				<p>{{ partial "t.html" (printf "technology.%s-intro" .id) }}</p>
+			</div>
+		</div>
+		<div class="tech-components">
+			{{ range .cards }}
+			{{ $key := print "technology." .id "-" }}
+			<article class="tech-component" id="{{ .id }}" tabindex="-1" aria-labelledby="{{ .id }}-title">
+				<div class="tech-component-head">
+					<span class="tech-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="{{ index hugo.Data.upgrade_icons .icon }}"/></svg></span>
+					<div><h3 id="{{ .id }}-title">{{ partial "t.html" (print $key "title") }}</h3><p class="tech-sub">{{ partial "t.html" (print $key "subtitle") }}</p></div>
+				</div>
+				<p class="tech-lead">{{ partial "t.html" (print $key "lead") }}</p>
+				<details class="tech-details">
+					<summary>{{ partial "t.html" (print $key "summary") }} <span aria-hidden="true">+</span></summary>
+					<div class="tech-detail-body">
+						{{ range .paragraphs }}<p>{{ partial "t.html" (print "technology." .) | safeHTML }}</p>{{ end }}
+						<div class="tech-reference-links">
+							{{ range .links }}<a href="{{ partial "nav-href.html" . }}"{{ if hasPrefix .url "https://" }} target="_blank" rel="noopener"{{ end }}>{{ partial "t.html" (print "technology." .label) }} {{ if hasPrefix .url "https://" }}{{ partial "ext-icon.html" . }}{{ else }}<span aria-hidden="true">→</span>{{ end }}</a>{{ end }}
+						</div>
+					</div>
+				</details>
+			</article>
+			{{ end }}
+		</div>
+	</section>
+	{{ end }}
+	<div class="hatch" aria-hidden="true"></div>
+	<section class="section padded tech-cta">
+		<h2>{{ partial "t.html" "technology.cta" }}</h2>
+		<div class="btn-row">
+			<a class="btn btn--primary" href="{{ "developers/" | relLangURL }}">{{ partial "t.html" "technology.developer-page" }}</a>
+			<a class="btn btn--outline" href="https://bitcoincashresearch.org/" target="_blank" rel="noopener">{{ partial "t.html" "technology.research" }} {{ partial "ext-icon.html" . }}</a>
+		</div>
+	</section>
+	<nav class="link-cells" aria-label="{{ partial "t.html" "technology.further" }}">
+		<a href="{{ "ecosystem/" | relLangURL }}">{{ partial "t.html" "technology.applications-link" }} <span aria-hidden="true">→</span></a>
+		<a href="{{ "upgrade-history/" | relLangURL }}">{{ partial "t.html" "technology.history-link" }} <span aria-hidden="true">→</span></a>
+	</nav>
+</div>
+{{ partial "script.html" "js/technology.js" }}
+{{ end }}

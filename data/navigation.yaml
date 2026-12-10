@@ -22,6 +22,8 @@
     url: /about/
   - name: About Bitcoin Cash
     url: /about-bitcoin-cash/
+  - name: Bitcoin Cash Technology
+    url: /technology/
   - name: Full Upgrade Timeline History
     url: /upgrade-history/
 - heading: Ecosystem

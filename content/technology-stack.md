@@ -1,9 +1,9 @@
 ---
-layout: technology-stack
-titleKey: technology-stack.title
-subKey: technology-stack.sub
-search:
-  - technology-stack.keywords
+layout: page-redirect
+titleKey: technology.title
+redirectTo: technology/
+redirectLabel: Bitcoin Cash Technology
+canonical: technology/
 sitemap:
   disable: true
 ---
