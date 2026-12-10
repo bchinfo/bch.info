@@ -38,7 +38,8 @@
 .technology figure a:is(:hover, :focus-visible) rect { stroke: var(--green-text); stroke-width: 2; }
 .technology .section__head p { max-width: 70ch; margin-bottom: 0; }
 .technology .tech-layer, .technology .tech-component { scroll-margin-top: 6rem; }
-.technology .tech-cta h2 { max-width: 36ch; margin-top: 0; }
+.technology .tech-ecosystem-action { padding: 0 var(--pad) 2rem; }
+.technology .tech-cta h2 { max-width: 36ch; margin: 0 0 1.5rem; }
 .technology .tech-highlight { outline: 2px solid var(--green-text); outline-offset: -2px; }
 @media (prefers-reduced-motion: no-preference) {
   html:has(.technology) { scroll-behavior: smooth; }

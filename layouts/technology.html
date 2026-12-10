@@ -44,6 +44,11 @@
 			</article>
 			{{ end }}
 		</div>
+		{{ if eq .id "applications" }}
+		<div class="tech-ecosystem-action">
+			<a class="btn btn--outline" href="{{ "ecosystem/" | relLangURL }}">{{ partial "t.html" "technology.explore-ecosystem" }}</a>
+		</div>
+		{{ end }}
 	</section>
 	{{ end }}
 	<div class="hatch" aria-hidden="true"></div>
