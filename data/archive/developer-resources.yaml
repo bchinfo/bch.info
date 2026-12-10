@@ -1,0 +1,10 @@
+# Historical references omitted from the public Developers page.
+- name: "vm.cash"
+  url: https://vm.cash/opcodes
+  desc: "CashVM opcode reference; its deployment was paused when checked on 3 December 2026."
+  checked: '2026-12-03'
+  review: source-checked
+  sources:
+  - https://vm.cash/opcodes
+  - https://blog.bitjson.com/bitcoin-cash-upgrade-2026/
+  kind: Developer documentation
