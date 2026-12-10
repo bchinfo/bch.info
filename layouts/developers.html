@@ -60,6 +60,7 @@
 		{{ end }}
 		{{ if eq $group.key "reference" }}
 			{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.reference-opcodes") "url" "https://bch.ninja/docs/opcodes/" "desc" (partial "t.html" "developers.reference-opcodes-desc")) }}
+			{{ partial "resource-card.html" (merge (index $resources "vm.cash") (dict "name" (partial "t.html" "developers.secondary-opcodes"))) }}
 			{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.reference-tokens") "url" "https://cashtokens.org/" "desc" (partial "t.html" "developers.reference-tokens-desc")) }}
 		{{ end }}
 	</div>
