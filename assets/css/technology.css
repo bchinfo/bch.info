@@ -30,6 +30,7 @@
 .technology .tech-reference-links svg, .technology .btn svg { width: 1em; height: 1em; }
 .technology .tech-detail-body { color: var(--fg-strong); overflow-wrap: anywhere; }
 .technology .tech-overview { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1rem, 4vw, 3rem); align-items: center; }
+.technology .tech-overview p + p { margin-block-start: 1.25rem; }
 .technology figure { margin: 0; border: 1px solid var(--line-strong); padding: clamp(.5rem, 2vw, 1.25rem); }
 .technology figcaption { justify-content: space-between; font: .8rem var(--mono); margin-bottom: .75rem; }
 .technology figure svg { display: block; width: 100%; height: auto; font-family: var(--mono); }
