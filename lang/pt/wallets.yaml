@@ -1,6 +1,11 @@
 ---
 title: Carteiras
 sub: Envie, receba e guarde Bitcoin Cash com uma carteira
+device: Dispositivo
+cashtokens: Compatível com CashTokens
+known: Bem conhecidas
+none: Nenhuma carteira corresponde a estes filtros.
+clear: Limpar filtros
 mobile:
   title: Carteiras mobile
   sub: Fácil e seguro para a maioria das pessoas
@@ -13,6 +18,8 @@ hardware:
 paper:
   title: Carteiras paper
   sub: Ideal para presentes
-browser:
-  title: Browser wallets
-  sub: Get started quickly
+web:
+  title: Carteiras web
+  sub: Comece rapidamente
+search: Buscar carteiras por nome
+filter-help: Selecione as plataformas que você usa. Deixe todas desmarcadas para mostrar todas as plataformas.

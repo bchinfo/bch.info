@@ -1,13 +1,4 @@
 ---
-title: Full nodes
-sub: Be part of the network by running a full node
-recommended:
-  title: Recommended node for miners
-  bchn: <b>Bitcoin Cash Node (BCHN)</b> is a professional and miner-friendly node.
-  btn: Go to website
-popular:
-  title: Popular nodes
-  sub: Commonly used among exchanges and services
-less:
-  title: Upcoming nodes
-  sub: Explore cutting edge features
+title: Полные ноды
+sub: Станьте частью сети, запустив полную ноду
+who: "Майнер? Пул? Разработчик, которому нужны данные блокчейна? Биржа, которой нужен полный контроль? Платежный процессор, которому нужна ретрансляция из первых рук? Сервис смарт-контрактов, следящий за цепью? Если нода вам нужна, вы можете ее запустить. Если нет — и не нужно!"

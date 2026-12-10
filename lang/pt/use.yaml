@@ -1,0 +1,43 @@
+title: Obter e usar
+sub: Escolha uma carteira, obtenha alguns BCH e coloque-os em uso.
+wallets:
+  title: Escolha uma carteira
+send-receive:
+  title: Enviar e receber
+  text: Encontre o seu endereço de recebimento de BCH, compartilhe-o com quem vai enviar e confira o pagamento na sua carteira.
+exchanges:
+  title: Compre ou venda BCH
+use-bitcoin-cash:
+  title: Gastar
+  text: Encontre lugares para gastar os seus BCH em produtos e serviços do dia a dia.
+activities:
+  spend:
+    title: Gaste em produtos e serviços
+    text: Procurando onde gastar os seus primeiros BCH? Encontre uma loja perto de você ou veja produtos, cartões-presente e serviços de viagem online. Confira se o vendedor oferece BCH para a sua compra. Na hora de pagar, escaneie a fatura com a sua carteira e confirme o valor antes de enviar.
+  debit-cards:
+    title: Pague com cartão em lojas e online
+    text: Um cartão de débito cripto pode permitir que você gaste BCH em lojas que aceitam pagamentos comuns com cartão. O provedor converte as suas criptomoedas e a loja recebe um pagamento com cartão. Compare os cartões e depois confira as taxas do emissor, a disponibilidade no seu país e se é possível selecionar BCH para gastar. O Coinbase Card é um exemplo.
+  merchant-maps:
+    title: Encontre uma loja perto de você
+    text: Explore um mapa local antes de sair. No mapa da Cryptwerk, procure o Bitcoin Cash entre as opções de pagamento de cada loja. Ao visitar a loja, peça que confirmem que aceitam BCH.
+  spending-directories:
+    title: Encontre onde gastar online
+    text: Navegue pelas listagens de BCH da Cryptwerk por categoria ou use o diretório da BitPay para encontrar lojas e cartões-presente. Confira quais opções de pagamento estão disponíveis para o seu pedido.
+spending-close: Estes são apenas exemplos. Continue explorando os mapas, os diretórios e os links da comunidade para encontrar mais lugares onde gastar Bitcoin Cash.
+discover: Descubra mais projetos BCH
+token-guidance:
+  wallet: Antes de receber tokens, confira se a versão da carteira instalada no seu dispositivo é compatível com CashTokens. Entre os exemplos estão Electron Cash, Selene Wallet, Cashonize, Paytaca e OPTN Wallet. Outras carteiras também podem ser compatíveis.
+  address: Na tela Receber da sua carteira, escolha o endereço de recebimento ou o código QR de CashTokens. O endereço BCH comum e o seu equivalente compatível com tokens apontam para o mesmo destino no Bitcoin Cash. O formato compatível com tokens informa a quem envia que o destinatário consegue lidar com tokens. Uma carteira que segue o padrão CashTokens se recusará a enviar tokens para um endereço BCH comum.
+  transfer: Se uma transação tiver entregado tokens a um endereço BCH comum, o formato do endereço por si só não os destrói. Confira o ID da transação em um explorador compatível com CashTokens. Se os tokens ainda estiverem lá, gastá-los exige um software compatível com CashTokens e o controle desse endereço. No caso de um depósito em corretora, entre em contato com a corretora informando o ID da transação. Só a corretora controla o endereço e pode dizer se consegue creditar os tokens.
+tokens-defi:
+  title: Tokens e DeFi
+  text: O Bitcoin Cash tem um ecossistema DeFi pequeno, mas em crescimento. Os CashTokens e os recursos mais recentes de contratos inteligentes permitem que os desenvolvedores criem corretoras, marketplaces e aplicações de empréstimo diretamente no BCH. Aqui estão quatro lugares por onde começar.
+  projects: Negocie, colecione ou tome emprestado
+  receive: Receba CashTokens na sua carteira
+  choose: Escolha uma carteira compatível
+  address: Compartilhe o seu endereço de recebimento de tokens
+  transfer: Já enviou tokens para um endereço BCH comum?
+  cauldron: Explore pares de negociação de tokens e pools de liquidez no Bitcoin Cash.
+  cashmint: Navegue por NFTs e descubra coleções emitidas no BCH.
+  guanaco-dex: Compare pares de tokens e explore uma segunda corretora BCH.
+  paryonusd: Saiba como as pessoas usam BCH como garantia para tomar emprestado um token denominado em dólar.

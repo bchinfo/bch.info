@@ -1,18 +1,71 @@
 ---
 title: 更优货币<br>世界共享
-desc: Bitcoin Cash 是面向未来的货币，它作为电子现金，没有界限的区隔，并且注重安全性。本站为用户，开发者以及企业提供 Bitcoin Cash (BCH) 的信息。
+desc: Bitcoin Cash 是快速、低成本、无国界的电子现金。它通过可扩容性、全球普及以及基于 Bitcoin 设计的无限创新，为世界带来 sound money。
 get-started: 开始
+buy-sub: 将你的本地货币兑换成 BCH
 wallet: 选择你的钱包
 whitepaper: 点阅白皮书
-upgrade:
-  title: 网络升级公告
-  p1: Bitcoin Cash 网络将于2020年11月15日进行升级。大多数的用户将不会受到影响，不过仍请关注所使用第三方应用或者服务提供商的更新指南。
-  p2: 节点软件以及SPV软件包将需要进行更新操作。
-  btn: 查看升级需知
-overdraft: 无透支
-border: 无界限
-chargeback: 无退单
-frozen: 无冻结
-pools-exch: 矿池&交易所
+permissionless: 无需许可
+programmable: 可编程
+scalable: 可扩容
+bitcoin-design: Bitcoin 的设计
 run: 运行全节点
-upgrade-node: 升级节点
+box:
+  intro: Bitcoin Cash 既承载着 Satoshi 最初的使命——**点对点电子现金**，也延续着 Bitcoin 自创世以来从未中断的链。
+  kings: 我们不容忍君王，也不容忍主人。
+  kings-link: 历史
+  transact: 我们不挑选谁可以交易。
+  transact-link: 扩容使命
+  middlemen: 我们不相信中间人，也不相信托管。
+  middlemen-link: UTXO Script
+  closing: "Bitcoin 就是现金，它[简单易用]，它[可靠]，它[传承 Satoshi 的火炬]，它就是*自由*。"
+use-sub: 完成一笔付款，或者找个地方花掉 BCH
+mission: 使命
+what-is-bch: 什么是 Bitcoin Cash
+heritage:
+  title: Bitcoin 的传承
+  genesis:
+    value: "2009"
+    caption: 与 Bitcoin 共有的创世区块
+  operation:
+    value: "2017"
+    caption: BCH 与 BTC 分裂
+  exchanges:
+    value: 100+
+    caption: 交易所支持 BCH 交易
+features:
+  title: 为电子现金而生
+  bitcoin:
+    title: Bitcoin 的设计
+    text: BCH 保留了 Bitcoin 的 UTXO 模型和 2100 万枚的供应上限。
+  privacy:
+    title: 隐私由你选择
+    text: CashFusion 让支付更难被追踪。研究人员正在探索基于零知识证明的新隐私工具。
+  contracts:
+    title: 可编程的现金
+    text: 智能合约可以按约定的条件释放资金。CashTokens 让这些合约能够处理代币和 NFT。
+  payments:
+    title: 可扩容的快速支付
+    text: 几秒钟即可完成支付，手续费通常不到一美分。区块容量会随网络使用量的增长而调整。
+  one-chain:
+    title: 现金与代币同在一条链上
+    text: 单笔交易就能转移 BCH、转让代币，并强制执行一桩买卖的规则。
+  decentralized:
+    title: 没有单一所有者的网络
+    text: 任何人都可以运行节点，独立检查交易是否遵守网络的规则。
+timeline:
+  title: 网络升级
+  headline: 公开升级，一年一次。
+  genesis: 第一个区块
+  fork: 大区块分叉
+  tokens: CashTokens
+  adaptive: 自适应区块
+  vm: VM 限制、BigInts
+  loops: 循环、函数
+  now: 现在
+  payment: 更快的支付
+  cta: 完整升级时间线
+ecosystem:
+  title: 探索生态
+  exchanges: 交易所
+  wallets: 钱包

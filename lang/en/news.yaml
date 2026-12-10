@@ -1,0 +1,8 @@
+title: Network Announcements
+all: All announcements
+none: No announcements yet.
+newer: Newer
+older: Older
+pages: Pages
+# The two %d are the page's number and the number of pages.
+page-of: Page %d of %d

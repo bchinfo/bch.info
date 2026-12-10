@@ -1,14 +1,19 @@
 ---
 title: 暗号通貨取引所
 sub: Bitcoin Cashを購入する
-recommended: 推薦取引所
-kraken:
-  desc: Krakenは北米とヨーロッパで活動しています。
-  btn: Krakenへ
-coinbase:
-  desc: 北米、ヨーロッパ、オーストラリア、シンガポールなどでBitcoin Cashを購入。
-  btn: Coinbaseへ
-coinex:
-  desc: どんな暗号通貨もどこからでもBitcoin Cashに交換出来ます。
-  btn: Coinexへ
-more: その他の交換所
+guide: 世界で100を超える取引所がBitcoin Cashに対応しています。この取引所リストは厳選したもので、すべてを網羅してはいません。お住まいの国で利用できるサービスと、その手数料、支払い方法、出金ルールを比較してください。出金するときは、ネイティブのBitcoin Cash（BCH）を選び、受取アドレスを確認してください。取引所のアカウントと、自分で鍵を持つウォレットとでは、カストディの形が異なります。
+full-list-start: 全リストは
+full-list-link: こちら
+full-list-end: をご覧ください（当サイトでは未検証）。
+search: 取引所を名前で検索
+type: 種類
+none: この条件に一致する取引所はありません。
+centralized:
+  title: 中央集権型取引所
+  sub: アカウントを開設して取引。多くは自国の通貨に対応
+swap:
+  title: スワップサービス
+  sub: 他の暗号通貨をBCHにスワップ
+p2p:
+  title: ピアツーピア取引所
+  sub: 他の人と直接取引

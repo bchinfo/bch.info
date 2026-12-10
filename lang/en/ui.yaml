@@ -1,0 +1,16 @@
+# Short texts used across the site.
+search: Search
+search-close: Close
+search-results: Results
+# %s is what the visitor typed.
+search-none: No results for “%s”
+search-unavailable: Search is not available right now.
+menu: Menu
+theme: Switch between light and dark theme
+language: Language
+new-tab: opens in a new tab
+try-now: Try now
+copy: Copy
+not-found: Page not found
+go-home: Go back home
+further: Continue learning

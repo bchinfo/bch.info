@@ -1,14 +1,19 @@
 ---
 title: Échanges
 sub: Obtenir des Bitcoin Cash
-recommended: Échanges recommandés
-kraken:
-  desc: Kraken opère en Amérique du Nord et en Europe.
-  btn: Visiter Kraken
-coinbase:
-  desc: Achetez Bitcoin Cash en Amérique du Nord, en Europe, en Australie, à Singapour et autres.
-  btn: Visiter Coinbase
-coinex:
-  desc: Convertissez n'importe quelle cryptomonnaie en Bitcoin Cash de n'importe où.
-  btn: Visiter Coinex
-more: Plus d'échanges
+guide: Plus de 100 échanges dans le monde prennent en charge Bitcoin Cash. Notre liste d'échanges est une sélection et n'est pas exhaustive. Comparez les services disponibles dans votre pays, leurs frais, leurs moyens de paiement et leurs règles de retrait. Lors d'un retrait, choisissez Bitcoin Cash (BCH) natif et vérifiez l'adresse de réception. Un compte sur un échange et un portefeuille dont vous détenez les clés relèvent de modes de garde différents.
+full-list-start: Pour une liste complète,
+full-list-link: cliquez ici
+full-list-end: (non vérifiée par ce site).
+search: Rechercher des échanges par nom
+type: Type
+none: Aucun échange ne correspond à ces filtres.
+centralized:
+  title: Échanges centralisés
+  sub: Ouvrez un compte et négociez, souvent avec votre monnaie locale
+swap:
+  title: Services de swap
+  sub: Échangez une autre cryptomonnaie contre du BCH
+p2p:
+  title: Échanges pair-à-pair
+  sub: Négociez directement avec d'autres personnes

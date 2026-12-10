@@ -1,6 +1,11 @@
 ---
 title: Geldbörsen
 sub: Bitcoin Cash senden, empfangen und sparen mit einer Geldbörse
+device: Gerät
+cashtokens: Unterstützt CashTokens
+known: Bekannt
+none: Keine Wallet passt zu diesen Filtern.
+clear: Filter zurücksetzen
 mobile:
   title: Mobile Geldbörsen
   sub: Einfach und sicher für die meisten Menschen
@@ -13,6 +18,8 @@ hardware:
 paper:
   title: Papier-Geldbörsen
   sub: Ideal für Geschenke
-browser:
-  title: Browser wallets
-  sub: Get started quickly
+web:
+  title: Web-Wallets
+  sub: Schnell loslegen
+search: Wallets nach Namen durchsuchen
+filter-help: Wähle alle Plattformen aus, die du nutzt. Lass alle Plattformen abgewählt, um jede Plattform anzuzeigen.

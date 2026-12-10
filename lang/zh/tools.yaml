@@ -1,3 +1,9 @@
 ---
 sub: 有用的 Bitcoin Cash 工具
 conversion: 地址转换工具
+faucet: Testnet3 水龙头
+faucet-sub: 领取测试网 Bitcoin Cash，用于测试
+faucet-alt: Testnet3 备用水龙头
+faucet-alt-sub: 领取测试网 Bitcoin Cash，用于测试
+faucet-chipnet: Chipnet 水龙头
+faucet-chipnet-sub: 领取 chipnet Bitcoin Cash，用于测试

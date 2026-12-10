@@ -1,0 +1,50 @@
+.technology .tech-number { color: var(--green-text); font: 14px var(--mono); }
+.technology .tech-components { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.technology .tech-component {
+  min-width: 0;
+  padding: 32px var(--pad);
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  scroll-margin-top: 96px;
+}
+@media (min-width: 761px) {
+  .technology :is(#protocol, #applications) .tech-component:nth-child(even),
+  .technology #libraries { border-left: 1px solid var(--line); }
+}
+.technology #infrastructure { grid-column: 1 / -1; }
+.technology .tech-component-head { display: flex; align-items: flex-start; gap: 16px; }
+.technology .tech-component h3 { margin: 0; font-size: 24px; font-weight: 500; letter-spacing: -.5px; }
+.technology .tech-icon { display: flex; flex: 0 0 44px; height: 44px; align-items: center; justify-content: center; color: var(--green-text); background: color-mix(in srgb, var(--green) 8%, var(--bg)); border: 1px solid color-mix(in srgb, var(--green) 25%, var(--line)); }
+.technology .tech-sub { margin: 4px 0 0; font-size: 15px; color: var(--muted); }
+.technology .tech-lead { margin: 24px 0 20px; max-width: 72ch; }
+.technology .tech-details { margin-bottom: 24px; max-width: 80ch; }
+.technology .tech-details summary { display: flex; gap: 12px; justify-content: space-between; align-items: center; cursor: pointer; color: var(--green-text); font: 13px var(--mono); padding: 10px 0; list-style: none; border-top: 1px solid var(--line); }
+.technology .tech-details summary::-webkit-details-marker { display: none; }
+.technology .tech-details summary > span { font-size: 22px; }
+.technology .tech-details[open] summary > span { transform: rotate(45deg); }
+.technology .tech-detail-body p { margin: 16px 0; }
+.technology .tech-icon svg { fill: none; stroke: currentColor; stroke-width: 1.5; }
+.technology .tech-reference-links, .technology figcaption { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; }
+.technology .tech-reference-links a { color: var(--green-text); text-underline-offset: .2em; }
+.technology .tech-reference-links svg, .technology .btn svg { width: 1em; height: 1em; }
+.technology .tech-detail-body { color: var(--fg-strong); overflow-wrap: anywhere; }
+.technology .tech-overview { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1rem, 4vw, 3rem); align-items: center; }
+.technology .tech-overview p + p { margin-block-start: 1.25rem; }
+.technology figure { margin: 0; border: 1px solid var(--line-strong); padding: clamp(.5rem, 2vw, 1.25rem); }
+.technology figcaption { justify-content: space-between; font: .8rem var(--mono); margin-bottom: .75rem; }
+.technology figure svg { display: block; width: 100%; height: auto; font-family: var(--mono); }
+.technology figure .map-zone-title { font-family: var(--sans); }
+.technology figure a:is(:hover, :focus-visible) rect { stroke: var(--green-text); stroke-width: 2; }
+.technology .section__head p { max-width: 70ch; margin-bottom: 0; }
+.technology .tech-layer, .technology .tech-component { scroll-margin-top: 6rem; }
+.technology .tech-ecosystem-action { padding: 0 var(--pad) 2rem; }
+.technology .tech-cta h2 { max-width: 36ch; margin: 0 0 1.5rem; }
+.technology .tech-highlight { outline: 2px solid var(--green-text); outline-offset: -2px; }
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.technology) { scroll-behavior: smooth; }
+}
+@media (max-width: 760px) {
+  .technology .tech-overview, .technology .tech-components { grid-template-columns: minmax(0, 1fr); }
+  .technology figure { margin-inline: calc(-.5 * var(--pad)); }
+}

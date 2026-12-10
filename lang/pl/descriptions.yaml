@@ -1,0 +1,382 @@
+# The lines about the wallets, exchanges, projects and other entries written in
+# /data/, by their English text. layouts/_partials/name.html reads this file.
+"A BCH CashTokens automated market maker for token swaps and liquidity pools.":
+  Automatyczny animator rynku dla BCH i CashTokens ze swapami tokenów i pulami płynności.
+"A BCH and CashTokens exchange application with swaps and liquidity pools.":
+  Aplikacja giełdowa dla BCH i CashTokens ze swapami i pulami płynności.
+"A BCH block explorer for looking up blocks, transactions and addresses.":
+  Eksplorator bloków BCH do wyszukiwania bloków, transakcji i adresów.
+"A BCH contract application for creating and trading future-dated payment coupons.":
+  Aplikacja kontraktowa BCH do tworzenia kuponów płatniczych z przyszłą datą i handlu nimi.
+"A BCH explorer destination for blockchain data and lookups.":
+  Eksplorator BCH z danymi łańcucha bloków i wyszukiwaniem.
+"A BCH explorer with transaction and CashTokens lookup routes.":
+  Eksplorator BCH z wyszukiwaniem transakcji i CashTokens.
+"A BCH marketplace that connects AI-agent shopping tools with merchants.":
+  Platforma handlowa BCH, która łączy narzędzia zakupowe agentów AI ze sprzedawcami.
+"A BCH quest application for finding and collecting location-based cashdrops.":
+  Aplikacja z questami na BCH, w której szuka się i zbiera cashdropy powiązane z lokalizacją.
+"A BCH smart-contract protocol for hedging and leveraged positions. Check the availability of applications using it.":
+  Protokół inteligentnych kontraktów BCH do hedgingu i pozycji z dźwignią. Sprawdź dostępność aplikacji, które z niego korzystają.
+"A BCH wallet for mobile, desktop and the web, with CashAddr and QR-code payments.":
+  Portfel BCH na urządzenia mobilne, komputer i przeglądarkę, z CashAddr i płatnościami kodem QR.
+"A BCH-based social application with on-chain messages and native tipping.":
+  Aplikacja społecznościowa oparta na BCH, z wiadomościami on-chain i natywnymi napiwkami.
+"A BCH-collateralized CashToken stablecoin and borrowing application.":
+  Stablecoin CashToken zabezpieczony BCH i aplikacja pożyczkowa.
+"A BCH-focused service for buying gift cards, prepaid cards and subscriptions.":
+  Skoncentrowany na BCH serwis do kupowania kart podarunkowych, kart przedpłaconych i subskrypcji.
+"A Bitcoin Cash SPV wallet with desktop CashTokens support and optional CashFusion privacy tools.":
+  Portfel SPV Bitcoin Cash z obsługą CashTokens na komputerze i opcjonalnymi narzędziami prywatności CashFusion.
+"A Bitcoin Cash and CashTokens wallet with web, desktop and Android versions.":
+  Portfel Bitcoin Cash i CashTokens w wersjach na przeglądarkę, komputer i Androida.
+"A Bitcoin Cash application for creating perpetuity payment arrangements.":
+  Aplikacja Bitcoin Cash do tworzenia płatności w formie renty wieczystej.
+"A Bitcoin Cash application for paying people and sharing money.":
+  Aplikacja Bitcoin Cash do płacenia innym i dzielenia się pieniędzmi.
+"A Bitcoin Cash block-explorer destination at bchexplorer.cash.":
+  Eksplorator bloków Bitcoin Cash pod adresem bchexplorer.cash.
+"A Bitcoin Cash payment processor for online merchants.":
+  Operator płatności Bitcoin Cash dla sprzedawców internetowych.
+"A Bitcoin Cash project for holding a basket of assets as a single CashToken.":
+  Projekt Bitcoin Cash pozwalający trzymać koszyk aktywów jako jeden CashToken.
+"A Bitcoin Cash token-exchange application with swaps and liquidity pools.":
+  Aplikacja giełdy tokenów na Bitcoin Cash ze swapami i pulami płynności.
+"A Bitcoin Cash wallet for payments on Android and Linux.":
+  Portfel Bitcoin Cash do płatności na Androida i Linuksa.
+"A Bitcoin Cash-only shop for physical vinyl stickers.":
+  Sklep z fizycznymi naklejkami winylowymi, przyjmujący wyłącznie Bitcoin Cash.
+"A C++ BCH full node and development platform with language bindings.":
+  Pełny węzeł BCH w C++ i platforma programistyczna z bindingami dla innych języków.
+"A CashTokens NFT collection with collectible ninja characters.":
+  Kolekcja NFT CashTokens z kolekcjonerskimi postaciami ninja.
+"A CashTokens metadata indexer and API maintained by Paytaca.":
+  Indekser metadanych CashTokens i API utrzymywane przez Paytaca.
+"A European cryptocurrency exchange with BCH markets.":
+  Europejska giełda kryptowalut z rynkami BCH.
+"A Go implementation of a BCH full node with developer-facing APIs.":
+  Implementacja pełnego węzła BCH w Go z API dla programistów.
+"A Japanese cryptocurrency exchange with BCH markets.":
+  Japońska giełda kryptowalut z rynkami BCH.
+"A Nostr application with Bitcoin Cash integration.":
+  Aplikacja Nostr z integracją Bitcoin Cash.
+"A South Korean cryptocurrency exchange with BCH markets.":
+  Południowokoreańska giełda kryptowalut z rynkami BCH.
+"A South Korean cryptocurrency exchange with a BCH/KRW spot market.":
+  Południowokoreańska giełda kryptowalut z rynkiem spot BCH/KRW.
+"A Thai cryptocurrency exchange with BCH markets.":
+  Tajska giełda kryptowalut z rynkami BCH.
+"A Turkish cryptocurrency exchange with BCH markets in Turkish lira and USDT.":
+  Turecka giełda kryptowalut z rynkami BCH w lirach tureckich i USDT.
+"A Vietnam-based crypto swap service with native BCH support.":
+  Wietnamski serwis swap kryptowalut z natywną obsługą BCH.
+"A browser-based environment for developing and inspecting BCH authentication templates.":
+  Działające w przeglądarce środowisko do tworzenia i analizowania authentication templates dla BCH.
+"A client-side BCH paper-wallet generator. Key generation, printing and later sweeping require care.":
+  Działający po stronie klienta generator portfeli papierowych BCH. Generowanie kluczy, drukowanie i późniejsze opróżnianie portfela (sweep) wymagają ostrożności.
+"A collectible NFT project in the Bitcoin Cash ecosystem.":
+  Kolekcjonerski projekt NFT w ekosystemie Bitcoin Cash.
+"A community hackathon programme for Bitcoin Cash builders, with workshops and project showcases. Check its site for each edition.":
+  Społecznościowy program hackathonów dla twórców Bitcoin Cash, z warsztatami i prezentacjami projektów. Informacji o każdej edycji szukaj na jego stronie.
+"A community-maintained directory of BCH applications, tools and resources.":
+  Prowadzony przez społeczność katalog aplikacji, narzędzi i zasobów BCH.
+"A crypto swap service for exchanging native BCH with other cryptocurrencies.":
+  Serwis swap kryptowalut do wymiany natywnego BCH na inne kryptowaluty.
+"A crypto swap service that quotes exchanges into native Bitcoin Cash.":
+  Serwis swap kryptowalut, który wycenia wymianę na natywny Bitcoin Cash.
+"A crypto swap service with native BCH pairs.":
+  Serwis swap kryptowalut z parami natywnego BCH.
+"A crypto swap service with quotes for native BCH pairs.":
+  Serwis swap kryptowalut z wycenami dla par natywnego BCH.
+"A cryptocurrency exchange with BCH spot markets.":
+  Giełda kryptowalut z rynkami spot BCH.
+"A cryptocurrency exchange with a BCH market priced in Australian dollars.":
+  Giełda kryptowalut z rynkiem BCH wycenianym w dolarach australijskich.
+"A cryptocurrency exchange with a BCH market priced in Chilean pesos.":
+  Giełda kryptowalut z rynkiem BCH wycenianym w peso chilijskich.
+"A cryptocurrency exchange with a BCH/USD spot market.":
+  Giełda kryptowalut z rynkiem spot BCH/USD.
+"A cryptocurrency exchange with a BCH/USDT spot market.":
+  Giełda kryptowalut z rynkiem spot BCH/USDT.
+"A curated collection of Bitcoin Cash projects and developer resources.":
+  Starannie dobrany zbiór projektów Bitcoin Cash i zasobów dla programistów.
+"A dashboard of Bitcoin Cash node and network statistics.":
+  Panel ze statystykami węzłów i sieci Bitcoin Cash.
+"A developer framework for building applications on the BCH UTXO network.":
+  Framework programistyczny do tworzenia aplikacji w sieci UTXO BCH.
+"A directory of Bitcoin Cash applications, tools and learning resources.":
+  Katalog aplikacji, narzędzi i materiałów edukacyjnych Bitcoin Cash.
+"A hardware signing device for BCH and other supported assets, used with companion software.":
+  Sprzętowe urządzenie podpisujące dla BCH i innych obsługiwanych aktywów, używane z towarzyszącym oprogramowaniem.
+"A liquidity protocol for native cross-chain swaps, including BCH routes.":
+  Protokół płynności dla natywnych swapów międzyłańcuchowych, w tym tras z BCH.
+"A map for discovering Bitcoin Cash merchants.":
+  Mapa do odkrywania sprzedawców przyjmujących Bitcoin Cash.
+"A map of Bitcoin Cash merchants.":
+  Mapa sprzedawców przyjmujących Bitcoin Cash.
+"A market-data explorer for CashTokens on Bitcoin Cash.":
+  Eksplorator danych rynkowych CashTokens na Bitcoin Cash.
+"A marketplace for buying products with Bitcoin Cash through other users.":
+  Platforma handlowa do kupowania produktów za Bitcoin Cash za pośrednictwem innych użytkowników.
+"A merchant map for finding places to use Bitcoin Cash.":
+  Mapa sprzedawców pomagająca znaleźć miejsca, w których można użyć Bitcoin Cash.
+"A mobile multi-currency wallet that supports sending and receiving Bitcoin Cash.":
+  Mobilny portfel wielowalutowy, który obsługuje wysyłanie i odbieranie Bitcoin Cash.
+"A multi-asset mobile wallet with Bitcoin Cash support on iPhone and Android.":
+  Mobilny portfel dla wielu aktywów z obsługą Bitcoin Cash na iPhonie i Androidzie.
+"A multi-device BCH wallet with shared multisignature accounts and configurable spending policies.":
+  Portfel BCH na wiele urządzeń, ze współdzielonymi kontami multisig i konfigurowalnymi zasadami wydawania.
+"A peer-to-peer credit-market application on Bitcoin Cash.":
+  Aplikacja rynku kredytowego peer-to-peer na Bitcoin Cash.
+"A platform for organizing gaming sessions and competitions with BCH integration.":
+  Platforma do organizowania sesji gier i rozgrywek z integracją BCH.
+"A prediction-market application in the Bitcoin Cash ecosystem.":
+  Aplikacja rynku predykcyjnego w ekosystemie Bitcoin Cash.
+"A programming language that compiles contracts to Script.":
+  Język programowania, który kompiluje kontrakty do Script.
+"A public metadata registry for CashTokens names, icons and token information.":
+  Publiczny rejestr metadanych z nazwami, ikonami i informacjami o tokenach CashTokens.
+"A public status listing for Bitcoin Cash Electrum servers.":
+  Publiczna lista stanu serwerów Electrum dla Bitcoin Cash.
+"A publishing platform for articles, discussion and Bitcoin Cash tips.":
+  Platforma publikacyjna z artykułami, dyskusjami i napiwkami w Bitcoin Cash.
+"A resource for developing and comparing zero-knowledge verifiers on Bitcoin Cash.":
+  Zasób do tworzenia i porównywania weryfikatorów dowodów z wiedzą zerową na Bitcoin Cash.
+"A resource for exploring Bitcoin Cash technology, applications and the network.":
+  Zasób do poznawania technologii, aplikacji i sieci Bitcoin Cash.
+"A self-custodial BCH and CashTokens wallet for mobile devices and the Chrome browser.":
+  Niepowierniczy portfel BCH i CashTokens na urządzenia mobilne i przeglądarkę Chrome.
+"A self-custodial interface for swapping native BCH across blockchains.":
+  Niepowierniczy interfejs do swapów natywnego BCH między łańcuchami bloków.
+"A self-custodial mobile wallet for native BCH payments and other supported cryptocurrencies.":
+  Niepowierniczy portfel mobilny do natywnych płatności BCH i innych obsługiwanych kryptowalut.
+"A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.":
+  Niepowierniczy portfel mobilny do wysyłania i odbierania BCH oraz innych obsługiwanych kryptowalut.
+"A self-custodial swap interface that routes native BCH trades across chains.":
+  Niepowierniczy interfejs swap, który kieruje wymianę natywnego BCH między łańcuchami.
+"A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.":
+  Niepowierniczy portfel dla BCH i innych kryptowalut, z opcjonalnymi kontami multisig.
+"A smart-contract language, compiler and TypeScript SDK for Bitcoin Cash.":
+  Język inteligentnych kontraktów, kompilator i SDK TypeScript dla Bitcoin Cash.
+"A smartcard hardware wallet that can be used with Electron Cash to manage BCH.":
+  Portfel sprzętowy w formie karty smartcard, którego można używać z Electron Cash do zarządzania BCH.
+"A tool for creating Bitcoin Cash Metadata Registry files for tokens.":
+  Narzędzie do tworzenia plików Bitcoin Cash Metadata Registry dla tokenów.
+"A tool for distributing BCH and CashTokens to multiple recipients.":
+  Narzędzie do rozsyłania BCH i CashTokens do wielu odbiorców.
+"A tool for provably burning CashTokens on Bitcoin Cash.":
+  Narzędzie do dowodliwego spalania CashTokens na Bitcoin Cash.
+"A topic-based publishing application with Bitcoin Cash contributions.":
+  Tematyczna aplikacja do publikowania z wpłatami w Bitcoin Cash.
+"A visual explorer for following Bitcoin Cash transaction flows.":
+  Wizualny eksplorator do śledzenia przepływów transakcji Bitcoin Cash.
+"A visual representation of blockchain transactions, including Bitcoin Cash.":
+  Wizualizacja transakcji w łańcuchach bloków, w tym Bitcoin Cash.
+"Access restrictions prevented current lookup verification.":
+  Ograniczenia dostępu uniemożliwiły aktualną weryfikację wyszukiwania.
+"An Android wallet for Bitcoin Cash and CashTokens.":
+  Portfel na Androida dla Bitcoin Cash i CashTokens.
+"An IPFS storage and pinning service with Bitcoin Cash integration.":
+  Usługa przechowywania i pinningu IPFS z integracją Bitcoin Cash.
+"An NFT collection originally on SmartBCH and now represented on CashTokens.":
+  Kolekcja NFT pierwotnie ze SmartBCH, obecnie reprezentowana w CashTokens.
+"An NFT marketplace for CashTokens on Bitcoin Cash.":
+  Platforma handlu NFT dla CashTokens na Bitcoin Cash.
+"An annual conference in Ljubljana, Slovenia, celebrating the Bitcoin Cash network upgrade with talks on current and upcoming projects.":
+  Coroczna konferencja w Lublanie w Słowenii, świętująca aktualizację sieci Bitcoin Cash, z wystąpieniami o obecnych i nadchodzących projektach.
+"An aquarium-style visualization of Bitcoin Cash transactions.":
+  Wizualizacja transakcji Bitcoin Cash w stylu akwarium.
+"An educational and advocacy site explaining the case for Bitcoin Cash.":
+  Strona edukacyjna i rzecznicza, przedstawiająca argumenty za Bitcoin Cash.
+"An event-booking and dance-ticketing application with BCH payments.":
+  Aplikacja do rezerwacji wydarzeń i sprzedaży biletów na imprezy taneczne z płatnościami BCH.
+"An experimental fixed-amount privacy-pool application for BCH and CashTokens.":
+  Eksperymentalna aplikacja typu privacy pool ze stałymi kwotami dla BCH i CashTokens.
+"An independent Discord community for Bitcoin Cash discussion.":
+  Niezależna społeczność na Discordzie do dyskusji o Bitcoin Cash.
+"An independent Reddit community discussing Bitcoin Cash.":
+  Niezależna społeczność na Reddicie dyskutująca o Bitcoin Cash.
+"An independent Telegram discussion group for BCH topics.":
+  Niezależna grupa dyskusyjna na Telegramie poświęcona tematom BCH.
+"An independent discussion forum covering Bitcoin and Bitcoin Cash.":
+  Niezależne forum dyskusyjne o Bitcoinie i Bitcoin Cash.
+"An independent discussion forum for CashTokens users and builders.":
+  Niezależne forum dyskusyjne dla użytkowników i twórców CashTokens.
+"An independently maintained directory of Bitcoin Cash ecosystem projects.":
+  Niezależnie prowadzony katalog projektów ekosystemu Bitcoin Cash.
+"An online multiplayer browser game with Bitcoin Cash integration.":
+  Przeglądarkowa gra online dla wielu graczy z integracją Bitcoin Cash.
+"An online poker application with Bitcoin Cash support.":
+  Aplikacja do pokera online z obsługą Bitcoin Cash.
+"An open-source, browser-based BCH address and paper-wallet generator that can run offline.":
+  Działający w przeglądarce generator adresów i portfeli papierowych BCH o otwartym kodzie źródłowym, który może działać offline.
+"An open-source, non-custodial multi-currency wallet with BCH support on mobile and desktop.":
+  Niepowierniczy portfel wielowalutowy o otwartym kodzie źródłowym z obsługą BCH na urządzeniach mobilnych i komputerze.
+"An open-source, non-custodial multi-currency wallet with Bitcoin Cash support.":
+  Niepowierniczy portfel wielowalutowy o otwartym kodzie źródłowym z obsługą Bitcoin Cash.
+"An open-source, self-custodial Bitcoin Cash wallet for everyday payments.":
+  Niepowierniczy portfel Bitcoin Cash o otwartym kodzie źródłowym do codziennych płatności.
+"Analytics for BCH CashTokens, Cauldron pools and exchange activity.":
+  Analityka CashTokens na BCH, pul Cauldron i aktywności giełdowej.
+"BCH blockchain API services and supporting software.":
+  Usługi API łańcucha bloków BCH i oprogramowanie pomocnicze.
+"BCH infrastructure software including the Hub full node and indexing tools.":
+  Oprogramowanie infrastrukturalne BCH, w tym pełny węzeł Hub i narzędzia do indeksowania.
+"BCH network crawler and DNS-seeder software written in Go.":
+  Oprogramowanie crawlera sieci BCH i DNS seedera, napisane w Go.
+"BCH payment processing API for merchant applications.":
+  API do przetwarzania płatności BCH dla aplikacji sprzedawców.
+"BCH payment tools for merchants and application integrations.":
+  Narzędzia płatności BCH dla sprzedawców i integracji z aplikacjami.
+"Beta application.":
+  Aplikacja w wersji beta.
+"Beta infrastructure.":
+  Infrastruktura w wersji beta.
+"Bitcoin Cash blockchain indexing and application infrastructure.":
+  Indeksowanie łańcucha bloków Bitcoin Cash i infrastruktura dla aplikacji.
+"Bitcoin Cash ecosystem intelligence and a small Core Fund.":
+  Analizy ekosystemu Bitcoin Cash i niewielki Core Fund.
+"Bitcoin Cash market information and charts from Blockchain.com.":
+  Informacje rynkowe i wykresy Bitcoin Cash z Blockchain.com.
+"Bitcoin Cash network statistics, block data and visualizations.":
+  Statystyki sieci Bitcoin Cash, dane o blokach i wizualizacje.
+"Blockchain indexer and GraphQL API for querying BCH data.":
+  Indekser łańcucha bloków i API GraphQL do odpytywania danych BCH.
+"Blockchain infrastructure services and open-source tools; check the network of each service.":
+  Usługi infrastruktury łańcucha bloków i narzędzia o otwartym kodzie źródłowym; sprawdź sieć każdej usługi.
+"Brokerage platform with BCH markets; asset ownership and withdrawal options vary by product and region.":
+  Platforma brokerska z rynkami BCH; własność aktywów i możliwości wypłaty zależą od produktu i regionu.
+"Browse Cryptwerk’s Bitcoin Cash merchant listings by category.":
+  Przeglądaj wpisy sprzedawców Bitcoin Cash w Cryptwerk według kategorii.
+"Browse businesses on a worldwide map and check which ones list Bitcoin Cash as a payment option.":
+  Przeglądaj firmy na mapie świata i sprawdzaj, które z nich podają Bitcoin Cash jako opcję płatności.
+"Browse stores and gift cards in BitPay’s merchant directory.":
+  Przeglądaj sklepy i karty podarunkowe w katalogu sprzedawców BitPay.
+"Browser verification challenge; current lookup availability unverified.":
+  Wymagana weryfikacja przeglądarki; aktualna dostępność wyszukiwania niezweryfikowana.
+"Browser-based environment for editing scripts and inspecting execution step by step.":
+  Działające w przeglądarce środowisko do edycji skryptów i analizowania ich wykonania krok po kroku.
+"Browser-based games using Bitcoin Cash.":
+  Gry przeglądarkowe korzystające z Bitcoin Cash.
+"CashVM opcode reference; its deployment was paused when checked on 3 December 2026.":
+  Dokumentacja referencyjna opcode'ów CashVM; w chwili sprawdzenia 3 grudnia 2026 r. jej wdrożenie było wstrzymane.
+"Command-line BCH Script debugger.":
+  Debugger BCH Script działający w wierszu poleceń.
+"Command-line tools for working with Paytaca and Bitcoin Cash.":
+  Narzędzia wiersza poleceń do pracy z Paytaca i Bitcoin Cash.
+"Compile contracts and build and evaluate transactions in the browser.":
+  Kompiluj kontrakty oraz buduj i ewaluuj transakcje w przeglądarce.
+"Contract infrastructure and developer resources built for Bitcoin Cash.":
+  Infrastruktura kontraktów i zasoby dla programistów stworzone dla Bitcoin Cash.
+"Create distributable BCH paper wallets with reclaimable unclaimed balances.":
+  Twórz portfele papierowe BCH do rozdawania, z możliwością odzyskania nieodebranych sald.
+"Crowdfunding on Bitcoin Cash where a smart contract holds the pledges. The creator is paid only if the goal is met, otherwise backers are refunded.":
+  Finansowanie społecznościowe w Bitcoin Cash, w którym wpłaty przechowuje inteligentny kontrakt. Twórca otrzymuje środki tylko po osiągnięciu celu, w przeciwnym razie wspierający dostają zwrot.
+"Crypto conversion service offering BCH routes; check current pairs, quotes and availability.":
+  Serwis konwersji kryptowalut oferujący trasy z BCH; sprawdź aktualne pary, wyceny i dostępność.
+"Crypto conversion service with BCH pairs; check current maintenance notices and availability.":
+  Serwis konwersji kryptowalut z parami BCH; sprawdź aktualne komunikaty o pracach serwisowych i dostępność.
+"Current captured link shows market data rather than transaction lookup.":
+  Zapisany obecnie link pokazuje dane rynkowe zamiast wyszukiwania transakcji.
+"Current lookup availability unverified.":
+  Aktualna dostępność wyszukiwania niezweryfikowana.
+"Dart SDK for building BCH applications with Flutter.":
+  SDK dla języka Dart do tworzenia aplikacji BCH we Flutterze.
+"Documentation availability and current integration support unverified.":
+  Dostępność dokumentacji i aktualna obsługa integracji niezweryfikowane.
+"Educational articles and a directory of Bitcoin Cash resources.":
+  Artykuły edukacyjne i katalog zasobów Bitcoin Cash.
+"Experimental Haskell tools for BCH contract development and testing.":
+  Eksperymentalne narzędzia w Haskellu do tworzenia i testowania kontraktów BCH.
+"Experimental; explicitly not human-audited.":
+  Eksperymentalne; wprost zaznaczono brak audytu przeprowadzonego przez człowieka.
+"For developers bringing Solidity/EVM experience to BCH: Solidity-inspired syntax, the solidc compiler and a TypeScript SDK. Contracts run on BCH's UTXO/Script model; familiar syntax does not make existing EVM contracts directly portable. Experimental; review its documented security and network limitations before use.":
+  "Dla programistów, którzy przenoszą doświadczenie z Solidity/EVM na BCH: składnia inspirowana Solidity, kompilator solidc i SDK TypeScript. Kontrakty działają w modelu UTXO/Script BCH; znajoma składnia nie sprawia, że istniejące kontrakty EVM da się bezpośrednio przenieść. Eksperymentalne; przed użyciem zapoznaj się z udokumentowanymi ograniczeniami dotyczącymi bezpieczeństwa i sieci."
+"Full-node-backed wallet server providing indexed history, UTXO queries and subscriptions through the Electrum protocol.":
+  Serwer portfeli oparty na pełnym węźle, udostępniający zindeksowaną historię, zapytania o UTXO i subskrypcje przez protokół Electrum.
+"Go convenience functions and types for Bitcoin Cash applications.":
+  Funkcje pomocnicze i typy w Go dla aplikacji Bitcoin Cash.
+"Hardware wallets for managing BCH with Trezor Suite or compatible wallet software.":
+  Portfele sprzętowe do zarządzania BCH za pomocą Trezor Suite lub zgodnego oprogramowania portfela.
+"Hardware wallets that keep signing keys on a separate device and manage BCH through companion software.":
+  Portfele sprzętowe, które trzymają klucze podpisujące na osobnym urządzeniu i zarządzają BCH przez towarzyszące oprogramowanie.
+"Haskell library for Bitcoin and Bitcoin Cash applications.":
+  Biblioteka Haskell dla aplikacji Bitcoin i Bitcoin Cash.
+"Hosted BCH data API for application developers.":
+  Hostowane API danych BCH dla twórców aplikacji.
+"Hosted BCH node API service, distinct from a full-node implementation.":
+  Hostowana usługa API węzła BCH, coś innego niż implementacja pełnego węzła.
+"In development; distinct from XO Wallet.":
+  W trakcie rozwoju; to nie to samo co XO Wallet.
+"Interviews, news discussions and educational resources from the BCH community.":
+  Wywiady, dyskusje o aktualnościach i materiały edukacyjne od społeczności BCH.
+"JavaScript library for BCH transactions, keys and related primitives.":
+  Biblioteka JavaScript do transakcji BCH, kluczy i powiązanych prymitywów.
+"JavaScript library for translating Bitcoin Cash address formats.":
+  Biblioteka JavaScript do konwersji formatów adresów Bitcoin Cash.
+"JavaScript library for working with the Bitcoin Cash blockchain.":
+  Biblioteka JavaScript do pracy z łańcuchem bloków Bitcoin Cash.
+"JavaScript/TypeScript SDK for wallet, payment and CashTokens workflows.":
+  SDK JavaScript/TypeScript do obsługi portfeli, płatności i CashTokens.
+"JavaScript/TypeScript client for Electrum protocol servers and subscriptions.":
+  Klient JavaScript/TypeScript dla serwerów protokołu Electrum i subskrypcji.
+"Kotlin library with BCH SPV-wallet functionality for Android.":
+  Biblioteka Kotlin z funkcjami portfela SPV BCH dla Androida.
+"Libraries and templates for connecting BCH wallets and decentralized applications.":
+  Biblioteki i szablony do łączenia portfeli BCH ze zdecentralizowanymi aplikacjami.
+"Non-custodial BCH crowdfunding tools and guidance for campaign creators and supporters.":
+  Niepowiernicze narzędzia do finansowania społecznościowego w BCH oraz wskazówki dla twórców kampanii i wspierających.
+"Opcode behavior, stack effects and VM limits.":
+  Działanie opcode'ów, wpływ na stos i limity VM.
+"Open-source tools for creating and managing CashTokens.":
+  Narzędzia o otwartym kodzie źródłowym do tworzenia CashTokens i zarządzania nimi.
+"Optional transaction privacy software for compatible Bitcoin Cash wallets.":
+  Opcjonalne oprogramowanie do prywatności transakcji dla zgodnych portfeli Bitcoin Cash.
+"Our recommended starting point for BCH dapps and smart contracts, with a contract language, TypeScript SDK and debugging tools.":
+  Zalecany przez nas punkt wyjścia do zdecentralizowanych aplikacji (dapps) i inteligentnych kontraktów BCH, z językiem kontraktów, SDK TypeScript i narzędziami do debugowania.
+"Payment tags that express a BCH payment amount in a chosen fiat currency.":
+  Znaczniki płatności, które wyrażają kwotę płatności BCH w wybranej walucie fiat.
+"Peer-to-peer BCH trading built into the Paytaca wallet.":
+  Handel BCH peer-to-peer wbudowany w portfel Paytaca.
+"Peg, backing and redemption claims have not been independently verified.":
+  Deklaracje dotyczące pegu, pokrycia i wykupu nie zostały niezależnie zweryfikowane.
+"Point-of-sale software for accepting Bitcoin Cash payments.":
+  Oprogramowanie dla punktów sprzedaży (POS) do przyjmowania płatności Bitcoin Cash.
+"Protocol documentation for fungible and non-fungible tokens on Bitcoin Cash.":
+  Dokumentacja protokołu tokenów zamiennych i niewymiennych na Bitcoin Cash.
+"Protocol reference for transactions, Script, addresses and network messages.":
+  "Dokumentacja referencyjna protokołu: transakcje, Script, adresy i komunikaty sieciowe."
+"Python SDK for developing and interacting with BCH smart contracts.":
+  SDK Python do tworzenia inteligentnych kontraktów BCH i interakcji z nimi.
+"Python library for BCH keys, transactions and CashTokens.":
+  Biblioteka Python do kluczy BCH, transakcji i CashTokens.
+"Python tools for the Bitcoin Cash protocol.":
+  Narzędzia Python dla protokołu Bitcoin Cash.
+"R interface for querying and analysing BCH node data through RPC.":
+  Interfejs R do odpytywania i analizowania danych węzła BCH przez RPC.
+"Riften Labs tooling for connecting wallets and decentralized applications.":
+  Narzędzia Riften Labs do łączenia portfeli ze zdecentralizowanymi aplikacjami.
+"Rust library for creating and parsing Bitcoin Cash transactions.":
+  Biblioteka Rust do tworzenia i parsowania transakcji Bitcoin Cash.
+"Software resources for building applications on Bitcoin Cash.":
+  Zasoby programistyczne do tworzenia aplikacji na Bitcoin Cash.
+"Technical introduction and specifications for native BCH tokens.":
+  Wprowadzenie techniczne i specyfikacje natywnych tokenów BCH.
+"The default node for miners and newcomers looking to run nodes right now.":
+  Domyślny węzeł dla górników i nowych użytkowników, którzy chcą już teraz uruchamiać węzły.
+"The project documents a mainnet registry and lists the public mainnet app as coming soon.":
+  Projekt dokumentuje rejestr w sieci głównej, a publiczną aplikację w sieci głównej zapowiada jako dostępną wkrótce.
+"Third-party BCH RPC-over-HTTP service and API reference.":
+  Zewnętrzna usługa BCH RPC-over-HTTP i dokumentacja referencyjna API.
+"Token primitives, metadata and specifications.":
+  Prymitywy tokenów, metadane i specyfikacje.
+"Tooling for distributing CashTokens.":
+  Narzędzia do dystrybucji CashTokens.
+"Tools for autonomous agents and their records on Bitcoin Cash.":
+  Narzędzia dla autonomicznych agentów i ich zapisów na Bitcoin Cash.
+"Trading or conversion service with BCH information; check regional access, fees and withdrawals.":
+  Serwis handlu lub konwersji z informacjami o BCH; sprawdź dostępność w regionie, opłaty i wypłaty.
+"TypeScript program for updating BCMR token metadata on chain.":
+  Program w TypeScript do aktualizowania metadanych tokenów BCMR on-chain.
+"Work directly with transactions, Script and the VM: construct and verify transactions, inspect bytecode and debug execution.":
+  "Pracuj bezpośrednio z transakcjami, Script i VM: konstruuj i weryfikuj transakcje, analizuj kod bajtowy i debuguj wykonanie."

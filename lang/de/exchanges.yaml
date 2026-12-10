@@ -1,14 +1,19 @@
 ---
 title: Tauschbörsen
 sub: Kaufe Bitcoin Cash
-recommended: Empfohlene Tauschbörsen
-kraken:
-  desc: Kraken ist in Nordamerika und Europa tätig.
-  btn: Besuche Kraken
-coinbase:
-  desc: Kaufen Sie Bitcoin Cash aus Nordamerika, Europa, Australien, Singapur und mehr.
-  btn: Besuche Coinbase
-coinex:
-  desc: Konvertieren Sie jede Kryptowährung in Bitcoin Cash von überall.
-  btn: Besuche Coinex
-more: Weitere Tauschbörsen
+guide: Mehr als 100 Tauschbörsen weltweit unterstützen Bitcoin Cash. Unsere Liste ist eine kuratierte Auswahl und nicht vollständig. Vergleiche die in deinem Land verfügbaren Dienste, ihre Gebühren, Zahlungsmethoden und Auszahlungsregeln. Wähle bei der Auszahlung natives Bitcoin Cash (BCH) und prüfe die Empfangsadresse. Bei einem Konto bei einer Tauschbörse und bei einer Wallet, deren Schlüssel du selbst hältst, ist die Verwahrung unterschiedlich geregelt.
+full-list-start: Eine vollständige Liste findest du
+full-list-link: hier
+full-list-end: (von dieser Website nicht geprüft).
+search: Tauschbörsen nach Namen durchsuchen
+type: Typ
+none: Keine Tauschbörse passt zu diesen Filtern.
+centralized:
+  title: Zentralisierte Tauschbörsen
+  sub: Konto eröffnen und handeln, oft mit deiner Landeswährung
+swap:
+  title: Swap-Dienste
+  sub: Eine andere Kryptowährung in BCH tauschen
+p2p:
+  title: Peer-to-Peer-Tauschbörsen
+  sub: Direkt mit anderen Menschen handeln

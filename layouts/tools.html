@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<section class="section cells">
+	{{- /* The tools are listed in data/tools.yaml. */}}
+	{{- range hugo.Data.tools }}
+		<div class="cell">
+			<div>
+				<h2 class="cell__title">{{ partial "t.html" .title }}</h2>
+				<p class="muted">{{ partial "t.html" .sub }}</p>
+			</div>
+			{{- with .page }}
+				<div><a class="btn btn--primary" href="{{ strings.TrimPrefix "/" . | relLangURL }}">{{ partial "t.html" "ui.try-now" }}</a></div>
+			{{- end }}
+			{{- with .url }}
+				<div><a class="btn btn--primary" href="{{ . }}" target="_blank" rel="noopener">{{ partial "t.html" "ui.try-now" }}{{ partial "ext-icon.html" . }}</a></div>
+			{{- end }}
+		</div>
+	{{- end }}
+</section>
+{{ end }}

@@ -1,0 +1,7 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<nav class="link-cells" aria-label="{{ partial "t.html" "use.title" }}">
+{{ range hugo.Data.use_actions }}<a id="{{ .id }}" href="{{ printf "%s/" .id | relLangURL }}">{{ partial "t.html" (printf "use.%s.title" .id) }}</a>{{ end }}
+</nav>
+{{ end }}
+{{ define "scripts" }}{{ partial "script.html" "js/use-redirect.js" }}{{ end }}

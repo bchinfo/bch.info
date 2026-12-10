@@ -1,14 +1,19 @@
 ---
 title: Corretoras
 sub: Compre Bitcoin Cash
-recommended: Corretoras recomendadas
-kraken:
-  desc: A Kraken opera na América do Norte e Europa.
-  btn: Visite Kraken
-coinbase:
-  desc: Compre Bitcoin Cash desde América do Norte, Europa, Austrália e outros.
-  btn: Visite Coinbase
-coinex:
-  desc: Converta qualquer criptomoeda em Bitcoin Cash desde qualquer lugar.
-  btn: Visite Coinex
-more: Mais corretoras
+guide: Mais de 100 corretoras em todo o mundo oferecem suporte ao Bitcoin Cash. A nossa lista de corretoras é uma seleção com curadoria e não é exaustiva. Compare os serviços disponíveis no seu país, as taxas, os métodos de pagamento e as regras de saque. Ao sacar, escolha Bitcoin Cash (BCH) nativo e verifique o endereço de recebimento. Uma conta em corretora e uma carteira em que você guarda as chaves têm arranjos de custódia diferentes.
+full-list-start: Para uma lista completa,
+full-list-link: clique aqui
+full-list-end: (não verificada por este site).
+search: Buscar corretoras por nome
+type: Tipo
+none: Nenhuma corretora corresponde a estes filtros.
+centralized:
+  title: Corretoras centralizadas
+  sub: Abra uma conta e negocie, muitas vezes com a sua moeda local
+swap:
+  title: Serviços de swap
+  sub: Troque outra criptomoeda por BCH
+p2p:
+  title: Corretoras ponto a ponto
+  sub: Negocie diretamente com outras pessoas

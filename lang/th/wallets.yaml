@@ -1,11 +1,16 @@
 ---
 title: กระเป๋า
 sub: ส่ง รับ และถือ Bitcoin Cash ด้วยกระเป๋า
+device: อุปกรณ์
+cashtokens: รองรับ CashTokens
+known: เป็นที่รู้จัก
+none: ไม่มีกระเป๋าที่ตรงกับตัวกรองเหล่านี้
+clear: ล้างตัวกรอง
 mobile:
   title: กระเป๋าบนมือถือ
   sub: ใช้งานง่ายและปลอดภัย
 desktop:
-  title: กาะเป๋าสำหรับคอมฯ
+  title: กระเป๋าสำหรับคอมฯ
   sub: อีกขั้นของกระเป๋าสำหรับคอมฯ
 hardware:
   title: กระเป๋าฮาร์ดแวร์
@@ -13,6 +18,8 @@ hardware:
 paper:
   title: กระเป๋ารูปแบบกระดาษ
   sub: สำหรับเป็นของขวัญ
-browser:
-  title: Browser wallets
-  sub: Get started quickly
+web:
+  title: กระเป๋าบนเว็บ
+  sub: เริ่มต้นใช้งานได้อย่างรวดเร็ว
+search: ค้นหากระเป๋าตามชื่อ
+filter-help: เลือกแพลตฟอร์มที่คุณใช้ หากไม่เลือกแพลตฟอร์มใดเลย จะแสดงทุกแพลตฟอร์ม

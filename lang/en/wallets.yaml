@@ -1,5 +1,10 @@
 title: Wallets
 sub: Send, receive and hold Bitcoin Cash with a wallet
+device: Device
+cashtokens: Supports CashTokens
+known: Well known
+none: No wallets match these filters.
+clear: Clear filters
 mobile:
   title: Mobile wallets
   sub: Easy and safe for most people
@@ -12,6 +17,9 @@ hardware:
 paper:
   title: Paper wallets
   sub: Ideal for gifts
-browser:
-  title: Browser wallets
+web:
+  title: Web wallets
   sub: Get started quickly
+
+search: Search wallets by name
+filter-help: Select any platforms you use. Leave all platforms unchecked to show every platform.

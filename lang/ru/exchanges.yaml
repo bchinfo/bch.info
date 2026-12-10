@@ -1,14 +1,19 @@
 ---
-title: Exchanges
-sub: Buy Bitcoin Cash
-recommended: Recommended exchanges
-kraken:
-  desc: Kraken operates in North America and Europe.
-  btn: Visit Kraken
-coinbase:
-  desc: Buy Bitcoin Cash from North America, Europe, Australia, Singapore and more.
-  btn: Visit Coinbase
-coinex:
-  desc: Convert any cryptocurrency into Bitcoin Cash from anywhere.
-  btn: Visit Coinex
-more: More exchanges
+title: Биржи
+sub: Купить Bitcoin Cash
+guide: Bitcoin Cash поддерживают более 100 бирж по всему миру. Наш список бирж — избранная подборка, он не является исчерпывающим. Сравнивайте сервисы, доступные в вашей стране, их комиссии, способы оплаты и правила вывода средств. При выводе выбирайте нативный Bitcoin Cash (BCH) и проверяйте адрес получения. Аккаунт на бирже и кошелек, ключи от которого находятся у вас, — это разные схемы хранения средств.
+full-list-start: Полный список можно посмотреть
+full-list-link: здесь
+full-list-end: (этот сайт его не проверял).
+search: Поиск бирж по названию
+type: Тип
+none: Нет бирж, подходящих под эти фильтры.
+centralized:
+  title: Централизованные биржи
+  sub: Откройте аккаунт и торгуйте, часто за местную валюту
+swap:
+  title: Сервисы обмена
+  sub: Обменяйте другую криптовалюту на BCH
+p2p:
+  title: P2P-биржи
+  sub: Торгуйте напрямую с другими людьми

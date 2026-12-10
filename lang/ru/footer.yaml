@@ -1,14 +1,7 @@
 ---
-individuals: Individuals
-wallets: Wallets
-exchanges: Exchanges
-explorers: Explorers
-developers: Developers
-nodes: Nodes
-libraries: Developer tools
-resources: Resources
-community: Community links
-media: Media kit
-github: GitHub repo
-tools: CashAddr conversion
-tools-tools: Tools
+explorers: Обозреватели
+developers: Разработчики
+community: Ссылки сообщества
+tools-tools: Инструменты
+specs: Спецификации
+third-party-note: bch.info не управляет ни одним из этих сервисов. Мы проверяем каждый из них перед добавлением в список, но не можем гарантировать его безопасность.

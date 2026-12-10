@@ -1,0 +1,13 @@
+# Where the links in the homepage box go. Each name matches a key under "box" in
+# lang/<language>/index.yaml.
+rows:
+  - key: kings
+    url: /about/#history
+  - key: transact
+    url: /about/#scaling
+  - key: middlemen
+    url: /about/#tools
+links:
+  easy: /about/#smooth-money
+  reliable: /about/#reliable
+  torch: /about/#legacy

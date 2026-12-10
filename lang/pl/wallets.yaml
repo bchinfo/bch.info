@@ -1,6 +1,11 @@
 ---
 title: Portfele
 sub: Wysyłaj, odbieraj i oszczędzaj Bitcoin Cash za pomocą portfela
+device: Urządzenie
+cashtokens: Obsługuje CashTokens
+known: Dobrze znane
+none: Żaden portfel nie pasuje do tych filtrów.
+clear: Wyczyść filtry
 mobile:
   title: Portfele mobilne
   sub: Łatwe i bezpieczne dla większości ludzi
@@ -13,6 +18,8 @@ hardware:
 paper:
   title: Portfele papierowe
   sub: Idealny na prezenty
-browser:
-  title: Browser wallets
-  sub: Get started quickly
+web:
+  title: Portfele internetowe
+  sub: Zacznij szybko
+search: Szukaj portfeli po nazwie
+filter-help: Zaznacz platformy, z których korzystasz. Zostaw wszystkie niezaznaczone, aby zobaczyć każdą platformę.

@@ -1,13 +1,4 @@
 ---
 title: Knoten
 sub: Seien Sie Teil des Netzwerks, indem Sie einen Knoten betreiben
-recommended:
-  title: Empfohlene Knoten für Miner
-  bchn: <b>Bitcoin Cash Node (BCHN)</b> ist ein professioneller und miner-freundlicher Knoten.
-  btn: Gehe zur Website
-popular:
-  title: Beliebte Knoten
-  sub: Häufig verwendet bei Tauschbörsen und Diensten
-less:
-  title: Kommende Knoten
-  sub: Erkunden Sie die neuesten Funktionen
+who: "Miner? Pool? Entwickler auf der Suche nach Blockchain-Daten? Tauschbörse, die volle Kontrolle will? Zahlungsabwickler, der Transaktionen aus erster Hand weiterleiten will? Smart-Contract-Dienst, der die Chain beobachtet? Wer eine Verwendung dafür hat, kann einen Knoten betreiben. Wer keine hat, muss es nicht!"

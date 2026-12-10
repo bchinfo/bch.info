@@ -1,3 +1,9 @@
 ---
 sub: คู่มีที่มีประโยชน์สำหรับ Bitcoin Cash
 conversion: เครื่องมือแปลงรูปแบบที่อยู่
+faucet: Faucet สำหรับ Testnet3
+faucet-sub: รับ Bitcoin Cash บน testnet เพื่อใช้ในการทดสอบ
+faucet-alt: Faucet ทางเลือกสำหรับ Testnet3
+faucet-alt-sub: รับ Bitcoin Cash บน testnet เพื่อใช้ในการทดสอบ
+faucet-chipnet: Faucet สำหรับ Chipnet
+faucet-chipnet-sub: รับ Bitcoin Cash บน chipnet เพื่อใช้ในการทดสอบ

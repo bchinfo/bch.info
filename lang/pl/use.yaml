@@ -1,0 +1,43 @@
+title: Zdobądź i używaj
+sub: Wybierz portfel, zdobądź trochę BCH i zacznij z niego korzystać.
+wallets:
+  title: Wybierz portfel
+send-receive:
+  title: Wysyłaj i odbieraj
+  text: Znajdź swój adres odbiorczy BCH, przekaż go nadawcy i sprawdź płatność w portfelu.
+exchanges:
+  title: Kup lub sprzedaj BCH
+use-bitcoin-cash:
+  title: Wydawaj
+  text: Znajdź miejsca, w których wydasz BCH na codzienne towary i usługi.
+activities:
+  spend:
+    title: Wydawaj na towary i usługi
+    text: Szukasz miejsca, w którym wydasz swoje pierwsze BCH? Znajdź sklep w pobliżu albo przejrzyj online towary, karty podarunkowe i usługi turystyczne. Sprawdź, czy sprzedawca oferuje płatność BCH za twój zakup. Przy kasie zeskanuj rachunek portfelem i przed wysłaniem potwierdź kwotę.
+  debit-cards:
+    title: Płać kartą w sklepach i online
+    text: Kryptowalutowa karta debetowa pozwala wydawać BCH w sklepach, które przyjmują zwykłe płatności kartą. Dostawca przelicza twoje kryptowaluty, a sklep otrzymuje płatność kartą. Porównaj karty, a następnie sprawdź opłaty wydawcy, dostępność w twoim kraju i to, czy do płatności możesz wybrać BCH. Jednym z przykładów jest Coinbase Card.
+  merchant-maps:
+    title: Znajdź sklep w pobliżu
+    text: Zanim wyjdziesz, sprawdź lokalną mapę. Na mapie Cryptwerk szukaj Bitcoin Cash wśród opcji płatności każdego sklepu. Na miejscu poproś sklep o potwierdzenie, że przyjmuje BCH.
+  spending-directories:
+    title: Znajdź miejsca do wydawania online
+    text: Przeglądaj wpisy BCH w Cryptwerk według kategorii albo skorzystaj z katalogu BitPay, żeby znaleźć sklepy i karty podarunkowe. Sprawdź, jakie opcje płatności są dostępne dla twojego zamówienia.
+spending-close: To tylko przykłady. Przeglądaj dalej mapy, katalogi i linki społeczności, aby znaleźć więcej miejsc, w których wydasz Bitcoin Cash.
+discover: Odkryj więcej projektów BCH
+token-guidance:
+  wallet: Zanim odbierzesz tokeny, sprawdź, czy zainstalowana wersja portfela obsługuje CashTokens na twoim urządzeniu. Przykłady to Electron Cash, Selene Wallet, Cashonize, Paytaca i OPTN Wallet. Inne portfele też mogą je obsługiwać.
+  address: Na ekranie Odbierz w portfelu wybierz adres odbiorczy CashTokens lub jego kod QR. Zwykły adres BCH i jego odpowiednik z obsługą tokenów wskazują to samo miejsce docelowe na Bitcoin Cash. Format z obsługą tokenów informuje nadawcę, że odbiorca potrafi obsłużyć tokeny. Portfel zgodny ze standardem CashTokens odmówi wysłania tokenów na zwykły adres BCH.
+  transfer: Jeśli transakcja jednak dostarczyła tokeny na zwykły adres BCH, sam format adresu ich nie niszczy. Sprawdź identyfikator transakcji w eksploratorze obsługującym CashTokens. Jeśli tokeny nadal tam są, do ich wydania potrzebne jest oprogramowanie obsługujące CashTokens i kontrola nad tym adresem. W przypadku wpłaty na giełdę skontaktuj się z giełdą i podaj identyfikator transakcji. Tylko giełda kontroluje ten adres i może powiedzieć, czy jest w stanie zaksięgować tokeny.
+tokens-defi:
+  title: Tokeny i DeFi
+  text: Bitcoin Cash ma mały, ale rosnący ekosystem DeFi. CashTokens i nowsze funkcje inteligentnych kontraktów pozwalają programistom budować giełdy, platformy handlowe i aplikacje pożyczkowe bezpośrednio na BCH. Oto cztery miejsca, od których możesz zacząć.
+  projects: Handluj, kolekcjonuj lub pożyczaj
+  receive: Odbieraj CashTokens w swoim portfelu
+  choose: Wybierz zgodny portfel
+  address: Udostępnij swój adres odbiorczy dla tokenów
+  transfer: Tokeny wysłane już na zwykły adres BCH?
+  cauldron: Poznaj pary handlowe tokenów i pule płynności na Bitcoin Cash.
+  cashmint: Przeglądaj NFT i odkrywaj kolekcje wyemitowane na BCH.
+  guanaco-dex: Porównaj pary tokenów i poznaj drugą giełdę BCH.
+  paryonusd: Dowiedz się, jak ludzie używają BCH jako zabezpieczenia, by pożyczyć token denominowany w dolarach.

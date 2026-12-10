@@ -1,13 +1,4 @@
 ---
-title: Full nodes
+title: Nœuds complets
 sub: Faites partie du réseau en faisant tourner un noeud complet (full node)
-recommended:
-  title: Noeud recommandé pour les mineurs
-  bchn: <b>Bitcoin Cash Node (BCHN)</b> est un nœud professionnel et orienté mineur.
-  btn: Accéder au site Web
-popular:
-  title: Nœuds populaires
-  sub: Généralement utilisé par les échanges et autres services
-less:
-  title: Nouveaux nœuds
-  sub: Explorez les dernières fonctionnalités
+who: "Mineur ? Pool ? Développeur à la recherche de données de la blockchain ? Échange qui veut un contrôle total ? Processeur de paiement qui veut un relais de première main ? Service de smart contracts qui surveille la chaîne ? Si vous en avez l'usage, vous pouvez faire tourner un nœud. Sinon, rien ne vous y oblige !"

@@ -1,6 +1,11 @@
 ---
 title: Portefeuilles
 sub: Envoyez, recevez et détenez Bitcoin Cash avec un portefeuille
+device: Appareil
+cashtokens: Compatible CashTokens
+known: Bien connus
+none: Aucun portefeuille ne correspond à ces filtres.
+clear: Effacer les filtres
 mobile:
   title: Portefeuilles mobiles
   sub: Faciles et sûrs pour la plupart des utilisateurs
@@ -13,6 +18,8 @@ hardware:
 paper:
   title: Portefeuilles papier
   sub: Idéaux pour des cadeaux
-browser:
-  title: Browser wallets
-  sub: Get started quickly
+web:
+  title: Portefeuilles web
+  sub: Démarrez rapidement
+search: Rechercher par nom
+filter-help: Sélectionnez les plateformes que vous utilisez. Laissez toutes les plateformes décochées pour afficher toutes les plateformes.

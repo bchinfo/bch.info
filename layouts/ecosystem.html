@@ -1,0 +1,57 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+{{- $entries := partial "ecosystem-entries.html" . }}
+{{- /* The same finder as the wallets and exchanges pages, filtered by category;
+       assets/js/finder.js makes the filters work. */}}
+<section class="section wallets">
+	<form class="wallets__filters needs-js" id="ecosystem-filters" data-field="category">
+		{{ partial "filter-search.html" (dict "key" "ecosystem.search" "list" "ecosystem-list") }}
+		<fieldset>
+			<legend class="label">{{ partial "t.html" "ecosystem.category" }}</legend>
+			{{- range where hugo.Data.ecosystem_categories "id" "ne" "all" }}
+				{{- /* The id lets a link such as /ecosystem/#nodes open the page on that category. */}}
+				<label class="opt" id="{{ .id }}">
+					<input type="checkbox" name="category" value="{{ .id }}">
+					<span class="opt__text"><b>{{ partial "name.html" .name }}</b></span>
+					<span class="opt__count">{{ len (where $entries "categories" "intersect" (slice .id)) }}</span>
+				</label>
+			{{- end }}
+			{{- /* Exchanges and wallets are not listed here: each has its own page, which
+			       is the one place they are kept (data/exchanges.yaml, data/wallets.yaml). */}}
+			<div class="opt-links">
+				{{- range slice "exchanges" "wallets" }}
+					<a class="opt" href="{{ printf "%s/" . | relLangURL }}"><span class="opt__text"><b>{{ partial "t.html" (printf "index.ecosystem.%s" .) }}</b></span><span aria-hidden="true">→</span></a>
+				{{- end }}
+			</div>
+		</fieldset>
+		<button class="btn btn--outline btn--small" type="reset">{{ partial "t.html" "ecosystem.clear" }}</button>
+	</form>
+	<div class="wallets__list" id="ecosystem-list">
+		<p class="wallets__count label" role="status" aria-live="polite" aria-atomic="true">{{ partial "t.html" "ecosystem.count" }} <b>{{ len $entries }}</b> / {{ len $entries }}</p>
+		{{- range $i, $entry := $entries }}
+			{{- $logo := index hugo.Data.ecosystem_logos .logo_key }}
+			{{- if not $logo }}{{ errorf "Missing Ecosystem logo: %s" .logo_key }}{{ end }}
+			<a class="wallet-row" id="entry-{{ .id }}" href="{{ .url }}" target="_blank" rel="noopener noreferrer" data-name="{{ .name }}" data-search="{{ .name }} {{ partial "name.html" .desc }} {{ partial "name.html" .kind }} {{ with .status_note }}{{ partial "name.html" . }}{{ end }}" data-kinds="{{ delimit .categories " " }}">
+				{{ partial "finder-logo.html" (dict "src" $logo "name" .name "lazy" (ge $i 8) "dark" (eq .logo_key "knuth")) }}
+				<span class="wallet-row__text">
+					{{- /* An older address of the entry, kept so that links to it still work. */}}
+					<span id="{{ printf "%s-%s" .kind .name | anchorize }}" aria-hidden="true"></span>
+					<span class="wallet-row__name">{{ .name }}</span>
+					<span class="wallet-row__desc">{{ partial "name.html" .desc }}</span>
+					{{- with .status_note }}
+						<span class="wallet-row__note">{{ partial "name.html" . }}</span>
+					{{- end }}
+				</span>
+				<span class="wallet-row__tags"><span class="label">{{ partial "name.html" .kind }}</span></span>
+				<span class="wallet-row__go" aria-hidden="true">→</span>
+			</a>
+		{{- end }}
+		<div class="wallets__empty" hidden>
+			<p>{{ partial "t.html" "ecosystem.none" }}</p>
+			<button class="btn btn--outline btn--small" type="reset" form="ecosystem-filters">{{ partial "t.html" "ecosystem.clear" }}</button>
+		</div>
+	</div>
+</section>
+{{ partial "ecosystem-criteria.html" . }}
+{{ end }}
+{{ define "scripts" }}{{ partial "script.html" "js/finder.js" }}{{ end }}

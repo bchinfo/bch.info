@@ -1,8 +1,81 @@
 ---
-sub: Librairies et SDKs
+sub: Commencez à créer des applications et à étudier Bitcoin Cash.
+thanks-prefix: Avec nos remerciements à
+thanks-suffix: et aux contributeurs des outils référencés ci-dessus.
+resource-notice: Vérifiez la documentation actuelle, l'état de maintenance et la compatibilité avant d'utiliser un outil ou une bibliothèque. Certaines ressources peuvent être obsolètes ou dépréciées. Suivez les bonnes pratiques de développement sécurisé, passez en revue les dépendances et testez de manière approfondie avant d'utiliser des fonds réels.
+start-title: Premiers pas
+start-text: Commencez par un paiement simple. Une transaction BCH dépense des sorties de transaction non dépensées (UTXO) existantes et en crée de nouvelles pour le destinataire et l'éventuel rendu de monnaie. La différence entre le montant des entrées et celui des sorties paie les frais de transaction.
+start-practice: "Construisez un petit exemple : créez une adresse de réception, trouvez un UTXO de test, construisez et signez un paiement, puis diffusez-le sur Chipnet et examinez le résultat. Gardez les clés de test séparées des portefeuilles qui détiennent des fonds réels."
+start-tools: Réseaux de test et outils
+start-cashscript: Commencer à développer avec CashScript
+evm-title: Vous venez d'Ethereum ou d'une autre chaîne EVM ?
+evm-concern: Aspect du développement
+evm-bch: Modèle BCH / UTXO
+evm-ethereum: Modèle Ethereum / EVM
+evm-spending: Dépenser des fonds
+evm-spending-bch: Sélectionnez des sorties existantes et créez-en de nouvelles, y compris le rendu de monnaie.
+evm-spending-ethereum: Envoyez des transactions depuis des comptes dotés de soldes et de nonces.
+evm-execution: Exécution des contrats
+evm-execution-bch: Les scripts valident si une sortie peut être dépensée par la transaction proposée.
+evm-execution-ethereum: L'exécution d'un contrat peut modifier un stockage persistant et appeler d'autres contrats.
+evm-state: État de l'application
+evm-state-bch: Reportez l'état dans de nouvelles sorties ; les covenants peuvent contraindre ces sorties.
+evm-state-ethereum: Mettez à jour l'état de l'application conservé dans le stockage du contrat.
+evm-takeaway: Sur BCH, concevez d'abord la transaction, ses entrées et ses sorties. Une syntaxe familière ne rend pas un contrat EVM portable ; réexaminez ses hypothèses en matière d'état, d'autorisation et de construction des transactions.
+evm-references: Références de comparaison
+evm-accounts: Comptes Ethereum
+evm-transactions: Transactions
+evm-vm: EVM
+libraries-title: Bibliothèques et documentation
+libraries-text: Choisissez vos outils selon la tâche qu'ils accomplissent. Les SDK de portefeuille, les primitives de transaction, les environnements de débogage et les services blockchain répondent chacun à une partie différente des besoins d'une application.
+libraries-wallets: Choisissez une intégration prise en charge par le portefeuille de l'utilisateur. WalletConnect pour BCH demande des adresses et des signatures ; CashConnect utilise des actions définies par des templates ; WizardConnect prend en charge les sessions de portefeuille HD ; XO Stack coordonne les transactions entre participants. Vérifiez le réseau, les autorisations demandées, les entrées et les sorties de la transaction et la responsabilité de la signature avant de demander une approbation.
+libraries-more: Plus de bibliothèques, de SDK et de services dans Écosystème
+contracts-text: Commencez par CashScript pour le développement de dApps BCH. Définissez les conditions de dépense des sorties, puis construisez des transactions qui les satisfont. Séparez les règles de dépense imposées par le script de l'interface de l'application. Les covenants peuvent contraindre les sorties de la transaction et reporter l'état, mais ils ont toujours besoin des règles d'autorisation qu'exige votre application.
+contracts-more: Plus d'outils pour les contrats
+contracts-limitations: Code source et limites de SolidCash
+nodes-title: Logiciels de nœud
+nodes-text: Les implémentations de nœud complet valident les règles de consensus de BCH. Les API de nœud hébergées et les indexeurs offrent un accès pratique aux données, avec leurs propres hypothèses de confiance et de disponibilité. Vérifiez les versions actuelles et les exigences de mise à jour à la source officielle de chaque projet.
+protocol-title: Protocole et CHIPs
+protocol-text: Appuyez-vous sur les spécifications et les Cash Improvement Proposals pour étudier les règles du protocole et les mises à jour proposées. Distinguez une proposition d'une règle activée, et consultez la documentation actuelle des nœuds pour les dates d'activation et la compatibilité.
 aio: Tout en un
 data: Données et utilitaires
 bc: Réseau
 smart-contracts: Smart contracts
 tokens: Jetons (tokens)
-rest: REST APIs
+rest: API REST
+start-lab: S'exercer sur une transaction
+start-glossary: Glossaire du développeur
+start-essentials: Apprendre l'essentiel
+libraries-group-libraries: Bibliothèques
+libraries-group-middleware: Middleware et données de la chaîne
+libraries-group-reference: Débogage et référence
+libraries-group-wallets: Connexions aux portefeuilles
+libraries-infrastructure: Si vous exploitez votre propre infrastructure, gardez l'accès RPC privé, protégez les connexions publiques avec TLS, surveillez la synchronisation des nœuds et des index, et vérifiez les versions au regard des mises à jour du réseau.
+libraries-infrastructure-link: Guide d'infrastructure
+libraries-wallets-link: Guide de connexion aux portefeuilles
+contracts-testing: Testez les dépenses réussies et les cas rejetés, notamment les signatures, les timelocks, la gestion des jetons et les transitions d'état. Vérifiez la taille des scripts et les limites de ressources de la VM par rapport aux règles de votre réseau cible.
+contracts-script: Scripts et covenants
+contracts-examples: Exemples de contrats et flux de travail du SDK
+contracts-vm-limits: Limites de la VM
+reference-opcodes: Référence des opcodes de CashVM
+reference-opcodes-desc: Comportement des opcodes, effets sur la pile et limites de la VM.
+reference-tokens: Documentation CashTokens
+reference-tokens-desc: Primitives de jetons, métadonnées et spécifications.
+essential-1-title: Clés et adresses
+essential-1-text: Comprenez les clés privées, les sauvegardes de portefeuille et les chemins de dérivation. Vérifiez le préfixe CashAddr et le réseau auquel votre client se connecte réellement.
+essential-1-link: Portefeuilles et adresses
+essential-2-title: Synchronisation du portefeuille
+essential-2-text: Découvrez les adresses de réception et de change, suivez les UTXO et réconciliez les mises à jour après une reconnexion ou une réorganisation de la chaîne.
+essential-2-link: Synchronisation du portefeuille
+essential-3-title: Transactions et signatures
+essential-3-text: Construisez explicitement les entrées, les sorties, le rendu de monnaie et les frais. Examinez les données sur lesquelles une signature s'engage et vérifiez les scripts par rapport aux sorties qui financent la transaction.
+essential-3-link: Transactions et CashVM
+essential-4-title: CashTokens et métadonnées
+essential-4-text: Préservez les montants de jetons et les NFT lorsque vous construisez les sorties et le rendu de monnaie. Vérifiez les métadonnées des jetons séparément de la catégorie et du montant on-chain.
+essential-4-link: CashTokens et BCMR
+essential-5-title: Cycle de vie d'un paiement
+essential-5-text: La diffusion, l'acceptation dans le mempool et la confirmation sont des états différents. Gérez les dépenses conflictuelles et les réorganisations ; un paiement non confirmé n'est pas définitif.
+essential-5-link: Réseau et confirmations
+essential-6-title: Confidentialité
+essential-6-text: Les transactions publiques peuvent relier des adresses et des UTXO. Réfléchissez à ce que le serveur de votre portefeuille peut observer, évitez de réutiliser des adresses sans nécessité et comprenez les limites des reusable payment codes et de CashFusion.
+essential-6-link: Confidentialité

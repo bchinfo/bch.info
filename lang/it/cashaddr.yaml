@@ -2,12 +2,16 @@
 title: Strumento per la conversione tra Indirizzi cash - Indirizzi legacy
 sub: Strumento per la conversione tra indirizzi
 convert: Converti
-not-valid: Questo indirizzo non è valido
 paste: Incolla un indirizzo
 is-not-valid: non è un indirizzo valido
+copied: Copiato
+offline: Scarica per l'uso offline
 cashaddr:
   title: Indirizzo cash
   sub: Formato nuovo e più sicuro - non sarà confuso con quello di Bitcoin (BTC) o altre valute
+token:
+  title: Indirizzo CashTokens
+  sub: Formato compatibile con i token - indica che il portafoglio può ricevere CashTokens
 legacy:
   title: Indirizzo legacy
   sub: Invia solo Bitcoin Cash (BCH) a questo indirizzo o potresti perdere i fondi inviati

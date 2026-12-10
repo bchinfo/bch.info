@@ -1,11 +1,16 @@
 ---
 title: CHIPs
 sub: Cash Improvement Proposals
-description: Cash Improvement Proposals (CHIPs) are documents that record proposals to upgrade the Bitcoin Cash protocol, and their ongoing progress, both technical and consensus-building.
-all: All
-chip-title: Title
-last-updated: Last updated
-consensus: Consensus
-activated: Activated
+description: Cash Improvement Proposals (CHIPs) sind Dokumente, die Vorschläge für Upgrades des Bitcoin-Cash-Protokolls festhalten, samt ihrem laufenden Fortschritt, sowohl technisch als auch bei der Konsensfindung.
+all: Alle
+chip-title: Titel
+last-updated: Zuletzt aktualisiert
+consensus: Betrifft den Konsens?
+activated: Aktiviert
 tags: Tags
-error: No CHIP matched the selected tags.
+error: Kein CHIP passt zu den ausgewählten Tags.
+process: Ein empfohlener Prozess ist hier zu finden.
+values:
+  "yes": "Ja"
+  "no": "Nein"
+  pending: Ausstehend

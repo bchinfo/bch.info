@@ -1,0 +1,382 @@
+# The lines about the wallets, exchanges, projects and other entries written in
+# /data/, by their English text. layouts/_partials/name.html reads this file.
+"A BCH CashTokens automated market maker for token swaps and liquidity pools.":
+  トークンのスワップと流動性プールに対応した、BCH CashTokensの自動マーケットメーカー。
+"A BCH and CashTokens exchange application with swaps and liquidity pools.":
+  スワップと流動性プールを備えた、BCHとCashTokensの取引所アプリケーション。
+"A BCH block explorer for looking up blocks, transactions and addresses.":
+  ブロック、トランザクション、アドレスを調べられるBCHブロックエクスプローラー。
+"A BCH contract application for creating and trading future-dated payment coupons.":
+  将来の日付で支払われるクーポンを作成・取引できるBCHコントラクトアプリケーション。
+"A BCH explorer destination for blockchain data and lookups.":
+  ブロックチェーンのデータを調べられるBCHエクスプローラー。
+"A BCH explorer with transaction and CashTokens lookup routes.":
+  トランザクションとCashTokensを検索できるBCHエクスプローラー。
+"A BCH marketplace that connects AI-agent shopping tools with merchants.":
+  AIエージェントのショッピングツールと店舗をつなぐBCHマーケットプレイス。
+"A BCH quest application for finding and collecting location-based cashdrops.":
+  位置情報に基づくcashdropを探して集めるBCHクエストアプリケーション。
+"A BCH smart-contract protocol for hedging and leveraged positions. Check the availability of applications using it.":
+  ヘッジとレバレッジポジションのためのBCHスマートコントラクトプロトコル。これを利用するアプリケーションの提供状況を確認してください。
+"A BCH wallet for mobile, desktop and the web, with CashAddr and QR-code payments.":
+  モバイル、デスクトップ、ウェブで使えるBCHウォレット。CashAddrとQRコードでの支払いに対応。
+"A BCH-based social application with on-chain messages and native tipping.":
+  オンチェーンのメッセージとネイティブな投げ銭機能を備えた、BCHベースのソーシャルアプリケーション。
+"A BCH-collateralized CashToken stablecoin and borrowing application.":
+  BCHを担保とするCashTokenのステーブルコインと、その借り入れアプリケーション。
+"A BCH-focused service for buying gift cards, prepaid cards and subscriptions.":
+  ギフトカード、プリペイドカード、サブスクリプションを購入できるBCH特化のサービス。
+"A Bitcoin Cash SPV wallet with desktop CashTokens support and optional CashFusion privacy tools.":
+  デスクトップでCashTokensに対応し、任意でCashFusionのプライバシーツールも使えるBitcoin CashのSPVウォレット。
+"A Bitcoin Cash and CashTokens wallet with web, desktop and Android versions.":
+  ウェブ版、デスクトップ版、Android版があるBitcoin CashとCashTokensのウォレット。
+"A Bitcoin Cash application for creating perpetuity payment arrangements.":
+  永久年金（perpetuity）型の支払いの取り決めを作成できるBitcoin Cashアプリケーション。
+"A Bitcoin Cash application for paying people and sharing money.":
+  人への支払いやお金の共有ができるBitcoin Cashアプリケーション。
+"A Bitcoin Cash block-explorer destination at bchexplorer.cash.":
+  bchexplorer.cashで提供されているBitcoin Cashブロックエクスプローラー。
+"A Bitcoin Cash payment processor for online merchants.":
+  オンライン店舗向けのBitcoin Cash決済事業者。
+"A Bitcoin Cash project for holding a basket of assets as a single CashToken.":
+  複数の資産のバスケットを1つのCashTokenとして保有するためのBitcoin Cashプロジェクト。
+"A Bitcoin Cash token-exchange application with swaps and liquidity pools.":
+  スワップと流動性プールを備えたBitcoin Cashのトークン取引所アプリケーション。
+"A Bitcoin Cash wallet for payments on Android and Linux.":
+  AndroidとLinuxで支払いに使えるBitcoin Cashウォレット。
+"A Bitcoin Cash-only shop for physical vinyl stickers.":
+  実物のビニールステッカーを扱う、Bitcoin Cash専用のショップ。
+"A C++ BCH full node and development platform with language bindings.":
+  言語バインディングを備えた、C++製のBCHフルノード兼開発プラットフォーム。
+"A CashTokens NFT collection with collectible ninja characters.":
+  収集できる忍者キャラクターのCashTokens NFTコレクション。
+"A CashTokens metadata indexer and API maintained by Paytaca.":
+  Paytacaが保守する、CashTokensのメタデータインデクサーとAPI。
+"A European cryptocurrency exchange with BCH markets.":
+  BCH市場のあるヨーロッパの暗号通貨取引所。
+"A Go implementation of a BCH full node with developer-facing APIs.":
+  開発者向けAPIを備えた、Go言語によるBCHフルノード実装。
+"A Japanese cryptocurrency exchange with BCH markets.":
+  BCH市場のある日本の暗号通貨取引所。
+"A Nostr application with Bitcoin Cash integration.":
+  Bitcoin Cashと連携したNostrアプリケーション。
+"A South Korean cryptocurrency exchange with BCH markets.":
+  BCH市場のある韓国の暗号通貨取引所。
+"A South Korean cryptocurrency exchange with a BCH/KRW spot market.":
+  BCH/KRWの現物市場がある韓国の暗号通貨取引所。
+"A Thai cryptocurrency exchange with BCH markets.":
+  BCH市場のあるタイの暗号通貨取引所。
+"A Turkish cryptocurrency exchange with BCH markets in Turkish lira and USDT.":
+  トルコリラ建てとUSDT建てのBCH市場があるトルコの暗号通貨取引所。
+"A Vietnam-based crypto swap service with native BCH support.":
+  ネイティブBCHに対応した、ベトナム拠点の暗号通貨スワップサービス。
+"A browser-based environment for developing and inspecting BCH authentication templates.":
+  BCHのauthentication templateを開発・検査するためのブラウザベースの環境。
+"A client-side BCH paper-wallet generator. Key generation, printing and later sweeping require care.":
+  クライアント側で動作するBCHペーパーウォレット生成ツール。鍵の生成、印刷、その後のsweepには注意が必要です。
+"A collectible NFT project in the Bitcoin Cash ecosystem.":
+  Bitcoin Cashエコシステムの、収集向けNFTプロジェクト。
+"A community hackathon programme for Bitcoin Cash builders, with workshops and project showcases. Check its site for each edition.":
+  Bitcoin Cashのビルダーに向けた、コミュニティのハッカソンプログラム。ワークショップやプロジェクト発表があります。各回の詳細はサイトで確認してください。
+"A community-maintained directory of BCH applications, tools and resources.":
+  コミュニティが運営する、BCHのアプリケーション、ツール、リソースのディレクトリ。
+"A crypto swap service for exchanging native BCH with other cryptocurrencies.":
+  ネイティブBCHを他の暗号通貨と交換できる暗号通貨スワップサービス。
+"A crypto swap service that quotes exchanges into native Bitcoin Cash.":
+  ネイティブのBitcoin Cashへの交換の見積もりを提示する暗号通貨スワップサービス。
+"A crypto swap service with native BCH pairs.":
+  ネイティブBCHのペアがある暗号通貨スワップサービス。
+"A crypto swap service with quotes for native BCH pairs.":
+  ネイティブBCHのペアの見積もりを提示する暗号通貨スワップサービス。
+"A cryptocurrency exchange with BCH spot markets.":
+  BCHの現物市場がある暗号通貨取引所。
+"A cryptocurrency exchange with a BCH market priced in Australian dollars.":
+  オーストラリアドル建てのBCH市場がある暗号通貨取引所。
+"A cryptocurrency exchange with a BCH market priced in Chilean pesos.":
+  チリペソ建てのBCH市場がある暗号通貨取引所。
+"A cryptocurrency exchange with a BCH/USD spot market.":
+  BCH/USDの現物市場がある暗号通貨取引所。
+"A cryptocurrency exchange with a BCH/USDT spot market.":
+  BCH/USDTの現物市場がある暗号通貨取引所。
+"A curated collection of Bitcoin Cash projects and developer resources.":
+  Bitcoin Cashのプロジェクトと開発者向けリソースを厳選したコレクション。
+"A dashboard of Bitcoin Cash node and network statistics.":
+  Bitcoin Cashのノードとネットワークの統計ダッシュボード。
+"A developer framework for building applications on the BCH UTXO network.":
+  BCHのUTXOネットワーク上でアプリケーションを構築するための開発者向けフレームワーク。
+"A directory of Bitcoin Cash applications, tools and learning resources.":
+  Bitcoin Cashのアプリケーション、ツール、学習リソースのディレクトリ。
+"A hardware signing device for BCH and other supported assets, used with companion software.":
+  BCHやその他の対応資産のためのハードウェア署名デバイス。コンパニオンソフトウェアと併用します。
+"A liquidity protocol for native cross-chain swaps, including BCH routes.":
+  BCHのルートを含む、ネイティブなクロスチェーンスワップのための流動性プロトコル。
+"A map for discovering Bitcoin Cash merchants.":
+  Bitcoin Cash対応店舗を見つけるためのマップ。
+"A map of Bitcoin Cash merchants.":
+  Bitcoin Cash対応店舗のマップ。
+"A market-data explorer for CashTokens on Bitcoin Cash.":
+  Bitcoin Cash上のCashTokensの市場データエクスプローラー。
+"A marketplace for buying products with Bitcoin Cash through other users.":
+  他のユーザーを介してBitcoin Cashで商品を購入できるマーケットプレイス。
+"A merchant map for finding places to use Bitcoin Cash.":
+  Bitcoin Cashを使える場所を探すための店舗マップ。
+"A mobile multi-currency wallet that supports sending and receiving Bitcoin Cash.":
+  Bitcoin Cashの送受信に対応した、モバイル向けマルチ通貨ウォレット。
+"A multi-asset mobile wallet with Bitcoin Cash support on iPhone and Android.":
+  iPhoneとAndroidでBitcoin Cashに対応した、モバイル向けマルチアセットウォレット。
+"A multi-device BCH wallet with shared multisignature accounts and configurable spending policies.":
+  共有マルチシグアカウントと設定可能な支出ポリシーを備えた、マルチデバイス対応のBCHウォレット。
+"A peer-to-peer credit-market application on Bitcoin Cash.":
+  Bitcoin Cash上のピアツーピア信用市場アプリケーション。
+"A platform for organizing gaming sessions and competitions with BCH integration.":
+  BCHと連携した、ゲームセッションや大会を開催するためのプラットフォーム。
+"A prediction-market application in the Bitcoin Cash ecosystem.":
+  Bitcoin Cashエコシステムの予測市場アプリケーション。
+"A programming language that compiles contracts to Script.":
+  コントラクトをScriptにコンパイルするプログラミング言語。
+"A public metadata registry for CashTokens names, icons and token information.":
+  CashTokensの名前、アイコン、トークン情報のための公開メタデータレジストリ。
+"A public status listing for Bitcoin Cash Electrum servers.":
+  Bitcoin CashのElectrumサーバーの公開ステータス一覧。
+"A publishing platform for articles, discussion and Bitcoin Cash tips.":
+  記事、議論、Bitcoin Cashの投げ銭のためのパブリッシングプラットフォーム。
+"A resource for developing and comparing zero-knowledge verifiers on Bitcoin Cash.":
+  Bitcoin Cash上のゼロ知識証明の検証者（verifier）を開発・比較するためのリソース。
+"A resource for exploring Bitcoin Cash technology, applications and the network.":
+  Bitcoin Cashの技術、アプリケーション、ネットワークを知るためのリソース。
+"A self-custodial BCH and CashTokens wallet for mobile devices and the Chrome browser.":
+  モバイル端末とChromeブラウザ向けの、セルフカストディ型のBCH・CashTokensウォレット。
+"A self-custodial interface for swapping native BCH across blockchains.":
+  ネイティブBCHをブロックチェーン間でスワップするための、セルフカストディ型インターフェース。
+"A self-custodial mobile wallet for native BCH payments and other supported cryptocurrencies.":
+  ネイティブBCHでの支払いと、その他の対応暗号通貨に使えるセルフカストディ型モバイルウォレット。
+"A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.":
+  BCHやその他の対応暗号通貨を送受信できるセルフカストディ型モバイルウォレット。
+"A self-custodial swap interface that routes native BCH trades across chains.":
+  ネイティブBCHの取引をチェーンをまたいでルーティングする、セルフカストディ型のスワップインターフェース。
+"A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.":
+  BCHやその他の暗号通貨に対応したセルフカストディ型ウォレット。任意でマルチシグアカウントも使えます。
+"A smart-contract language, compiler and TypeScript SDK for Bitcoin Cash.":
+  Bitcoin Cash向けのスマートコントラクト言語、コンパイラ、TypeScript SDK。
+"A smartcard hardware wallet that can be used with Electron Cash to manage BCH.":
+  Electron Cashと併用してBCHを管理できる、スマートカード型のハードウェアウォレット。
+"A tool for creating Bitcoin Cash Metadata Registry files for tokens.":
+  トークン用のBitcoin Cash Metadata Registryファイルを作成するツール。
+"A tool for distributing BCH and CashTokens to multiple recipients.":
+  BCHとCashTokensを複数の受取人に配布するツール。
+"A tool for provably burning CashTokens on Bitcoin Cash.":
+  Bitcoin Cash上のCashTokensを、証明可能な形でバーンするツール。
+"A topic-based publishing application with Bitcoin Cash contributions.":
+  Bitcoin Cashで支援できる、トピック別のパブリッシングアプリケーション。
+"A visual explorer for following Bitcoin Cash transaction flows.":
+  Bitcoin Cashのトランザクションの流れをたどるビジュアルエクスプローラー。
+"A visual representation of blockchain transactions, including Bitcoin Cash.":
+  Bitcoin Cashを含む、ブロックチェーンのトランザクションを視覚化したもの。
+"Access restrictions prevented current lookup verification.":
+  アクセス制限のため、現時点で検索機能を検証できませんでした。
+"An Android wallet for Bitcoin Cash and CashTokens.":
+  Bitcoin CashとCashTokensのAndroidウォレット。
+"An IPFS storage and pinning service with Bitcoin Cash integration.":
+  Bitcoin Cashと連携した、IPFSのストレージ・ピンニングサービス。
+"An NFT collection originally on SmartBCH and now represented on CashTokens.":
+  もとはSmartBCH上にあり、現在はCashTokensで表現されているNFTコレクション。
+"An NFT marketplace for CashTokens on Bitcoin Cash.":
+  Bitcoin Cash上のCashTokensのNFTマーケットプレイス。
+"An annual conference in Ljubljana, Slovenia, celebrating the Bitcoin Cash network upgrade with talks on current and upcoming projects.":
+  スロベニアのリュブリャナで毎年開かれるカンファレンス。Bitcoin Cashのネットワークアップグレードを祝い、現在および今後のプロジェクトについての講演が行われます。
+"An aquarium-style visualization of Bitcoin Cash transactions.":
+  Bitcoin Cashのトランザクションを水族館のように可視化したもの。
+"An educational and advocacy site explaining the case for Bitcoin Cash.":
+  なぜBitcoin Cashなのかを解説する、教育・啓発サイト。
+"An event-booking and dance-ticketing application with BCH payments.":
+  BCH決済に対応した、イベント予約とダンスチケット販売のアプリケーション。
+"An experimental fixed-amount privacy-pool application for BCH and CashTokens.":
+  BCHとCashTokens向けの、実験的な固定額privacy poolアプリケーション。
+"An independent Discord community for Bitcoin Cash discussion.":
+  Bitcoin Cashについて議論する、独立したDiscordコミュニティ。
+"An independent Reddit community discussing Bitcoin Cash.":
+  Bitcoin Cashについて議論する、独立したRedditコミュニティ。
+"An independent Telegram discussion group for BCH topics.":
+  BCHの話題を扱う、独立したTelegramディスカッショングループ。
+"An independent discussion forum covering Bitcoin and Bitcoin Cash.":
+  BitcoinとBitcoin Cashを扱う、独立したディスカッションフォーラム。
+"An independent discussion forum for CashTokens users and builders.":
+  CashTokensのユーザーとビルダーのための、独立したディスカッションフォーラム。
+"An independently maintained directory of Bitcoin Cash ecosystem projects.":
+  独立して運営されている、Bitcoin Cashエコシステムのプロジェクトのディレクトリ。
+"An online multiplayer browser game with Bitcoin Cash integration.":
+  Bitcoin Cashと連携した、オンラインマルチプレイヤーのブラウザゲーム。
+"An online poker application with Bitcoin Cash support.":
+  Bitcoin Cashに対応したオンラインポーカーアプリケーション。
+"An open-source, browser-based BCH address and paper-wallet generator that can run offline.":
+  オフラインでも動作する、オープンソースでブラウザベースのBCHアドレス・ペーパーウォレット生成ツール。
+"An open-source, non-custodial multi-currency wallet with BCH support on mobile and desktop.":
+  モバイルとデスクトップでBCHに対応した、オープンソースでノンカストディアルなマルチ通貨ウォレット。
+"An open-source, non-custodial multi-currency wallet with Bitcoin Cash support.":
+  Bitcoin Cashに対応した、オープンソースでノンカストディアルなマルチ通貨ウォレット。
+"An open-source, self-custodial Bitcoin Cash wallet for everyday payments.":
+  日常の支払いのための、オープンソースでセルフカストディ型のBitcoin Cashウォレット。
+"Analytics for BCH CashTokens, Cauldron pools and exchange activity.":
+  BCHのCashTokens、Cauldronのプール、取引所の動向に関するアナリティクス。
+"BCH blockchain API services and supporting software.":
+  BCHブロックチェーンのAPIサービスと関連ソフトウェア。
+"BCH infrastructure software including the Hub full node and indexing tools.":
+  Hubフルノードやインデックス作成ツールを含む、BCHインフラソフトウェア。
+"BCH network crawler and DNS-seeder software written in Go.":
+  Go言語で書かれた、BCHネットワークのクローラーとDNS seederのソフトウェア。
+"BCH payment processing API for merchant applications.":
+  店舗向けアプリケーションのためのBCH決済処理API。
+"BCH payment tools for merchants and application integrations.":
+  店舗やアプリケーション連携のためのBCH決済ツール。
+"Beta application.":
+  ベータ版アプリケーション。
+"Beta infrastructure.":
+  ベータ版インフラ。
+"Bitcoin Cash blockchain indexing and application infrastructure.":
+  Bitcoin Cashブロックチェーンのインデックス作成とアプリケーションインフラ。
+"Bitcoin Cash ecosystem intelligence and a small Core Fund.":
+  Bitcoin Cashエコシステムの情報分析と、小規模なCore Fund。
+"Bitcoin Cash market information and charts from Blockchain.com.":
+  Blockchain.comによる、Bitcoin Cashの市場情報とチャート。
+"Bitcoin Cash network statistics, block data and visualizations.":
+  Bitcoin Cashネットワークの統計、ブロックデータ、可視化。
+"Blockchain indexer and GraphQL API for querying BCH data.":
+  BCHのデータを照会するためのブロックチェーンインデクサーとGraphQL API。
+"Blockchain infrastructure services and open-source tools; check the network of each service.":
+  ブロックチェーンのインフラサービスとオープンソースツール。各サービスの対応ネットワークを確認してください。
+"Brokerage platform with BCH markets; asset ownership and withdrawal options vary by product and region.":
+  BCH市場のあるブローカープラットフォーム。資産の所有形態や出金方法は、商品や地域によって異なります。
+"Browse Cryptwerk’s Bitcoin Cash merchant listings by category.":
+  CryptwerkのBitcoin Cash対応店舗をカテゴリ別に見る。
+"Browse businesses on a worldwide map and check which ones list Bitcoin Cash as a payment option.":
+  世界地図で事業者を探し、支払い方法としてBitcoin Cashを掲載しているところを確認できます。
+"Browse stores and gift cards in BitPay’s merchant directory.":
+  BitPayの店舗ディレクトリで店舗やギフトカードを見る。
+"Browser verification challenge; current lookup availability unverified.":
+  ブラウザ認証チャレンジあり。現時点で検索機能が利用できるかは未確認。
+"Browser-based environment for editing scripts and inspecting execution step by step.":
+  スクリプトを編集し、実行をステップごとに確認できるブラウザベースの環境。
+"Browser-based games using Bitcoin Cash.":
+  Bitcoin Cashを使ったブラウザゲーム。
+"CashVM opcode reference; its deployment was paused when checked on 3 December 2026.":
+  CashVMオペコードリファレンス。2026年12月3日の確認時点では、デプロイが一時停止されていました。
+"Command-line BCH Script debugger.":
+  コマンドラインのBCH Scriptデバッガー。
+"Command-line tools for working with Paytaca and Bitcoin Cash.":
+  PaytacaとBitcoin Cashを扱うためのコマンドラインツール。
+"Compile contracts and build and evaluate transactions in the browser.":
+  ブラウザ上でコントラクトをコンパイルし、トランザクションを構築・評価できます。
+"Contract infrastructure and developer resources built for Bitcoin Cash.":
+  Bitcoin Cash向けに作られたコントラクトインフラと開発者向けリソース。
+"Create distributable BCH paper wallets with reclaimable unclaimed balances.":
+  受け取られなかった残高を回収できる、配布用のBCHペーパーウォレットを作成します。
+"Crowdfunding on Bitcoin Cash where a smart contract holds the pledges. The creator is paid only if the goal is met, otherwise backers are refunded.":
+  スマートコントラクトが支援金を保持する、Bitcoin Cash上のクラウドファンディング。目標額に達した場合にのみ作成者に支払われ、達しなければ支援者に返金されます。
+"Crypto conversion service offering BCH routes; check current pairs, quotes and availability.":
+  BCHのルートを提供する暗号通貨の交換サービス。現在のペア、見積もり、提供状況を確認してください。
+"Crypto conversion service with BCH pairs; check current maintenance notices and availability.":
+  BCHのペアがある暗号通貨の交換サービス。現在のメンテナンス情報と提供状況を確認してください。
+"Current captured link shows market data rather than transaction lookup.":
+  現在取得されているリンク先には、トランザクション検索ではなく市場データが表示されます。
+"Current lookup availability unverified.":
+  現時点で検索機能が利用できるかは未確認。
+"Dart SDK for building BCH applications with Flutter.":
+  FlutterでBCHアプリケーションを構築するためのDart SDK。
+"Documentation availability and current integration support unverified.":
+  ドキュメントの提供状況と現在の連携対応は未確認。
+"Educational articles and a directory of Bitcoin Cash resources.":
+  学習用の記事と、Bitcoin Cashリソースのディレクトリ。
+"Experimental Haskell tools for BCH contract development and testing.":
+  BCHコントラクトの開発とテストのための、実験的なHaskellツール。
+"Experimental; explicitly not human-audited.":
+  実験的。人間による監査を受けていないと明記されています。
+"For developers bringing Solidity/EVM experience to BCH: Solidity-inspired syntax, the solidc compiler and a TypeScript SDK. Contracts run on BCH's UTXO/Script model; familiar syntax does not make existing EVM contracts directly portable. Experimental; review its documented security and network limitations before use.":
+  Solidity/EVMの経験をBCHに持ち込む開発者向け。Solidity風の構文、solidcコンパイラ、TypeScript SDKを備えています。コントラクトはBCHのUTXO/Scriptモデル上で動作します。構文に見覚えがあっても、既存のEVMコントラクトをそのまま移植できるわけではありません。実験的なものです。使用前に、文書化されているセキュリティ上およびネットワーク上の制限事項を確認してください。
+"Full-node-backed wallet server providing indexed history, UTXO queries and subscriptions through the Electrum protocol.":
+  フルノードを基盤とするウォレットサーバー。Electrumプロトコルを通じて、インデックス化された履歴、UTXOの照会、サブスクリプションを提供します。
+"Go convenience functions and types for Bitcoin Cash applications.":
+  Bitcoin Cashアプリケーション向けの、Go言語の便利な関数と型。
+"Hardware wallets for managing BCH with Trezor Suite or compatible wallet software.":
+  Trezor Suiteまたは互換性のあるウォレットソフトウェアでBCHを管理できるハードウェアウォレット。
+"Hardware wallets that keep signing keys on a separate device and manage BCH through companion software.":
+  署名鍵を別のデバイスに保管し、コンパニオンソフトウェアを通じてBCHを管理するハードウェアウォレット。
+"Haskell library for Bitcoin and Bitcoin Cash applications.":
+  BitcoinとBitcoin Cashのアプリケーション向けのHaskellライブラリ。
+"Hosted BCH data API for application developers.":
+  アプリケーション開発者向けのホスト型BCHデータAPI。
+"Hosted BCH node API service, distinct from a full-node implementation.":
+  ホスト型のBCHノードAPIサービス。フルノード実装とは別物です。
+"In development; distinct from XO Wallet.":
+  開発中。XO Walletとは別物です。
+"Interviews, news discussions and educational resources from the BCH community.":
+  BCHコミュニティによるインタビュー、ニュースの議論、学習リソース。
+"JavaScript library for BCH transactions, keys and related primitives.":
+  BCHのトランザクション、鍵、関連プリミティブのためのJavaScriptライブラリ。
+"JavaScript library for translating Bitcoin Cash address formats.":
+  Bitcoin Cashのアドレス形式を変換するJavaScriptライブラリ。
+"JavaScript library for working with the Bitcoin Cash blockchain.":
+  Bitcoin Cashブロックチェーンを扱うためのJavaScriptライブラリ。
+"JavaScript/TypeScript SDK for wallet, payment and CashTokens workflows.":
+  ウォレット、支払い、CashTokensのワークフロー向けのJavaScript/TypeScript SDK。
+"JavaScript/TypeScript client for Electrum protocol servers and subscriptions.":
+  Electrumプロトコルのサーバーとサブスクリプション向けのJavaScript/TypeScriptクライアント。
+"Kotlin library with BCH SPV-wallet functionality for Android.":
+  Android向けにBCHのSPVウォレット機能を提供するKotlinライブラリ。
+"Libraries and templates for connecting BCH wallets and decentralized applications.":
+  BCHウォレットと分散型アプリケーションを接続するためのライブラリとテンプレート。
+"Non-custodial BCH crowdfunding tools and guidance for campaign creators and supporters.":
+  キャンペーンの作成者と支援者のための、ノンカストディアルなBCHクラウドファンディングツールとガイド。
+"Opcode behavior, stack effects and VM limits.":
+  オペコードの動作、スタックへの影響、VM制限。
+"Open-source tools for creating and managing CashTokens.":
+  CashTokensを作成・管理するためのオープンソースツール。
+"Optional transaction privacy software for compatible Bitcoin Cash wallets.":
+  対応するBitcoin Cashウォレット向けの、任意で使えるトランザクションプライバシーソフトウェア。
+"Our recommended starting point for BCH dapps and smart contracts, with a contract language, TypeScript SDK and debugging tools.":
+  BCHのdAppとスマートコントラクトについて、私たちが推奨する出発点。コントラクト言語、TypeScript SDK、デバッグツールを備えています。
+"Payment tags that express a BCH payment amount in a chosen fiat currency.":
+  BCHの支払い金額を、選んだ法定通貨で表す支払いタグ。
+"Peer-to-peer BCH trading built into the Paytaca wallet.":
+  Paytacaウォレットに組み込まれた、ピアツーピアのBCH取引。
+"Peg, backing and redemption claims have not been independently verified.":
+  ペッグ、裏付け、償還に関する主張は、独立した検証を受けていません。
+"Point-of-sale software for accepting Bitcoin Cash payments.":
+  Bitcoin Cash決済を受け付けるためのPOSソフトウェア。
+"Protocol documentation for fungible and non-fungible tokens on Bitcoin Cash.":
+  Bitcoin Cash上の代替可能トークンと非代替性トークンのプロトコルドキュメント。
+"Protocol reference for transactions, Script, addresses and network messages.":
+  トランザクション、Script、アドレス、ネットワークメッセージのプロトコルリファレンス。
+"Python SDK for developing and interacting with BCH smart contracts.":
+  BCHスマートコントラクトを開発・操作するためのPython SDK。
+"Python library for BCH keys, transactions and CashTokens.":
+  BCHの鍵、トランザクション、CashTokensのためのPythonライブラリ。
+"Python tools for the Bitcoin Cash protocol.":
+  Bitcoin CashプロトコルのためのPythonツール。
+"R interface for querying and analysing BCH node data through RPC.":
+  RPCを通じてBCHノードのデータを照会・分析するためのRインターフェース。
+"Riften Labs tooling for connecting wallets and decentralized applications.":
+  ウォレットと分散型アプリケーションを接続するための、Riften Labsのツール群。
+"Rust library for creating and parsing Bitcoin Cash transactions.":
+  Bitcoin Cashのトランザクションを作成・解析するためのRustライブラリ。
+"Software resources for building applications on Bitcoin Cash.":
+  Bitcoin Cash上でアプリケーションを構築するためのソフトウェアリソース。
+"Technical introduction and specifications for native BCH tokens.":
+  ネイティブBCHトークンの技術的な紹介と仕様。
+"The default node for miners and newcomers looking to run nodes right now.":
+  いまノードをたてたいマイナーや初心者にとっての標準的なノード。
+"The project documents a mainnet registry and lists the public mainnet app as coming soon.":
+  このプロジェクトはメインネットのレジストリを文書化しており、公開のメインネットアプリは近日公開としています。
+"Third-party BCH RPC-over-HTTP service and API reference.":
+  サードパーティのBCH RPC-over-HTTPサービスとAPIリファレンス。
+"Token primitives, metadata and specifications.":
+  トークンのプリミティブ、メタデータ、仕様。
+"Tooling for distributing CashTokens.":
+  CashTokensを配布するためのツール群。
+"Tools for autonomous agents and their records on Bitcoin Cash.":
+  Bitcoin Cash上の自律型エージェントとその記録のためのツール。
+"Trading or conversion service with BCH information; check regional access, fees and withdrawals.":
+  BCHの情報がある取引または交換サービス。地域ごとの利用可否、手数料、出金を確認してください。
+"TypeScript program for updating BCMR token metadata on chain.":
+  BCMRトークンメタデータをオンチェーンで更新するためのTypeScriptプログラム。
+"Work directly with transactions, Script and the VM: construct and verify transactions, inspect bytecode and debug execution.":
+  トランザクション、Script、VMを直接扱います。トランザクションの構築と検証、バイトコードの調査、実行のデバッグができます。

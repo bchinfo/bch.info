@@ -1,0 +1,85 @@
+baseURL = "https://bch.info/"
+title = "Bitcoin Cash"
+defaultContentLanguage = "en"
+# Keep the /en/ URL scheme of the current site; the root redirects to it.
+defaultContentLanguageInSubdir = true
+disableKinds = ["taxonomy", "term"]
+
+[languages.en]
+  label = "English"
+  weight = 1
+[languages.zh]
+  label = "简体中文"
+  weight = 2
+[languages.es]
+  label = "Español"
+  weight = 3
+[languages.fr]
+  label = "Français"
+  weight = 4
+[languages.de]
+  label = "Deutsch"
+  weight = 5
+[languages.it]
+  label = "Italiano"
+  weight = 6
+[languages.ja]
+  label = "日本語"
+  weight = 7
+[languages.pt]
+  label = "Português"
+  weight = 8
+[languages.th]
+  label = "ไทย"
+  weight = 9
+[languages.pl]
+  label = "Polski"
+  weight = 10
+[languages.ru]
+  label = "Русский"
+  weight = 11
+
+[params]
+  author = "The Bitcoin Cash Community"
+  github = "https://github.com/bchinfo/bch.info"
+  image = "/img/share.png"
+
+# The specifications and upgrade pages are written as HTML files in content/.
+[security]
+  allowContent = ["! ^text/org$"]
+
+# The search index: one JSON file per language (for example /en/search.json),
+# written by layouts/home.searchindex.json and read by assets/js/search.js.
+[outputFormats.SearchIndex]
+  mediaType = "application/json"
+  baseName = "search"
+  notAlternative = true
+
+# The address converter as one file to download and use without a connection
+# (layouts/cashaddr.offline.html). content/tools/cashaddr.md asks for it.
+[outputFormats.Offline]
+  mediaType = "text/html"
+  baseName = "bch-address-converter"
+  isHTML = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "searchindex"]
+  section = ["html"]
+
+# The text of the site is read from the translations in lang/ (managed through
+# Crowdin) as data.
+[[module.mounts]]
+  source = "data"
+  target = "data"
+[[module.mounts]]
+  source = "lang"
+  target = "data/lang"
+
+# The pages in content/ hold no text of their own, so the same files are used
+# for every language.
+[[module.mounts]]
+  source = "content"
+  target = "content"
+  [module.mounts.sites.matrix]
+    languages = ["**"]

@@ -1,0 +1,121 @@
+---
+- id: protocol
+  number: map-01
+  cards:
+  - id: bitcoins-design
+    icon: genesis
+    paragraphs:
+    - bitcoins-design-paragraph-1
+    - bitcoins-design-paragraph-2
+    links:
+    - label: bitcoins-design-link-1
+      url: "/about/"
+    - label: bitcoins-design-link-2
+      url: "/bitcoin.pdf"
+      static: true
+  - id: utxos
+    icon: chain
+    paragraphs:
+    - utxos-paragraph-1
+    - utxos-paragraph-2
+    - utxos-paragraph-3
+    links:
+    - label: utxos-link-1
+      url: https://cashscript.org/docs/
+    - label: utxos-link-2
+      url: https://bch.ninja/
+  - id: cashvm
+    icon: chip
+    paragraphs:
+    - cashvm-paragraph-1
+    - cashvm-paragraph-2
+    links:
+    - label: cashvm-link-1
+      url: https://bch.ninja/
+    - label: cashvm-link-2
+      url: "/upgrade-history/"
+  - id: cashtokens
+    icon: token
+    paragraphs:
+    - cashtokens-paragraph-1
+    - cashtokens-paragraph-2
+    - cashtokens-paragraph-3
+    - cashtokens-paragraph-4
+    links:
+    - label: cashtokens-link-1
+      url: https://cashtokens.org/
+    - label: cashtokens-link-2
+      url: https://github.com/bitjson/cashtokens
+  - id: abla
+    icon: layers
+    paragraphs:
+    - abla-paragraph-1
+    - abla-paragraph-2
+    links:
+    - label: abla-link-1
+      url: https://gitlab.com/0353F40E/ebaa
+  - id: payments
+    icon: clock
+    paragraphs:
+    - payments-paragraph-1
+    - payments-paragraph-2
+    links:
+    - label: payments-link-1
+      url: https://gitlab.com/0353F40E/fablous
+- id: tooling
+  number: map-02
+  cards:
+  - id: infrastructure
+    icon: layers
+    paragraphs:
+    - infrastructure-paragraph-1
+    - infrastructure-paragraph-2
+    links:
+    - label: infrastructure-link-1
+      url: "/developers/#node-software"
+  - id: cashscript
+    icon: document
+    paragraphs:
+    - cashscript-paragraph-1
+    - cashscript-paragraph-2
+    links:
+    - label: cashscript-link-1
+      url: https://cashscript.org/docs/
+    - label: cashscript-link-2
+      url: https://bch.ninja/
+    - label: cashscript-link-3
+      url: https://solidcash.org/
+  - id: libraries
+    icon: list
+    paragraphs:
+    - libraries-paragraph-1
+    - libraries-paragraph-2
+    links:
+    - label: libraries-link-1
+      url: "/developers/#libraries"
+- id: applications
+  number: map-03
+  cards:
+  - id: cashfusion
+    icon: shield
+    paragraphs:
+    - cashfusion-paragraph-1
+    - cashfusion-paragraph-2
+    links:
+    - label: cashfusion-link-1
+      url: https://cashfusion.org/
+  - id: cryptography
+    icon: lock
+    paragraphs:
+    - cryptography-paragraph-1
+    - cryptography-paragraph-2
+    - cryptography-paragraph-3
+    links:
+    - label: cryptography-link-1
+      url: https://pqvault.cash
+    - label: cryptography-link-2
+      url: https://bitcoincashresearch.org/t/universal-hybrid-post-quantum-wrapper-and-slh-dsa-sha2-128s-verifier-in-bitcoin-cash-script/2745/1
+    - label: cryptography-link-3
+      url: https://bitcoincashresearch.org/t/quantumroot-quantum-secure-vaults-for-bitcoin-cash/1663
+    - label: cryptography-link-4
+      url: https://bitcoincashresearch.org/t/hush-your-money-introducing-shielded-stablecoin-payments-for-bitcoin/2666

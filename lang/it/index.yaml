@@ -1,18 +1,71 @@
 ---
 title: Denaro migliore<br>per il mondo
-desc: Bitcoin Cash è il denaro del futuro. Non ha confini. È sicuro. È denaro elettronico! Informazioni su Bitcoin Cash (BCH) per utenti, sviluppatori e aziende.
+desc: Bitcoin Cash è denaro elettronico veloce, conveniente e senza confini. Porta al mondo una moneta sana attraverso la scalabilità, l'adozione globale e un'innovazione senza limiti basata sul design di Bitcoin.
 get-started: Inizia
+buy-sub: Converti la tua valuta locale in BCH
 wallet: Scegli un portafoglio
 whitepaper: Leggi il whitepaper
-upgrade:
-  title: Avviso aggiornamento della rete
-  p1: La rete Bitcoin Cash si aggiorna il 15 Novembre 2020. Per la maggior parte degli utenti non cambierà niente, ma è consigliato attenersi alle istruzioni delle proprie app e fornitori di servizi.
-  p2: I gestori di nodi e gli sviluppatori che lavorano alle librerie SPV dovranno aggiornare il proprio software.
-  btn: Vedi note di aggiornamento
-overdraft: Nessuno scoperto
-border: Nessun confine
-chargeback: Nessun chargeback
-frozen: Nessun fondo bloccato
-pools-exch: Pool & Exchange
+permissionless: Permissionless
+programmable: Programmabile
+scalable: Scalabile
+bitcoin-design: Il design di Bitcoin
 run: Gestisci un nodo
-upgrade-node: Aggiorna il tuo nodo
+box:
+  intro: Bitcoin Cash porta con sé sia la missione originaria di Satoshi, il **denaro elettronico peer-to-peer**, sia la catena ininterrotta di Bitcoin fin dal blocco genesi.
+  kings: Non tolleriamo né re né padroni.
+  kings-link: Storia
+  transact: Non scegliamo noi chi può effettuare transazioni.
+  transact-link: Missione di scalabilità
+  middlemen: Non crediamo negli intermediari né nella custodia.
+  middlemen-link: Script UTXO
+  closing: "Bitcoin è Cash, è [facile da usare], è [affidabile], [porta la fiaccola di Satoshi], ed è *libertà*."
+use-sub: Effettua un pagamento o trova dove spendere BCH
+mission: Missione
+what-is-bch: Cos'è Bitcoin Cash
+heritage:
+  title: L'eredità di Bitcoin
+  genesis:
+    value: "2009"
+    caption: Blocco genesi condiviso con Bitcoin
+  operation:
+    value: "2017"
+    caption: Separazione tra BCH e BTC
+  exchanges:
+    value: 100+
+    caption: exchange trattano BCH
+features:
+  title: Costruito per il denaro elettronico
+  bitcoin:
+    title: Il design di Bitcoin
+    text: BCH mantiene il modello UTXO di Bitcoin e il limite di offerta di 21 milioni di monete.
+  privacy:
+    title: Privacy per scelta
+    text: CashFusion rende più difficile tracciare i pagamenti. I ricercatori stanno esplorando nuovi strumenti per la privacy basati su prove a conoscenza zero.
+  contracts:
+    title: Denaro programmabile
+    text: Gli smart contract possono sbloccare fondi a condizioni concordate. CashTokens permette a questi contratti di lavorare con token e NFT.
+  payments:
+    title: Pagamenti rapidi e scalabili
+    text: Paga in pochi secondi con commissioni in genere inferiori a un centesimo. La capacità dei blocchi si adatta al crescere dell'uso della rete.
+  one-chain:
+    title: Un'unica catena per denaro e token
+    text: Una singola transazione può spostare BCH, trasferire token e far rispettare le regole di uno scambio.
+  decentralized:
+    title: Una rete senza un unico proprietario
+    text: Chiunque può gestire un nodo e verificare in modo indipendente che le transazioni rispettino le regole della rete.
+timeline:
+  title: Aggiornamenti della rete
+  headline: Aggiornata alla luce del sole, una volta all'anno.
+  genesis: Primo blocco
+  fork: Fork dei blocchi grandi
+  tokens: CashTokens
+  adaptive: Blocchi adattivi
+  vm: Limiti della VM, BigInt
+  loops: Cicli, funzioni
+  now: Oggi
+  payment: Pagamenti più rapidi
+  cta: Cronologia completa degli aggiornamenti
+ecosystem:
+  title: Esplora l'ecosistema
+  exchanges: Exchange
+  wallets: Portafogli

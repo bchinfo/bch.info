@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="app/static/img/bitcoin-cash-logo-flag.svg" height="70">
+  <img src="static/img/bitcoin-cash-logo-flag.svg" height="70">
   <h4><a href="https://bch.info" target="_blank">bch.info</a></h4>
   <p>Bitcoin Cash informational website</p>
 </div>
@@ -10,50 +10,49 @@
 
 ### Table of contents
 
-- [Run the develoment server](#-run-the-develoment-server)
+- [Run the development server](#-run-the-development-server)
 - [Contribute](#-contribute)
 - [Deployment](#-deployment)
-- [Translate](#-translate)
 
 <hr>
 
-### 💻 Run the develoment server
+### 💻 Run the development server
 
-You will need [nodeJS](https://nodejs.org/en/) installed on your machine, then run:
+The site is built with [Hugo](https://gohugo.io). Install Hugo 0.170 or newer, then run:
 
 ```shell
-npm install
-npm start
+hugo server
 ```
 
-Hit `ctrl + C` to stop the server.
+The site is served at http://localhost:1313 and reloads when a file changes. Hit `ctrl + C` to stop the server.
+
+For the pinned, project-local macOS setup (no system installation):
+
+```shell
+sh scripts/setup-hugo.sh
+sh scripts/preview.sh
+```
+
+Open http://localhost:1313/en/ directly. This is the Hugo rebuild; it does not use npm or Gulp. The scripts enforce the version in `netlify.toml`. To run the Netlify build locally: `sh scripts/hugo.sh --gc --minify`.
+
+After building, run `python3 scripts/check-site.py public` to check internal links, assets, anchors, search destinations and core journey sections.
+
+Run `sh scripts/check-local.sh` for an isolated all-language build, internal link checks, JavaScript syntax and diff whitespace checks. Each invocation uses a separate temporary build/cache.
+
+To build the site into `public/`, run `hugo`.
 
 <hr>
 
 ### ➕ Contribute
 
-##### Coding style
+We are happy to receive contributions: open a pull request.
 
-Use the coding style recommended by [codeguide.co](https://codeguide.co).
-
-##### Structure
-
-- HTML files are located in `/app/`. `.njk` files are template ([Nunjucks](https://mozilla.github.io/nunjucks/)) files.
-
-- CSS files are located in `/scss/`. Use [Sass](https://sass-lang.com) syntax if possible.
-
-- JavaScript files are located in `/js/`. All files will be concatenated in alphabetical order unless specified otherwise.
+- To add or change a wallet, an exchange or another link, edit the matching file in `/data/`.
+- The site's text is in `/lang/`, one folder per language.
+- After changing a template, format it with [gotmplfmt](https://github.com/gohugoio/gotmplfmt): `gotmplfmt -w layouts`.
 
 <hr>
 
 ### 🚀 Deployment
 
-The `master` branch is automatically deployed.
-
-<hr>
-
-### 🇬🇧 Translate
-
-Translations are managed through [Crowdin](https://crowdin.com/project/bchinfo). If you wish to translate this website into your own language, please open an issue at this repo.
-
-Pull requests are automatically created when a translation is updated.
+The `master` branch is automatically deployed by Netlify. The build settings and redirects are in `netlify.toml`.

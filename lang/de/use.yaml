@@ -1,0 +1,43 @@
+title: Holen & Nutzen
+sub: Wähle eine Wallet, hol dir etwas BCH und setz es ein.
+wallets:
+  title: Wallet wählen
+send-receive:
+  title: Senden & Empfangen
+  text: Finde deine BCH-Empfangsadresse, gib sie dem Absender und prüfe die Zahlung in deiner Wallet.
+exchanges:
+  title: BCH kaufen oder verkaufen
+use-bitcoin-cash:
+  title: Ausgeben
+  text: Finde Orte, an denen du dein BCH für alltägliche Waren und Dienstleistungen ausgeben kannst.
+activities:
+  spend:
+    title: Für Waren und Dienstleistungen ausgeben
+    text: Du suchst einen Ort, um dein erstes BCH auszugeben? Finde ein Geschäft in der Nähe oder stöbere online nach Waren, Geschenkkarten und Reiseangeboten. Prüfe, ob der Verkäufer BCH für deinen Kauf anbietet. Scanne an der Kasse die Rechnung mit deiner Wallet und bestätige den Betrag, bevor du sendest.
+  debit-cards:
+    title: Mit Karte in Geschäften und online bezahlen
+    text: Mit einer Krypto-Debitkarte kannst du BCH in Geschäften ausgeben, die gewöhnliche Kartenzahlungen annehmen. Der Anbieter tauscht deine Kryptowährung um, und das Geschäft erhält eine Kartenzahlung. Vergleiche Karten und prüfe dann die Gebühren des Herausgebers, die Verfügbarkeit in deinem Land und ob du BCH zum Bezahlen auswählen kannst. Die Coinbase Card ist ein Beispiel.
+  merchant-maps:
+    title: Ein Geschäft in deiner Nähe finden
+    text: Sieh dir eine Karte deiner Umgebung an, bevor du losgehst. Achte auf der Cryptwerk-Karte darauf, ob Bitcoin Cash unter den Zahlungsoptionen des jeweiligen Geschäfts steht. Bitte das Geschäft bei deinem Besuch, zu bestätigen, dass es BCH akzeptiert.
+  spending-directories:
+    title: Online Orte zum Ausgeben finden
+    text: Stöbere nach Kategorie in den BCH-Einträgen von Cryptwerk oder nutze das Verzeichnis von BitPay, um Shops und Geschenkkarten zu finden. Prüfe, welche Zahlungsoptionen für deine Bestellung verfügbar sind.
+spending-close: Das sind nur Beispiele. Erkunde die Karten, Verzeichnisse und Community-Links weiter, um mehr Orte zu finden, an denen du Bitcoin Cash ausgeben kannst.
+discover: Mehr BCH-Projekte entdecken
+token-guidance:
+  wallet: Prüfe vor dem Empfang von Token, ob die installierte Version deiner Wallet CashTokens auf deinem Gerät unterstützt. Beispiele sind Electron Cash, Selene Wallet, Cashonize, Paytaca und OPTN Wallet. Auch andere Wallets können sie unterstützen.
+  address: Wähle im Empfangen-Bildschirm deiner Wallet die CashTokens-Empfangsadresse oder den zugehörigen QR-Code. Die gewöhnliche BCH-Adresse und ihr Token-fähiges Gegenstück verweisen auf dasselbe Ziel auf Bitcoin Cash. Das Token-fähige Format zeigt dem Absender, dass der Empfänger mit Token umgehen kann. Eine Wallet, die dem CashTokens-Standard folgt, verweigert das Senden von Token an eine gewöhnliche BCH-Adresse.
+  transfer: Wenn eine Transaktion doch Token an eine gewöhnliche BCH-Adresse geliefert hat, zerstört das Adressformat allein sie nicht. Prüfe die Transaktions-ID in einem Explorer, der CashTokens unterstützt. Sind die Token noch da, braucht es zum Ausgeben Software, die CashTokens unterstützt, und die Kontrolle über diese Adresse. Bei einer Einzahlung auf eine Tauschbörse wende dich mit der Transaktions-ID an die Tauschbörse. Nur sie kontrolliert die Adresse und kann sagen, ob sie die Token gutschreiben kann.
+tokens-defi:
+  title: Token & DeFi
+  text: Bitcoin Cash hat ein kleines, aber wachsendes DeFi-Ökosystem. Mit CashTokens und neueren Smart-Contract-Funktionen können Entwickler Tauschbörsen, Marktplätze und Kredit-Apps direkt auf BCH bauen. Hier sind vier Orte für den Einstieg.
+  projects: Handeln, sammeln oder leihen
+  receive: CashTokens in deiner Wallet empfangen
+  choose: Eine kompatible Wallet wählen
+  address: Deine Token-Empfangsadresse weitergeben
+  transfer: Schon Token an eine gewöhnliche BCH-Adresse gesendet?
+  cauldron: Erkunde Token-Handelspaare und Liquiditätspools auf Bitcoin Cash.
+  cashmint: Stöbere in NFTs und entdecke Kollektionen, die auf BCH herausgegeben wurden.
+  guanaco-dex: Vergleiche Token-Paare und erkunde eine zweite BCH-Tauschbörse.
+  paryonusd: Erfahre, wie Menschen BCH als Sicherheit nutzen, um einen auf Dollar lautenden Token zu leihen.

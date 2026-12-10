@@ -1,0 +1,77 @@
+title: 为什么选择 Bitcoin Cash
+sections:
+  history:
+    title: 烈火试炼：BCH 为何存在？
+    body: >-
+      <p>2017 年，Core 开发者扼住了 BTC 的咽喉。他们拒绝提供用户所需的容量，使它变得昂贵、缓慢且不可靠。我们不认同，于是 BCH 诞生了。</p>
+      <p>2018 年，一支资金雄厚的团队试图把我们带上另一条路：数据存储重于货币，合规重于自由，漂亮的表面数字重于可靠性，并为此发动了算力攻击。我们坚守阵地。他们离开了，成了 BSV。</p>
+      <p>2020 年，多数派节点实现的首席开发者试图为自己的团队截取挖矿奖励，破坏了 BCH 的中立性。我们把其余所有人团结在一起，坚守阵地。他们离开了，成了 XEC。</p>
+      <p>2022 年，我们当中有许多人被一个承诺吸引了过去：直接外挂一个 EVM 智能合约作为第二层。那次尝试鲁莽而不安全，最终一败涂地。BCH 主链欢迎所有人归来，回到负责任、可靠地改进的正道上。</p>
+      <p>这些试炼伤害了我们，但也塑造了今天的我们。在主流币种当中，只有 BCH 真正挺过了其他币自称能够抵御的社会性挑战。别人都在许诺，而我们久经考验。</p>
+  scaling:
+    title: 惠及每一个人，既便宜又安全
+    body: >-
+      <p>在扩容问题上，我们既没有选择令人窒息的小区块限制，也没有选择有时被人扣在我们头上的那种“任何大小、任何时候、不计代价”的不安全做法。</p>
+      <p>我们选择负责任地扩大区块大小，<a href="https://gitlab.com/0353F40E/ebaa" target="_blank" rel="noopener">依据真实的使用历史，以基础设施能够跟上的合理节奏进行</a>。我们的知名开发者打造了一款<a href="https://fulcrumserver.org/" target="_blank" rel="noopener">高性能索引器</a>，如今它本着开源精神，服务的范围已不止于 BCH。我们不相信那种虚假的两难困境：服务所有人就必须以牺牲安全或去中心化为代价。</p>
+  tools:
+    title: Script 与代币：让你摆脱中间人的工具
+    body: >-
+      <p>要使用强大的智能合约，你不需要中心化的 Layer 2，也不需要与另一条链捆绑在一起。我们拥有 UTXO 架构原生的<a href="https://cashscript.org/" target="_blank" rel="noopener">工具</a>。我们有<a href="https://gitlab.com/GeneralProtocols/research/chips/-/blob/master/CHIP-2021-02-Add-Native-Introspection-Opcodes.md" target="_blank" rel="noopener">一些</a><a href="https://github.com/bitjson/bch-functions" target="_blank" rel="noopener">升级</a>，让我们足以与许多最强大的智能合约平台正面较量。</p>
+      <p>要构建自定义代币，你不需要花哨的 Layer 2，不需要托管方，也不需要笨拙的 Script 变通手法。我们<a href="https://cashtokens.org/" target="_blank" rel="noopener">原生</a>就有。由于它极其简洁高效，它还可以作为智能合约工具箱的一部分来使用。</p>
+      <p>在其他链上常见的一种模式，是在两个极端之间二选一：要么非常保守，把许多用例推给中间人；要么鲁莽地追逐每一个潮流，结果损害了核心优势。我们精心打造合理、负责任的前进道路，尽量让用户无需离开非托管的链。你来这里是为了摆脱中间人，不该又被另一批中间人困住。</p>
+  smooth-money:
+    title: 顺畅的货币
+    body: >-
+      <p>在 BCH 与 BTC 分裂的过程中，没有哪个问题比交易手续费更突出：我们无法接受高昂且不可预测的手续费，而这正是区块大小限制过紧的必然结果。</p>
+      <p>此后，这演变成了一种更普遍的态度：我们应该让用户的日子更好过，有时通过<a href="https://gitlab.com/0353F40E/fablous" target="_blank" rel="noopener">共识</a>变更，有时通过<a href="https://github.com/softwareverde/bitcoin-cash-chips/blob/master/unconfirmed-transaction-chain-limit.md" target="_blank" rel="noopener">准共识</a>变更，有时通过额外<a href="https://upgradespecs.bitcoincashnode.org/dsproof/" target="_blank" rel="noopener">转发</a>的信息。</p>
+  reliable:
+    title: 可以放心构建的可靠基础
+    body: >-
+      <p>我们走过了这些试炼，也吸取了教训，其成果就是一套稳定的升级<a href="https://gitlab.com/im_uname/cash-improvement-proposals/-/blob/master/CHIPs.md" target="_blank" rel="noopener">流程</a>。如今我们每年在可预期的时间安排一次升级，提前六个月作出承诺，为反馈和测试留出充足的时间，并且在利益相关方之间为这一承诺凝聚共识时，把透明放在首位。</p>
+      <p>任何人都不应该再遭遇突如其来的混乱与分裂。</p>
+  legacy:
+    title: Satoshi 的遗产
+    body: >-
+      <p>Satoshi 留给我们的是世界上有史以来最好的货币，我们决心让它一直如此。</p>
+      <p>币的总量永远只有 2100 万枚，并按照 Satoshi 最初的时间表发行。如果供应量可以被随意更改，就不可能有好的货币。</p>
+      <p>我们将坚持工作量证明，哪怕其他时髦的共识机制来了又去。PoW 让 Bitcoin 在各个层面都保持了无需许可和中立，我们就留在这里。</p>
+      <p>BCH 继承了一条可以一路追溯到 Satoshi 创世区块的币所有权链条，其中每一聪都是挖出来的，其中立性可以被证明。社区曾历尽艰辛，挡住了一次企图将其中一部分挪作他用的尝试，我们将保持警惕。</p>
+      <p>我们相信，在延续 Satoshi 的遗产这件事上，我们做得最好。你也可以加入：只需下载一个<a href="/wallets/">钱包</a>，就这么简单。</p>
+      <h3 id="mission">Satoshi 的使命</h3> <p>Bitcoin 始于一个很实际的问题：在网上付钱给别人，为什么非得有一家金融机构夹在你们中间？</p> <p>Satoshi Nakamoto
+      的回答，是一种人们可以自己持有、自己发送的电子现金。白皮书阐述了这一设计。他的电子邮件和论坛帖子后来收录在《The Book of
+      Satoshi》中，说明了这一设计背后的抱负：一种无需让某个中心化运营方来掌管、就能送达世界各地人们手中的货币。</p> <h4>可以直接发送的货币</h4> <figure><blockquote
+      cite="/bitcoin.pdf"><p>“我们需要的是一种基于密码学证明而非信任的电子支付系统”</p></blockquote><figcaption><a href="/bitcoin.pdf"
+      target="_blank" rel="noopener">Satoshi Nakamoto · Bitcoin 白皮书，第 1 节 · 2008 年</a></figcaption></figure>
+      <p>使用实物现金时，你把钱递过去，就完成了对另一个人的付款。在线支付则通常需要银行或支付公司来记账、批准转账并解决纠纷。</p> <p>Bitcoin
+      引入了一种不同的方式来确立所有权，并防止同一笔钱被花费两次。人们可以用密码学密钥掌控自己的资金，同时由一个共享的网络来检查交易。</p>
+      <p>白皮书还解释了为什么这对小额支付很重要。中间人会增加成本，而这些成本可能让一笔本来有用的交易变得过于昂贵。日常消费正是 Bitcoin 着手解决的问题的一部分。</p> <h4>为与世界一同成长而建</h4>
+      <figure><blockquote
+      cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>“全球只有一条链。”</p></blockquote><figcaption><a
+      href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">Satoshi Nakamoto · 致
+      Mike Hearn 的电子邮件 · 2009 年 4 月 12 日</a></figcaption></figure> <p>当 Mike Hearn 问到 Bitcoin 如何应对全球范围的使用时，Satoshi
+      描述了一个不断成长、支付量将超过 Visa 的网络。他预计计算能力和带宽的进步会支撑这种增长。</p> <figure><blockquote
+      cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>“它永远不会真正碰到规模的上限。”</p></blockquote><figcaption><a
+      href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">Satoshi Nakamoto · 致
+      Mike Hearn 的电子邮件 · 2009 年 4 月 12 日</a></figcaption></figure>
+      <p>他的回答把扩容视为一项可以不断推进的工程任务。其抱负是建立一个共享的货币网络，随着技术进步接纳更多的人。</p> <h4>低廉的支付</h4> <figure><blockquote
+      cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>“市场最终确定的手续费应该是极低的。”</p></blockquote><figcaption><a
+      href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">Satoshi Nakamoto · 致
+      Mike Hearn 的电子邮件 · 2009 年 4 月 12 日</a></figcaption></figure> <p>Satoshi
+      预计，交易处理者之间的竞争会让手续费保持在低位。让人人都用得起，从一开始就是设计的一部分。</p> <h4>普通人也能参与</h4> <figure><blockquote
+      cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>“这一设计支持让用户只做用户。”</p></blockquote><figcaption><a
+      href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank" rel="noopener">Satoshi Nakamoto · 2010 年 7 月 29
+      日 · 《The Book of Satoshi》第 47 章</a></figcaption></figure> <p>人们应该能够收发货币，而不必亲自运营完整的基础设施。</p> <h4>没有中心化的把关人</h4>
+      <figure><blockquote
+      cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>“没有中央服务器，也没有受信任方”</p></blockquote><figcaption><a
+      href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank" rel="noopener">Satoshi Nakamoto · 2009 年 2 月 11
+      日 · 《The Book of Satoshi》第 21 章 · 节选</a></figcaption></figure> <p>这描述了 Satoshi
+      想要的独立性：人们自己持有密钥，由网络而不是中心化的记账方来检查交易。</p> <h4>值得去建设的自由</h4> <figure><blockquote
+      cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>“在若干年内赢得一片新的自由领地。”</p></blockquote><figcaption><a
+      href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank" rel="noopener">Satoshi Nakamoto · 2008 年 11 月 7
+      日 · 《The Book of Satoshi》第 6 章 · 节选</a></figcaption></figure> <p>Satoshi 明白，独立会遇到阻力。他的回应是打造技术，让人们有更大的空间自由行动。</p>
+      <h4>Bitcoin Cash 延续的事业</h4> <p>Bitcoin Cash 社群认为，低廉、直接的支付是这一初衷的核心。一个货币网络应当为新用户留出空间，在小额消费中保持实用，并让人们始终掌控自己的资金。</p>
+      <p>这一承诺有助于理解 BCH 的发展：扩大基础链的容量，保留 Bitcoin 的货币基础，并加入合约和代币，让人们在构建服务时不必自动把托管权交给中间人。</p> <p>BCH 的具体升级，是在 Satoshi
+      不再公开参与多年之后，由其参与者作出的决定。指引方向的仍然是一个实际的问题：这是否让电子现金更有用、更容易获得、更少依赖他人的许可？</p> <h4>阅读原文</h4> <ul><li><a
+      href="/bitcoin.pdf">Bitcoin 白皮书</a></li><li><a href="https://plan99.net/~mike/satoshi-emails/thread1.html"
+      target="_blank" rel="noopener">Satoshi 致 Mike Hearn 的电子邮件</a></li><li><a href="https://www.bookofsatoshi.com/"
+      target="_blank" rel="noopener">The Book of Satoshi</a></li></ul>

@@ -1,0 +1,382 @@
+# The lines about the wallets, exchanges, projects and other entries written in
+# /data/, by their English text. layouts/_partials/name.html reads this file.
+"A BCH CashTokens automated market maker for token swaps and liquidity pools.":
+  automated market maker ของ CashTokens บน BCH สำหรับการสวอปโทเคนและพูลสภาพคล่อง
+"A BCH and CashTokens exchange application with swaps and liquidity pools.":
+  แอปพลิเคชันกระดานแลกเปลี่ยน BCH และ CashTokens ที่มีการสวอปและพูลสภาพคล่อง
+"A BCH block explorer for looking up blocks, transactions and addresses.":
+  Block Explorer ของ BCH สำหรับค้นหาบล็อก ธุรกรรม และที่อยู่
+"A BCH contract application for creating and trading future-dated payment coupons.":
+  แอปพลิเคชัน contract บน BCH สำหรับสร้างและซื้อขายคูปองการชำระเงินที่ลงวันที่ล่วงหน้า
+"A BCH explorer destination for blockchain data and lookups.":
+  explorer ของ BCH สำหรับดูและค้นหาข้อมูลบล็อกเชน
+"A BCH explorer with transaction and CashTokens lookup routes.":
+  explorer ของ BCH ที่มีเส้นทางค้นหาธุรกรรมและ CashTokens
+"A BCH marketplace that connects AI-agent shopping tools with merchants.":
+  มาร์เก็ตเพลสบน BCH ที่เชื่อมเครื่องมือช้อปปิงของ AI agent กับร้านค้า
+"A BCH quest application for finding and collecting location-based cashdrops.":
+  แอปพลิเคชันเควสต์บน BCH สำหรับตามหาและเก็บ cashdrop ตามสถานที่ต่างๆ
+"A BCH smart-contract protocol for hedging and leveraged positions. Check the availability of applications using it.":
+  โปรโตคอล Smart Contract บน BCH สำหรับการป้องกันความเสี่ยง (hedging) และสถานะแบบใช้เลเวอเรจ โปรดตรวจสอบว่าแอปพลิเคชันที่ใช้โปรโตคอลนี้เปิดให้บริการอยู่หรือไม่
+"A BCH wallet for mobile, desktop and the web, with CashAddr and QR-code payments.":
+  กระเป๋า BCH สำหรับมือถือ คอมพิวเตอร์ และเว็บ พร้อม CashAddr และการชำระเงินด้วย QR code
+"A BCH-based social application with on-chain messages and native tipping.":
+  แอปพลิเคชันโซเชียลบน BCH ที่มีข้อความแบบ on-chain และการให้ทิปในตัว
+"A BCH-collateralized CashToken stablecoin and borrowing application.":
+  stablecoin แบบ CashToken ที่ใช้ BCH เป็นหลักประกัน และแอปพลิเคชันกู้ยืม
+"A BCH-focused service for buying gift cards, prepaid cards and subscriptions.":
+  บริการที่เน้น BCH สำหรับซื้อบัตรของขวัญ บัตรเติมเงิน และบริการแบบสมัครสมาชิก
+"A Bitcoin Cash SPV wallet with desktop CashTokens support and optional CashFusion privacy tools.":
+  กระเป๋า Bitcoin Cash แบบ SPV ที่รองรับ CashTokens บนคอมพิวเตอร์ และมีเครื่องมือความเป็นส่วนตัว CashFusion ให้เลือกใช้
+"A Bitcoin Cash and CashTokens wallet with web, desktop and Android versions.":
+  กระเป๋า Bitcoin Cash และ CashTokens ที่มีเวอร์ชันเว็บ คอมพิวเตอร์ และ Android
+"A Bitcoin Cash application for creating perpetuity payment arrangements.":
+  แอปพลิเคชันบน Bitcoin Cash สำหรับสร้างข้อตกลงการจ่ายเงินแบบ perpetuity
+"A Bitcoin Cash application for paying people and sharing money.":
+  แอปพลิเคชัน Bitcoin Cash สำหรับจ่ายเงินให้ผู้อื่นและแบ่งปันเงิน
+"A Bitcoin Cash block-explorer destination at bchexplorer.cash.":
+  Block Explorer ของ Bitcoin Cash ที่ bchexplorer.cash
+"A Bitcoin Cash payment processor for online merchants.":
+  ผู้ให้บริการชำระเงินด้วย Bitcoin Cash สำหรับร้านค้าออนไลน์
+"A Bitcoin Cash project for holding a basket of assets as a single CashToken.":
+  โครงการบน Bitcoin Cash สำหรับถือตะกร้าสินทรัพย์ในรูป CashToken เดียว
+"A Bitcoin Cash token-exchange application with swaps and liquidity pools.":
+  แอปพลิเคชันแลกเปลี่ยนโทเคนบน Bitcoin Cash ที่มีการสวอปและพูลสภาพคล่อง
+"A Bitcoin Cash wallet for payments on Android and Linux.":
+  กระเป๋า Bitcoin Cash สำหรับการชำระเงินบน Android และ Linux
+"A Bitcoin Cash-only shop for physical vinyl stickers.":
+  ร้านขายสติกเกอร์ไวนิลของจริงที่รับเฉพาะ Bitcoin Cash
+"A C++ BCH full node and development platform with language bindings.":
+  full node ของ BCH และแพลตฟอร์มการพัฒนาที่เขียนด้วย C++ พร้อม language binding
+"A CashTokens NFT collection with collectible ninja characters.":
+  คอลเลกชัน NFT แบบ CashTokens ที่มีตัวละครนินจาให้สะสม
+"A CashTokens metadata indexer and API maintained by Paytaca.":
+  indexer และ API สำหรับ metadata ของ CashTokens ที่ดูแลโดย Paytaca
+"A European cryptocurrency exchange with BCH markets.":
+  กระดานแลกเปลี่ยนคริปโทเคอร์เรนซีในยุโรปที่มีตลาด BCH
+"A Go implementation of a BCH full node with developer-facing APIs.":
+  implementation ของ full node ของ BCH ที่เขียนด้วย Go พร้อม API สำหรับนักพัฒนา
+"A Japanese cryptocurrency exchange with BCH markets.":
+  กระดานแลกเปลี่ยนคริปโทเคอร์เรนซีของญี่ปุ่นที่มีตลาด BCH
+"A Nostr application with Bitcoin Cash integration.":
+  แอปพลิเคชัน Nostr ที่เชื่อมต่อกับ Bitcoin Cash
+"A South Korean cryptocurrency exchange with BCH markets.":
+  กระดานแลกเปลี่ยนคริปโทเคอร์เรนซีของเกาหลีใต้ที่มีตลาด BCH
+"A South Korean cryptocurrency exchange with a BCH/KRW spot market.":
+  กระดานแลกเปลี่ยนคริปโทเคอร์เรนซีของเกาหลีใต้ที่มีตลาดสปอต BCH/KRW
+"A Thai cryptocurrency exchange with BCH markets.":
+  กระดานแลกเปลี่ยนคริปโทเคอร์เรนซีของไทยที่มีตลาด BCH
+"A Turkish cryptocurrency exchange with BCH markets in Turkish lira and USDT.":
+  กระดานแลกเปลี่ยนคริปโทเคอร์เรนซีของตุรกีที่มีตลาด BCH ในสกุลลีราตุรกีและ USDT
+"A Vietnam-based crypto swap service with native BCH support.":
+  บริการสวอปคริปโตจากเวียดนามที่รองรับ BCH แบบ native
+"A browser-based environment for developing and inspecting BCH authentication templates.":
+  สภาพแวดล้อมบนเบราว์เซอร์สำหรับพัฒนาและตรวจสอบ authentication template ของ BCH
+"A client-side BCH paper-wallet generator. Key generation, printing and later sweeping require care.":
+  เครื่องมือสร้างกระเป๋ารูปแบบกระดาษของ BCH ที่ทำงานฝั่ง client การสร้างคีย์ การพิมพ์ และการ sweep ในภายหลังต้องทำอย่างระมัดระวัง
+"A collectible NFT project in the Bitcoin Cash ecosystem.":
+  โครงการ NFT สำหรับสะสมในระบบนิเวศ Bitcoin Cash
+"A community hackathon programme for Bitcoin Cash builders, with workshops and project showcases. Check its site for each edition.":
+  โปรแกรมแฮกกาธอนของชุมชนสำหรับผู้สร้างโครงการบน Bitcoin Cash พร้อมเวิร์กช็อปและการนำเสนอผลงาน ดูรายละเอียดของแต่ละครั้งได้ที่เว็บไซต์ของโปรแกรม
+"A community-maintained directory of BCH applications, tools and resources.":
+  ไดเรกทอรีแอปพลิเคชัน เครื่องมือ และแหล่งข้อมูลของ BCH ที่ชุมชนช่วยกันดูแล
+"A crypto swap service for exchanging native BCH with other cryptocurrencies.":
+  บริการสวอปคริปโตสำหรับแลก BCH แบบ native กับคริปโทเคอร์เรนซีอื่น
+"A crypto swap service that quotes exchanges into native Bitcoin Cash.":
+  บริการสวอปคริปโตที่เสนอราคาแลกเปลี่ยนเป็น Bitcoin Cash แบบ native
+"A crypto swap service with native BCH pairs.":
+  บริการสวอปคริปโตที่มีคู่เทรด BCH แบบ native
+"A crypto swap service with quotes for native BCH pairs.":
+  บริการสวอปคริปโตที่เสนอราคาสำหรับคู่เทรด BCH แบบ native
+"A cryptocurrency exchange with BCH spot markets.":
+  กระดานแลกเปลี่ยนคริปโทเคอร์เรนซีที่มีตลาดสปอต BCH
+"A cryptocurrency exchange with a BCH market priced in Australian dollars.":
+  กระดานแลกเปลี่ยนคริปโทเคอร์เรนซีที่มีตลาด BCH ซึ่งกำหนดราคาเป็นดอลลาร์ออสเตรเลีย
+"A cryptocurrency exchange with a BCH market priced in Chilean pesos.":
+  กระดานแลกเปลี่ยนคริปโทเคอร์เรนซีที่มีตลาด BCH ซึ่งกำหนดราคาเป็นเปโซชิลี
+"A cryptocurrency exchange with a BCH/USD spot market.":
+  กระดานแลกเปลี่ยนคริปโทเคอร์เรนซีที่มีตลาดสปอต BCH/USD
+"A cryptocurrency exchange with a BCH/USDT spot market.":
+  กระดานแลกเปลี่ยนคริปโทเคอร์เรนซีที่มีตลาดสปอต BCH/USDT
+"A curated collection of Bitcoin Cash projects and developer resources.":
+  คอลเลกชันโครงการ Bitcoin Cash และแหล่งข้อมูลสำหรับนักพัฒนาที่คัดสรรมา
+"A dashboard of Bitcoin Cash node and network statistics.":
+  แดชบอร์ดสถิติของโหนดและเครือข่าย Bitcoin Cash
+"A developer framework for building applications on the BCH UTXO network.":
+  เฟรมเวิร์กสำหรับนักพัฒนาเพื่อสร้างแอปพลิเคชันบนเครือข่าย UTXO ของ BCH
+"A directory of Bitcoin Cash applications, tools and learning resources.":
+  ไดเรกทอรีแอปพลิเคชัน เครื่องมือ และแหล่งเรียนรู้ของ Bitcoin Cash
+"A hardware signing device for BCH and other supported assets, used with companion software.":
+  อุปกรณ์ลงนามแบบฮาร์ดแวร์สำหรับ BCH และสินทรัพย์อื่นที่รองรับ ใช้ร่วมกับซอฟต์แวร์คู่กัน
+"A liquidity protocol for native cross-chain swaps, including BCH routes.":
+  โปรโตคอลสภาพคล่องสำหรับการสวอปข้ามเชนแบบ native รวมถึงเส้นทางของ BCH
+"A map for discovering Bitcoin Cash merchants.":
+  แผนที่สำหรับค้นหาร้านค้าที่รับ Bitcoin Cash
+"A map of Bitcoin Cash merchants.":
+  แผนที่ร้านค้าที่รับ Bitcoin Cash
+"A market-data explorer for CashTokens on Bitcoin Cash.":
+  explorer ข้อมูลตลาดของ CashTokens บน Bitcoin Cash
+"A marketplace for buying products with Bitcoin Cash through other users.":
+  มาร์เก็ตเพลสสำหรับซื้อสินค้าด้วย Bitcoin Cash ผ่านผู้ใช้รายอื่น
+"A merchant map for finding places to use Bitcoin Cash.":
+  แผนที่ร้านค้าสำหรับหาที่ใช้ Bitcoin Cash
+"A mobile multi-currency wallet that supports sending and receiving Bitcoin Cash.":
+  กระเป๋าหลายสกุลเงินบนมือถือที่รองรับการส่งและรับ Bitcoin Cash
+"A multi-asset mobile wallet with Bitcoin Cash support on iPhone and Android.":
+  กระเป๋าหลายสินทรัพย์บนมือถือที่รองรับ Bitcoin Cash บน iPhone และ Android
+"A multi-device BCH wallet with shared multisignature accounts and configurable spending policies.":
+  กระเป๋า BCH แบบหลายอุปกรณ์ ที่มีบัญชี multisig แบบใช้ร่วมกันและนโยบายการใช้จ่ายที่ตั้งค่าได้
+"A peer-to-peer credit-market application on Bitcoin Cash.":
+  แอปพลิเคชันตลาดสินเชื่อแบบ peer-to-peer บน Bitcoin Cash
+"A platform for organizing gaming sessions and competitions with BCH integration.":
+  แพลตฟอร์มสำหรับจัดเซสชันเล่นเกมและการแข่งขัน ที่เชื่อมต่อกับ BCH
+"A prediction-market application in the Bitcoin Cash ecosystem.":
+  แอปพลิเคชัน prediction market ในระบบนิเวศ Bitcoin Cash
+"A programming language that compiles contracts to Script.":
+  ภาษาโปรแกรมที่คอมไพล์ contract เป็น Script
+"A public metadata registry for CashTokens names, icons and token information.":
+  registry สาธารณะของ metadata สำหรับชื่อ ไอคอน และข้อมูลโทเคนของ CashTokens
+"A public status listing for Bitcoin Cash Electrum servers.":
+  รายการสถานะสาธารณะของเซิร์ฟเวอร์ Electrum สำหรับ Bitcoin Cash
+"A publishing platform for articles, discussion and Bitcoin Cash tips.":
+  แพลตฟอร์มเผยแพร่บทความ การสนทนา และการให้ทิปด้วย Bitcoin Cash
+"A resource for developing and comparing zero-knowledge verifiers on Bitcoin Cash.":
+  แหล่งข้อมูลสำหรับพัฒนาและเปรียบเทียบ zero-knowledge verifier บน Bitcoin Cash
+"A resource for exploring Bitcoin Cash technology, applications and the network.":
+  แหล่งข้อมูลสำหรับสำรวจเทคโนโลยี แอปพลิเคชัน และเครือข่ายของ Bitcoin Cash
+"A self-custodial BCH and CashTokens wallet for mobile devices and the Chrome browser.":
+  กระเป๋า BCH และ CashTokens แบบ self-custodial สำหรับอุปกรณ์มือถือและเบราว์เซอร์ Chrome
+"A self-custodial interface for swapping native BCH across blockchains.":
+  อินเทอร์เฟซแบบ self-custodial สำหรับสวอป BCH แบบ native ข้ามบล็อกเชน
+"A self-custodial mobile wallet for native BCH payments and other supported cryptocurrencies.":
+  กระเป๋ามือถือแบบ self-custodial สำหรับการชำระเงินด้วย BCH แบบ native และคริปโทเคอร์เรนซีอื่นที่รองรับ
+"A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.":
+  กระเป๋ามือถือแบบ self-custodial สำหรับส่งและรับ BCH ควบคู่กับคริปโทเคอร์เรนซีอื่นที่รองรับ
+"A self-custodial swap interface that routes native BCH trades across chains.":
+  อินเทอร์เฟซสวอปแบบ self-custodial ที่จัดเส้นทางการซื้อขาย BCH แบบ native ข้ามเชน
+"A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.":
+  กระเป๋าแบบ self-custodial สำหรับ BCH และคริปโทเคอร์เรนซีอื่น พร้อมบัญชี multisig ให้เลือกใช้
+"A smart-contract language, compiler and TypeScript SDK for Bitcoin Cash.":
+  ภาษา Smart Contract คอมไพเลอร์ และ TypeScript SDK สำหรับ Bitcoin Cash
+"A smartcard hardware wallet that can be used with Electron Cash to manage BCH.":
+  กระเป๋าฮาร์ดแวร์แบบสมาร์ตการ์ดที่ใช้ร่วมกับ Electron Cash เพื่อจัดการ BCH ได้
+"A tool for creating Bitcoin Cash Metadata Registry files for tokens.":
+  เครื่องมือสร้างไฟล์ Bitcoin Cash Metadata Registry สำหรับโทเคน
+"A tool for distributing BCH and CashTokens to multiple recipients.":
+  เครื่องมือแจกจ่าย BCH และ CashTokens ให้ผู้รับหลายราย
+"A tool for provably burning CashTokens on Bitcoin Cash.":
+  เครื่องมือเผา (burn) CashTokens บน Bitcoin Cash แบบพิสูจน์ได้
+"A topic-based publishing application with Bitcoin Cash contributions.":
+  แอปพลิเคชันเผยแพร่เนื้อหาตามหัวข้อ ที่มีการสนับสนุนด้วย Bitcoin Cash
+"A visual explorer for following Bitcoin Cash transaction flows.":
+  explorer แบบภาพสำหรับติดตามการไหลของธุรกรรม Bitcoin Cash
+"A visual representation of blockchain transactions, including Bitcoin Cash.":
+  การแสดงธุรกรรมบนบล็อกเชนเป็นภาพ รวมถึง Bitcoin Cash
+"Access restrictions prevented current lookup verification.":
+  ข้อจำกัดการเข้าถึงทำให้ตรวจสอบการค้นหาในปัจจุบันไม่ได้
+"An Android wallet for Bitcoin Cash and CashTokens.":
+  กระเป๋า Android สำหรับ Bitcoin Cash และ CashTokens
+"An IPFS storage and pinning service with Bitcoin Cash integration.":
+  บริการจัดเก็บและ pinning บน IPFS ที่เชื่อมต่อกับ Bitcoin Cash
+"An NFT collection originally on SmartBCH and now represented on CashTokens.":
+  คอลเลกชัน NFT ที่เดิมอยู่บน SmartBCH และปัจจุบันอยู่ในรูป CashTokens
+"An NFT marketplace for CashTokens on Bitcoin Cash.":
+  มาร์เก็ตเพลส NFT สำหรับ CashTokens บน Bitcoin Cash
+"An annual conference in Ljubljana, Slovenia, celebrating the Bitcoin Cash network upgrade with talks on current and upcoming projects.":
+  งานประชุมประจำปีที่เมืองลูบลิยานา ประเทศสโลวีเนีย เพื่อเฉลิมฉลองการอัปเกรดเครือข่าย Bitcoin Cash พร้อมการบรรยายเกี่ยวกับโครงการปัจจุบันและโครงการที่กำลังจะมา
+"An aquarium-style visualization of Bitcoin Cash transactions.":
+  การแสดงธุรกรรม Bitcoin Cash เป็นภาพในรูปแบบตู้ปลา
+"An educational and advocacy site explaining the case for Bitcoin Cash.":
+  เว็บไซต์ให้ความรู้และรณรงค์ ที่อธิบายว่าทำไมต้อง Bitcoin Cash
+"An event-booking and dance-ticketing application with BCH payments.":
+  แอปพลิเคชันจองอีเวนต์และจำหน่ายบัตรงานเต้นรำ ที่ชำระเงินด้วย BCH
+"An experimental fixed-amount privacy-pool application for BCH and CashTokens.":
+  แอปพลิเคชัน privacy pool ระดับทดลองแบบจำนวนเงินคงที่ สำหรับ BCH และ CashTokens
+"An independent Discord community for Bitcoin Cash discussion.":
+  ชุมชน Discord อิสระสำหรับพูดคุยเรื่อง Bitcoin Cash
+"An independent Reddit community discussing Bitcoin Cash.":
+  ชุมชน Reddit อิสระที่พูดคุยเรื่อง Bitcoin Cash
+"An independent Telegram discussion group for BCH topics.":
+  กลุ่มสนทนา Telegram อิสระสำหรับหัวข้อเกี่ยวกับ BCH
+"An independent discussion forum covering Bitcoin and Bitcoin Cash.":
+  ฟอรัมสนทนาอิสระเกี่ยวกับ Bitcoin และ Bitcoin Cash
+"An independent discussion forum for CashTokens users and builders.":
+  ฟอรัมสนทนาอิสระสำหรับผู้ใช้และผู้สร้างโครงการด้วย CashTokens
+"An independently maintained directory of Bitcoin Cash ecosystem projects.":
+  ไดเรกทอรีโครงการในระบบนิเวศ Bitcoin Cash ที่ดูแลโดยอิสระ
+"An online multiplayer browser game with Bitcoin Cash integration.":
+  เกมออนไลน์แบบผู้เล่นหลายคนบนเบราว์เซอร์ ที่เชื่อมต่อกับ Bitcoin Cash
+"An online poker application with Bitcoin Cash support.":
+  แอปพลิเคชันโป๊กเกอร์ออนไลน์ที่รองรับ Bitcoin Cash
+"An open-source, browser-based BCH address and paper-wallet generator that can run offline.":
+  เครื่องมือสร้างที่อยู่และกระเป๋ารูปแบบกระดาษของ BCH แบบโอเพนซอร์ส ทำงานบนเบราว์เซอร์และใช้แบบออฟไลน์ได้
+"An open-source, non-custodial multi-currency wallet with BCH support on mobile and desktop.":
+  กระเป๋าหลายสกุลเงินแบบโอเพนซอร์สและ non-custodial ที่รองรับ BCH บนมือถือและคอมพิวเตอร์
+"An open-source, non-custodial multi-currency wallet with Bitcoin Cash support.":
+  กระเป๋าหลายสกุลเงินแบบโอเพนซอร์สและ non-custodial ที่รองรับ Bitcoin Cash
+"An open-source, self-custodial Bitcoin Cash wallet for everyday payments.":
+  กระเป๋า Bitcoin Cash แบบโอเพนซอร์สและ self-custodial สำหรับการชำระเงินในชีวิตประจำวัน
+"Analytics for BCH CashTokens, Cauldron pools and exchange activity.":
+  ข้อมูลวิเคราะห์ของ CashTokens บน BCH พูลของ Cauldron และความเคลื่อนไหวของกระดานแลกเปลี่ยน
+"BCH blockchain API services and supporting software.":
+  บริการ API บล็อกเชน BCH และซอฟต์แวร์สนับสนุน
+"BCH infrastructure software including the Hub full node and indexing tools.":
+  ซอฟต์แวร์โครงสร้างพื้นฐานของ BCH รวมถึง full node ชื่อ Hub และเครื่องมือทำ index
+"BCH network crawler and DNS-seeder software written in Go.":
+  ซอฟต์แวร์ crawler เครือข่ายและ DNS seeder ของ BCH ที่เขียนด้วย Go
+"BCH payment processing API for merchant applications.":
+  API ประมวลผลการชำระเงิน BCH สำหรับแอปพลิเคชันของร้านค้า
+"BCH payment tools for merchants and application integrations.":
+  เครื่องมือชำระเงิน BCH สำหรับร้านค้าและการเชื่อมต่อกับแอปพลิเคชัน
+"Beta application.":
+  แอปพลิเคชันระยะ beta
+"Beta infrastructure.":
+  โครงสร้างพื้นฐานระยะ beta
+"Bitcoin Cash blockchain indexing and application infrastructure.":
+  โครงสร้างพื้นฐานด้านการทำ index บล็อกเชนและแอปพลิเคชันของ Bitcoin Cash
+"Bitcoin Cash ecosystem intelligence and a small Core Fund.":
+  ข้อมูลเชิงลึกของระบบนิเวศ Bitcoin Cash และ Core Fund ขนาดเล็ก
+"Bitcoin Cash market information and charts from Blockchain.com.":
+  ข้อมูลตลาดและกราฟของ Bitcoin Cash จาก Blockchain.com
+"Bitcoin Cash network statistics, block data and visualizations.":
+  สถิติเครือข่าย ข้อมูลบล็อก และการแสดงผลเป็นภาพของ Bitcoin Cash
+"Blockchain indexer and GraphQL API for querying BCH data.":
+  indexer ของบล็อกเชนและ GraphQL API สำหรับสืบค้นข้อมูล BCH
+"Blockchain infrastructure services and open-source tools; check the network of each service.":
+  บริการโครงสร้างพื้นฐานบล็อกเชนและเครื่องมือโอเพนซอร์ส โปรดตรวจสอบเครือข่ายของแต่ละบริการ
+"Brokerage platform with BCH markets; asset ownership and withdrawal options vary by product and region.":
+  แพลตฟอร์มโบรกเกอร์ที่มีตลาด BCH ความเป็นเจ้าของสินทรัพย์และตัวเลือกการถอนแตกต่างกันตามผลิตภัณฑ์และภูมิภาค
+"Browse Cryptwerk’s Bitcoin Cash merchant listings by category.":
+  เลือกดูรายการร้านค้าที่รับ Bitcoin Cash ของ Cryptwerk ตามหมวดหมู่
+"Browse businesses on a worldwide map and check which ones list Bitcoin Cash as a payment option.":
+  ดูธุรกิจต่างๆ บนแผนที่ทั่วโลก และตรวจสอบว่าแห่งใดระบุ Bitcoin Cash เป็นตัวเลือกการชำระเงิน
+"Browse stores and gift cards in BitPay’s merchant directory.":
+  เลือกดูร้านค้าและบัตรของขวัญในไดเรกทอรีร้านค้าของ BitPay
+"Browser verification challenge; current lookup availability unverified.":
+  มีขั้นตอนยืนยันเบราว์เซอร์ ยังไม่ได้ตรวจสอบว่าการค้นหาใช้งานได้ในปัจจุบันหรือไม่
+"Browser-based environment for editing scripts and inspecting execution step by step.":
+  สภาพแวดล้อมบนเบราว์เซอร์สำหรับแก้ไขสคริปต์และตรวจดูการทำงานทีละขั้น
+"Browser-based games using Bitcoin Cash.":
+  เกมบนเบราว์เซอร์ที่ใช้ Bitcoin Cash
+"CashVM opcode reference; its deployment was paused when checked on 3 December 2026.":
+  ข้อมูลอ้างอิง opcode ของ CashVM ซึ่งการให้บริการถูกหยุดชั่วคราวเมื่อตรวจสอบ ณ วันที่ 3 ธันวาคม 2026
+"Command-line BCH Script debugger.":
+  ดีบักเกอร์ BCH Script แบบ command line
+"Command-line tools for working with Paytaca and Bitcoin Cash.":
+  เครื่องมือ command line สำหรับทำงานกับ Paytaca และ Bitcoin Cash
+"Compile contracts and build and evaluate transactions in the browser.":
+  คอมไพล์ contract พร้อมสร้างและประเมินผลธุรกรรมในเบราว์เซอร์
+"Contract infrastructure and developer resources built for Bitcoin Cash.":
+  โครงสร้างพื้นฐานด้าน contract และแหล่งข้อมูลสำหรับนักพัฒนาที่สร้างมาเพื่อ Bitcoin Cash
+"Create distributable BCH paper wallets with reclaimable unclaimed balances.":
+  สร้างกระเป๋ารูปแบบกระดาษของ BCH สำหรับแจกจ่าย โดยเรียกคืนยอดที่ไม่มีผู้มารับได้
+"Crowdfunding on Bitcoin Cash where a smart contract holds the pledges. The creator is paid only if the goal is met, otherwise backers are refunded.":
+  คราวด์ฟันดิงบน Bitcoin Cash ที่ Smart Contract เป็นผู้ถือเงินสนับสนุน ผู้สร้างแคมเปญจะได้รับเงินก็ต่อเมื่อถึงเป้าหมาย มิฉะนั้นผู้สนับสนุนจะได้รับเงินคืน
+"Crypto conversion service offering BCH routes; check current pairs, quotes and availability.":
+  บริการแปลงคริปโตที่มีเส้นทางของ BCH โปรดตรวจสอบคู่เทรด ราคาเสนอ และความพร้อมให้บริการในปัจจุบัน
+"Crypto conversion service with BCH pairs; check current maintenance notices and availability.":
+  บริการแปลงคริปโตที่มีคู่เทรด BCH โปรดตรวจสอบประกาศปิดปรับปรุงและความพร้อมให้บริการในปัจจุบัน
+"Current captured link shows market data rather than transaction lookup.":
+  ลิงก์ที่บันทึกไว้ในปัจจุบันแสดงข้อมูลตลาด ไม่ใช่การค้นหาธุรกรรม
+"Current lookup availability unverified.":
+  ยังไม่ได้ตรวจสอบว่าการค้นหาใช้งานได้ในปัจจุบันหรือไม่
+"Dart SDK for building BCH applications with Flutter.":
+  Dart SDK สำหรับสร้างแอปพลิเคชัน BCH ด้วย Flutter
+"Documentation availability and current integration support unverified.":
+  ยังไม่ได้ตรวจสอบว่ามีเอกสารและรองรับการเชื่อมต่อในปัจจุบันหรือไม่
+"Educational articles and a directory of Bitcoin Cash resources.":
+  บทความให้ความรู้และไดเรกทอรีแหล่งข้อมูลของ Bitcoin Cash
+"Experimental Haskell tools for BCH contract development and testing.":
+  เครื่องมือ Haskell ระดับทดลองสำหรับพัฒนาและทดสอบ contract ของ BCH
+"Experimental; explicitly not human-audited.":
+  ระดับทดลอง ระบุชัดเจนว่ายังไม่ผ่านการตรวจสอบ (audit) โดยมนุษย์
+"For developers bringing Solidity/EVM experience to BCH: Solidity-inspired syntax, the solidc compiler and a TypeScript SDK. Contracts run on BCH's UTXO/Script model; familiar syntax does not make existing EVM contracts directly portable. Experimental; review its documented security and network limitations before use.":
+  "สำหรับนักพัฒนาที่นำประสบการณ์ Solidity/EVM มาสู่ BCH: ไวยากรณ์ที่ได้แรงบันดาลใจจาก Solidity คอมไพเลอร์ solidc และ TypeScript SDK โดย contract ทำงานบนโมเดล UTXO/Script ของ BCH ไวยากรณ์ที่คุ้นเคยไม่ได้ทำให้ contract ของ EVM ที่มีอยู่ย้ายมาใช้ได้โดยตรง ยังอยู่ในระดับทดลอง โปรดทบทวนข้อจำกัดด้านความปลอดภัยและเครือข่ายตามที่ระบุในเอกสารก่อนใช้งาน"
+"Full-node-backed wallet server providing indexed history, UTXO queries and subscriptions through the Electrum protocol.":
+  เซิร์ฟเวอร์กระเป๋าที่ทำงานบน full node ให้บริการประวัติที่ทำ index แล้ว การสืบค้น UTXO และ subscription ผ่านโปรโตคอล Electrum
+"Go convenience functions and types for Bitcoin Cash applications.":
+  ฟังก์ชันอำนวยความสะดวกและ type ในภาษา Go สำหรับแอปพลิเคชัน Bitcoin Cash
+"Hardware wallets for managing BCH with Trezor Suite or compatible wallet software.":
+  กระเป๋าฮาร์ดแวร์สำหรับจัดการ BCH ด้วย Trezor Suite หรือซอฟต์แวร์กระเป๋าที่เข้ากันได้
+"Hardware wallets that keep signing keys on a separate device and manage BCH through companion software.":
+  กระเป๋าฮาร์ดแวร์ที่เก็บคีย์สำหรับลงนามไว้ในอุปกรณ์แยกต่างหาก และจัดการ BCH ผ่านซอฟต์แวร์คู่กัน
+"Haskell library for Bitcoin and Bitcoin Cash applications.":
+  ไลบรารี Haskell สำหรับแอปพลิเคชัน Bitcoin และ Bitcoin Cash
+"Hosted BCH data API for application developers.":
+  API ข้อมูล BCH แบบโฮสต์สำหรับนักพัฒนาแอปพลิเคชัน
+"Hosted BCH node API service, distinct from a full-node implementation.":
+  บริการ API ของโหนด BCH แบบโฮสต์ ซึ่งต่างจาก implementation ของ full node
+"In development; distinct from XO Wallet.":
+  อยู่ระหว่างการพัฒนา เป็นคนละตัวกับ XO Wallet
+"Interviews, news discussions and educational resources from the BCH community.":
+  บทสัมภาษณ์ การพูดคุยเรื่องข่าว และแหล่งเรียนรู้จากชุมชน BCH
+"JavaScript library for BCH transactions, keys and related primitives.":
+  ไลบรารี JavaScript สำหรับธุรกรรม คีย์ และ primitive ที่เกี่ยวข้องของ BCH
+"JavaScript library for translating Bitcoin Cash address formats.":
+  ไลบรารี JavaScript สำหรับแปลงรูปแบบที่อยู่ของ Bitcoin Cash
+"JavaScript library for working with the Bitcoin Cash blockchain.":
+  ไลบรารี JavaScript สำหรับทำงานกับบล็อกเชน Bitcoin Cash
+"JavaScript/TypeScript SDK for wallet, payment and CashTokens workflows.":
+  JavaScript/TypeScript SDK สำหรับงานด้านกระเป๋า การชำระเงิน และ CashTokens
+"JavaScript/TypeScript client for Electrum protocol servers and subscriptions.":
+  client แบบ JavaScript/TypeScript สำหรับเซิร์ฟเวอร์โปรโตคอล Electrum และ subscription
+"Kotlin library with BCH SPV-wallet functionality for Android.":
+  ไลบรารี Kotlin ที่มีความสามารถของกระเป๋า BCH แบบ SPV สำหรับ Android
+"Libraries and templates for connecting BCH wallets and decentralized applications.":
+  ไลบรารีและเทมเพลตสำหรับเชื่อมต่อกระเป๋า BCH กับแอปพลิเคชันแบบกระจายอำนาจ
+"Non-custodial BCH crowdfunding tools and guidance for campaign creators and supporters.":
+  เครื่องมือคราวด์ฟันดิง BCH แบบ non-custodial และคำแนะนำสำหรับผู้สร้างแคมเปญและผู้สนับสนุน
+"Opcode behavior, stack effects and VM limits.":
+  พฤติกรรมของ opcode ผลต่อ stack และขีดจำกัด VM
+"Open-source tools for creating and managing CashTokens.":
+  เครื่องมือโอเพนซอร์สสำหรับสร้างและจัดการ CashTokens
+"Optional transaction privacy software for compatible Bitcoin Cash wallets.":
+  ซอฟต์แวร์ความเป็นส่วนตัวของธุรกรรมที่เลือกใช้ได้ สำหรับกระเป๋า Bitcoin Cash ที่เข้ากันได้
+"Our recommended starting point for BCH dapps and smart contracts, with a contract language, TypeScript SDK and debugging tools.":
+  จุดเริ่มต้นที่เราแนะนำสำหรับ dapp และ Smart Contract บน BCH พร้อมภาษา contract, TypeScript SDK และเครื่องมือดีบัก
+"Payment tags that express a BCH payment amount in a chosen fiat currency.":
+  แท็กการชำระเงินที่ระบุจำนวนเงินของการชำระเงิน BCH เป็นสกุลเงิน fiat ที่เลือก
+"Peer-to-peer BCH trading built into the Paytaca wallet.":
+  การซื้อขาย BCH แบบ peer-to-peer ที่มีอยู่ในกระเป๋า Paytaca
+"Peg, backing and redemption claims have not been independently verified.":
+  คำกล่าวอ้างเรื่องการตรึงมูลค่า (peg) สินทรัพย์หนุน และการไถ่ถอน ยังไม่ได้รับการตรวจสอบโดยอิสระ
+"Point-of-sale software for accepting Bitcoin Cash payments.":
+  ซอฟต์แวร์ระบบขายหน้าร้าน (POS) สำหรับรับชำระเงินด้วย Bitcoin Cash
+"Protocol documentation for fungible and non-fungible tokens on Bitcoin Cash.":
+  เอกสารโปรโตคอลสำหรับโทเคนที่ทดแทนกันได้และโทเคนที่ไม่สามารถทดแทนกันได้บน Bitcoin Cash
+"Protocol reference for transactions, Script, addresses and network messages.":
+  ข้อมูลอ้างอิงโปรโตคอลสำหรับธุรกรรม Script ที่อยู่ และข้อความเครือข่าย
+"Python SDK for developing and interacting with BCH smart contracts.":
+  Python SDK สำหรับพัฒนาและโต้ตอบกับ Smart Contract ของ BCH
+"Python library for BCH keys, transactions and CashTokens.":
+  ไลบรารี Python สำหรับคีย์ ธุรกรรม และ CashTokens ของ BCH
+"Python tools for the Bitcoin Cash protocol.":
+  เครื่องมือ Python สำหรับโปรโตคอล Bitcoin Cash
+"R interface for querying and analysing BCH node data through RPC.":
+  อินเทอร์เฟซภาษา R สำหรับสืบค้นและวิเคราะห์ข้อมูลโหนด BCH ผ่าน RPC
+"Riften Labs tooling for connecting wallets and decentralized applications.":
+  เครื่องมือของ Riften Labs สำหรับเชื่อมต่อกระเป๋ากับแอปพลิเคชันแบบกระจายอำนาจ
+"Rust library for creating and parsing Bitcoin Cash transactions.":
+  ไลบรารี Rust สำหรับสร้างและ parse ธุรกรรม Bitcoin Cash
+"Software resources for building applications on Bitcoin Cash.":
+  แหล่งข้อมูลซอฟต์แวร์สำหรับสร้างแอปพลิเคชันบน Bitcoin Cash
+"Technical introduction and specifications for native BCH tokens.":
+  บทนำทางเทคนิคและข้อกำหนดของโทเคนแบบ native ของ BCH
+"The default node for miners and newcomers looking to run nodes right now.":
+  โหนดเริ่มต้นสำหรับนักขุดและผู้เริ่มต้นที่ต้องการรันโหนดในตอนนี้
+"The project documents a mainnet registry and lists the public mainnet app as coming soon.":
+  โครงการระบุในเอกสารว่ามี registry บน mainnet และระบุว่าแอปสาธารณะบน mainnet จะเปิดเร็วๆ นี้
+"Third-party BCH RPC-over-HTTP service and API reference.":
+  บริการ BCH RPC ผ่าน HTTP ของบุคคลที่สาม และข้อมูลอ้างอิง API
+"Token primitives, metadata and specifications.":
+  primitive ของโทเคน metadata และข้อกำหนด
+"Tooling for distributing CashTokens.":
+  เครื่องมือสำหรับแจกจ่าย CashTokens
+"Tools for autonomous agents and their records on Bitcoin Cash.":
+  เครื่องมือสำหรับ autonomous agent และบันทึกของ agent บน Bitcoin Cash
+"Trading or conversion service with BCH information; check regional access, fees and withdrawals.":
+  บริการซื้อขายหรือแปลงสกุลเงินที่มีข้อมูล BCH โปรดตรวจสอบการเข้าถึงตามภูมิภาค ค่าธรรมเนียม และการถอน
+"TypeScript program for updating BCMR token metadata on chain.":
+  โปรแกรม TypeScript สำหรับอัปเดต metadata ของโทเคนแบบ BCMR บนเชน
+"Work directly with transactions, Script and the VM: construct and verify transactions, inspect bytecode and debug execution.":
+  "ทำงานกับธุรกรรม Script และ VM โดยตรง: สร้างและตรวจสอบธุรกรรม ตรวจดู bytecode และดีบักการทำงาน"

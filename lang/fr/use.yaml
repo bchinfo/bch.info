@@ -1,0 +1,43 @@
+title: Obtenir et utiliser
+sub: Choisissez un portefeuille, procurez-vous des BCH et servez-vous-en.
+wallets:
+  title: Choisir un portefeuille
+send-receive:
+  title: Envoyer et recevoir
+  text: Trouvez votre adresse de réception BCH, communiquez-la à l'expéditeur et vérifiez le paiement dans votre portefeuille.
+exchanges:
+  title: Acheter ou vendre du BCH
+use-bitcoin-cash:
+  title: Dépenser
+  text: Trouvez où dépenser vos BCH pour des biens et services du quotidien.
+activities:
+  spend:
+    title: Dépenser pour des biens et services
+    text: Vous cherchez où dépenser vos premiers BCH ? Trouvez un commerce près de chez vous ou parcourez en ligne des produits, des cartes cadeaux et des services de voyage. Vérifiez que le vendeur propose le BCH pour votre achat. Au moment de payer, scannez la facture avec votre portefeuille et confirmez le montant avant d'envoyer.
+  debit-cards:
+    title: Payer par carte en magasin et en ligne
+    text: Une carte de débit crypto peut vous permettre de dépenser des BCH dans les commerces qui acceptent les paiements par carte ordinaires. Le fournisseur convertit vos cryptos et le commerce reçoit un paiement par carte. Comparez les cartes, puis vérifiez les frais de l'émetteur, la disponibilité dans votre pays et la possibilité de choisir le BCH pour vos dépenses. Coinbase Card en est un exemple.
+  merchant-maps:
+    title: Trouver un commerce près de chez vous
+    text: Consultez une carte locale avant de partir. Sur la carte Cryptwerk, cherchez Bitcoin Cash parmi les moyens de paiement de chaque commerce. Sur place, demandez au commerce de confirmer qu'il accepte le BCH.
+  spending-directories:
+    title: Trouver où dépenser en ligne
+    text: Parcourez par catégorie les référencements BCH de Cryptwerk, ou utilisez l'annuaire de BitPay pour trouver des boutiques et des cartes cadeaux. Vérifiez quels moyens de paiement sont disponibles pour votre commande.
+spending-close: Ce ne sont que des exemples. Continuez d'explorer les cartes, les annuaires et les liens communautaires pour trouver d'autres endroits où dépenser du Bitcoin Cash.
+discover: Découvrir d'autres projets BCH
+token-guidance:
+  wallet: Avant de recevoir des jetons, vérifiez que la version de portefeuille que vous avez installée prend en charge CashTokens sur votre appareil. Electron Cash, Selene Wallet, Cashonize, Paytaca et OPTN Wallet en sont des exemples. D'autres portefeuilles les prennent peut-être aussi en charge.
+  address: Dans l'écran Recevoir de votre portefeuille, choisissez l'adresse de réception CashTokens ou son code QR. L'adresse BCH ordinaire et son équivalent compatible avec les jetons désignent la même destination sur Bitcoin Cash. Le format compatible avec les jetons indique à l'expéditeur que le destinataire peut gérer les jetons. Un portefeuille qui suit le standard CashTokens refusera d'envoyer des jetons à une adresse BCH ordinaire.
+  transfer: Si une transaction a tout de même livré des jetons à une adresse BCH ordinaire, le format d'adresse ne les détruit pas à lui seul. Vérifiez l'identifiant de la transaction dans un explorateur compatible CashTokens. Si les jetons y sont toujours, il faut, pour les dépenser, un logiciel qui prend en charge CashTokens et le contrôle de cette adresse. S'il s'agit d'un dépôt sur un échange, contactez l'échange en indiquant l'identifiant de la transaction. Seul l'échange contrôle l'adresse et peut dire s'il est en mesure de créditer les jetons.
+tokens-defi:
+  title: Jetons et DeFi
+  text: Bitcoin Cash dispose d'un écosystème DeFi modeste mais en croissance. CashTokens et les fonctionnalités de smart contract plus récentes permettent aux développeurs de créer des échanges, des places de marché et des applications de prêt directement sur BCH. Voici quatre points de départ.
+  projects: Échanger, collectionner ou emprunter
+  receive: Recevoir des CashTokens dans votre portefeuille
+  choose: Choisir un portefeuille compatible
+  address: Communiquer votre adresse de réception de jetons
+  transfer: Vous avez déjà envoyé des jetons à une adresse BCH ordinaire ?
+  cauldron: Explorez les paires de trading de jetons et les pools de liquidité sur Bitcoin Cash.
+  cashmint: Parcourez des NFT et découvrez les collections émises sur BCH.
+  guanaco-dex: Comparez les paires de jetons et explorez un deuxième échange BCH.
+  paryonusd: Découvrez comment on utilise le BCH comme collatéral pour emprunter un jeton libellé en dollars.

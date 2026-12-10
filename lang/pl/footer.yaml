@@ -1,14 +1,7 @@
 ---
-individuals: Dla osób prywatnych
-wallets: Portfele
-exchanges: Giełdy
 explorers: Eksplorator
 developers: Programiści
-nodes: Węzły
-libraries: Narzędzia programistów
-resources: Zasoby
-community: Community links
-media: Pakiet Medialny
-github: Repozytorium na GitHub
-tools: Narzędzie konwersji adresów Cash
+community: Linki społeczności
 tools-tools: Narzędzia
+specs: Specyfikacje
+third-party-note: bch.info nie obsługuje żadnej z tych usług. Sprawdzamy każdą z nich przed dodaniem do listy, ale nie możemy zagwarantować jej bezpieczeństwa.

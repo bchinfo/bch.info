@@ -1,3 +1,9 @@
 ---
 sub: Nützliche Bitcoin Cash Tools
 conversion: Adressenkonvertierung
+faucet: Testnet3-Faucet
+faucet-sub: Testnet-Bitcoin-Cash zu Testzwecken abholen
+faucet-alt: Alternativer Testnet3-Faucet
+faucet-alt-sub: Testnet-Bitcoin-Cash zu Testzwecken abholen
+faucet-chipnet: Chipnet-Faucet
+faucet-chipnet-sub: Chipnet-Bitcoin-Cash zu Testzwecken abholen

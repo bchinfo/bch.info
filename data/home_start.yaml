@@ -1,0 +1,29 @@
+# The homepage's "Get started" section. The names are written in English; their
+# translations are in lang/<language>/names.yaml.
+#   cards  the large links of the "Get & Use" block. "subKey" is optional: the
+#          line of text under the name, as a key in lang/ ("<file>.<key>").
+# "ecosystem" lists the links of the "Ecosystem" group in the "Explore the
+# ecosystem" section. The two groups beside it list the "developers" and
+# "community" groups of navigation.yaml. Wallets and exchanges are left out
+# there: the cards above already lead to them.
+cards:
+  - name: Choose a Wallet
+    url: /wallets/
+    subKey: wallets.sub
+  - name: Buy Bitcoin Cash
+    url: /exchanges/
+    subKey: index.buy-sub
+  - name: Use Bitcoin Cash
+    url: /use-bitcoin-cash/
+    subKey: index.use-sub
+ecosystem:
+  - name: Block Explorers
+    url: /ecosystem/#explorers
+  - name: Payments & Commerce
+    url: /ecosystem/#payments
+  - name: DeFi & CashTokens
+    url: /ecosystem/#defi
+  - name: Games & Social
+    url: /ecosystem/#games
+  - name: Tools & Infrastructure
+    url: /ecosystem/#tools

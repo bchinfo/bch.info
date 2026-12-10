@@ -1,14 +1,7 @@
 ---
-individuals: Individuos
-wallets: Carteras
-exchanges: Sitios de Cambio
-explorers: Explorers
+explorers: Exploradores
 developers: Desarrolladores
-nodes: Nodos
-libraries: Herramientas para desarrolladores
-resources: Recursos
 community: Comunidad
-media: Kit de Medios
-github: Repo GitHub
-tools: Conversión CashAddr
 tools-tools: Herramientas
+specs: Especificaciones
+third-party-note: bch.info no opera ninguno de estos servicios. Revisamos cada uno antes de incluirlo, pero no podemos garantizar su seguridad.

@@ -1,0 +1,74 @@
+{{ define "main" }}
+{{- /* The kinds of entry: each is drawn as a change to the consensus rules or
+       as a change to what nodes relay. Their names are in lang/, under
+       "upgrade-history.kinds". */ -}}
+{{- $levels := dict "consensus" "consensus" "rollback" "consensus" "finalization" "consensus" "standardness" "standardness" "relay" "standardness" }}
+{{- $entries := partial "upgrade-entries.html" . }}
+<section class="page-head">
+	<div class="hero__field" aria-hidden="true">
+		{{- range slice (slice 20 0 0.07 0) (slice 22 1 0.2 5) (slice 23 0 0.1 0) (slice 24 2 0.13 7) (slice 21 2 0.06 0) (slice 18 1 0.05 0) (slice 23 3 0.08 6) }}
+			<span class="lit{{ if index . 3 }} lit--pulse{{ end }}" style="--c: {{ index . 0 }}; --r: {{ index . 1 }}; --o: {{ index . 2 }}{{ with index . 3 }}; --dur: {{ . }}s{{ end }}"></span>
+		{{- end }}
+	</div>
+	<div class="page-head__body">
+		<h1>{{ partial "title.html" . }}</h1>
+		<p class="page-head__sub">{{ partial "t.html" .Params.subKey }}</p>
+		<div class="head-row">
+			<div class="legend">
+				{{- range slice "consensus" "standardness" }}
+					<span><i class="up-icon up-icon--{{ . }} up-icon--small" aria-hidden="true"></i>{{ partial "t.html" (printf "upgrade-history.kinds.%s" .) }}</span>
+				{{- end }}
+			</div>
+			{{- /* The page is newest first; this jumps to the oldest entry for reading in order. */ -}}
+			{{- with last 1 $entries }}
+				<a class="jump-link" href="#{{ (index . 0).anchor }}" data-jump>{{ printf (partial "t.html" "upgrade-history.start-from") (substr (index . 0).date 0 4) }} <span aria-hidden="true">↓</span></a>
+			{{- end }}
+		</div>
+	</div>
+</section>
+<div class="hatch" aria-hidden="true"></div>
+<section class="section upgrades">
+	{{- /* The list is newest first, in three colours: Bitcoin Cash's upgrades
+       since the CHIP process started (green), its upgrades before that (the
+       older, yellower green), and under the split the history shared with BTC
+       (orange). Each entry has an id made from its title, which the search
+       links to. */ -}}
+	{{- $eras := slice "post" "early" "pre" }}
+	{{- $era := 0 }}
+	{{- range $i, $entry := $entries }}
+		{{- with $entry }}
+			{{- $level := index $levels (.kind | default "") | default "none" }}
+			<article class="up-row up-row--{{ cond (.split | default false) "post" (index $eras $era) }}{{ if or .split .big }} up-row--big{{ end }}{{ if .split }} up-row--split{{ end }}{{ if .chips }} up-row--mid{{ end }}" id="{{ .anchor }}">
+				{{ with .date }}<time class="up-date">{{ . }}</time>{{ else }}<span class="up-date"></span>{{ end }}
+				<span class="up-mark">{{ with .icon }}<i class="up-icon up-icon--{{ $level }}" aria-hidden="true">{{ with index hugo.Data.upgrade_icons . }}<svg viewBox="0 0 24 24" width="22" height="22"><path d="{{ . }}"/></svg>{{ end }}</i>{{ end }}</span>
+				<div class="up-main">
+					{{- if .split }}
+						<span class="up-logo">{{ partial "logo.html" . }}</span>
+					{{- end }}
+					<h2>{{ .title }}</h2>
+					{{- with .summary }}
+						<p class="muted">{{ . }}</p>
+					{{- end }}
+					{{- range .links }}
+						<p class="up-link"><a href="{{ partial "nav-href.html" . }}">{{ partial "name.html" .name }} →</a></p>
+					{{- end }}
+					{{- with .body }}
+						{{- if le (len (plainify .)) 160 }}
+							<div class="up-body up-body--short">{{ . | safeHTML }}</div>
+						{{- else }}
+							<details>
+								<summary><span class="up-pm" aria-hidden="true"></span>{{ partial "t.html" "upgrade-history.details" }}</summary>
+								<div class="up-body">{{ . | safeHTML }}</div>
+							</details>
+						{{- end }}
+					{{- end }}
+				</div>
+				{{- with .kind }}
+					<span class="up-tag up-tag--{{ $level }}">{{ partial "t.html" (printf "upgrade-history.kinds.%s" .) }}</span>
+				{{- end }}
+			</article>
+			{{- if or .split .chips }}{{ $era = add $era 1 }}{{ end }}
+		{{- end }}
+	{{- end }}
+</section>
+{{ end }}

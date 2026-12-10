@@ -1,0 +1,20 @@
+{{- with resources.Get "css/ecosystem-criteria.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{- end }}
+<section id="listing-criteria" class="section ecosystem-selection" aria-labelledby="ecosystem-criteria-title">
+	<p>{{ partial "t.html" "ecosystem.selection-purpose" }}</p>
+	<details class="ecosystem-selection__criteria">
+		<summary id="ecosystem-criteria-title">{{ partial "t.html" "ecosystem.criteria-title" }}</summary>
+		<div class="ecosystem-selection__body">
+			<ul>
+				<li><strong>{{ partial "t.html" "ecosystem.criteria-team-title" }}</strong> {{ partial "t.html" "ecosystem.criteria-team" }}</li>
+				<li><strong>{{ partial "t.html" "ecosystem.criteria-live-title" }}</strong> {{ partial "t.html" "ecosystem.criteria-live" }}</li>
+				<li><strong>{{ partial "t.html" "ecosystem.criteria-recent-title" }}</strong> {{ partial "t.html" "ecosystem.criteria-recent" }}</li>
+				<li><strong>{{ partial "t.html" "ecosystem.criteria-quality-title" }}</strong> {{ partial "t.html" "ecosystem.criteria-quality" }}</li>
+			</ul>
+			<p>{{ partial "t.html" "ecosystem.criteria-exclusions" }}</p>
+			<p class="muted">{{ partial "t.html" "ecosystem.criteria-date-note" }}</p>
+			<p class="muted">{{ partial "t.html" "ecosystem.criteria-editorial" }}</p>
+		</div>
+	</details>
+</section>

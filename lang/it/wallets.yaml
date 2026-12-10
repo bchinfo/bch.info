@@ -1,6 +1,11 @@
 ---
 title: Portafogli
 sub: Invia, ricevi e conserva Bitcoin Cash con un portafoglio
+device: Dispositivo
+cashtokens: Supporta CashTokens
+known: Molto conosciuti
+none: Nessun portafoglio corrisponde a questi filtri.
+clear: Azzera i filtri
 mobile:
   title: Portafogli mobile
   sub: Semplici e sicuri per la maggior parte della gente
@@ -13,6 +18,8 @@ hardware:
 paper:
   title: Portafogli cartacei
   sub: Perfetti per i regali
-browser:
-  title: Browser wallets
-  sub: Get started quickly
+web:
+  title: Portafogli web
+  sub: Per iniziare rapidamente
+search: Cerca portafogli per nome
+filter-help: Seleziona le piattaforme che usi. Lascia tutte le piattaforme deselezionate per mostrarle tutte.

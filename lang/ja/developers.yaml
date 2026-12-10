@@ -1,8 +1,81 @@
 ---
-sub: ソフトウェア ライブラリと SDK
+sub: アプリケーションの開発とBitcoin Cashの学習を始めましょう。
+thanks-prefix: 謝辞：
+thanks-suffix: および、上記リンク先のツールに貢献された皆さんに感謝します。
+resource-notice: ツールやライブラリを使う前に、最新のドキュメント、メンテナンス状況、互換性を確認してください。リソースは古くなっていたり、非推奨になっていたりする場合があります。安全な開発手法に従い、依存関係を確認し、実際の資金を使う前に十分にテストしてください。
+start-title: はじめに
+start-text: まずはシンプルな支払いから始めましょう。BCHのトランザクションは、既存の未使用トランザクションアウトプット（UTXO）を使い、受取人向けとおつり用に新しいUTXOを作ります。インプットとアウトプットの金額の差が、トランザクション手数料になります。
+start-practice: 小さなサンプルを作ってみましょう。受取アドレスを作り、テスト用のUTXOを見つけ、支払いを組み立てて署名し、Chipnetにブロードキャストして結果を確認します。テスト用の鍵は、実際の資金を保管するウォレットとは分けておいてください。
+start-tools: テストネットワークとツール
+start-cashscript: CashScriptで開発を始める
+evm-title: Ethereumやその他のEVMチェーンから来た方へ
+evm-concern: 開発上の観点
+evm-bch: BCH / UTXOモデル
+evm-ethereum: Ethereum / EVMモデル
+evm-spending: 資金を使う
+evm-spending-bch: 既存のアウトプットを選び、おつりを含む新しいアウトプットを作ります。
+evm-spending-ethereum: 残高とナンスを持つアカウントからトランザクションを送信します。
+evm-execution: コントラクトの実行
+evm-execution-bch: スクリプトが、提案されたトランザクションでそのアウトプットを使えるかどうかを検証します。
+evm-execution-ethereum: コントラクトの実行によって、永続ストレージを更新したり、他のコントラクトを呼び出したりできます。
+evm-state: アプリケーションの状態
+evm-state-bch: 状態を新しいアウトプットに引き継ぎます。コベナントで、そのアウトプットに制約をかけられます。
+evm-state-ethereum: コントラクトのストレージに保持されたアプリケーションの状態を更新します。
+evm-takeaway: BCHでは、まずトランザクションとそのインプット・アウトプットを設計します。言語の構文に見覚えがあっても、EVMコントラクトをそのまま移植できるわけではありません。状態、認可、トランザクション構築に関する前提を見直してください。
+evm-references: 比較のための参考資料
+evm-accounts: Ethereumのアカウント
+evm-transactions: トランザクション
+evm-vm: EVM
+libraries-title: ライブラリとドキュメント
+libraries-text: ツールは用途に合わせて選びましょう。ウォレットSDK、トランザクションのプリミティブ、デバッグ環境、ブロックチェーンサービスは、それぞれアプリケーションの異なる部分を担います。
+libraries-wallets: ユーザーのウォレットが対応している連携方式を選びましょう。WalletConnect for BCHはアドレスと署名を要求し、CashConnectはテンプレートアクションを使い、WizardConnectはHDウォレットのセッションに対応し、XO Stackは参加者間でトランザクションを調整します。承認を求める前に、ネットワーク、要求する権限、トランザクションのインプットとアウトプット、署名の責任を誰が負うかを確認してください。
+libraries-more: その他のライブラリ、SDK、サービスはエコシステムへ
+contracts-text: BCHのdApp開発は、CashScriptから始めましょう。アウトプットを使うための条件を定義し、その条件を満たすトランザクションを構築します。スクリプトが強制する支出ルールと、アプリケーションのインターフェースは分けて考えてください。コベナントはトランザクションのアウトプットに制約をかけて状態を引き継げますが、アプリケーションに必要な認可ルールは別途必要です。
+contracts-more: その他のコントラクトツール
+contracts-limitations: SolidCashのソースと制限事項
+nodes-title: ノードソフトウェア
+nodes-text: フルノード実装は、BCHのコンセンサスルールを検証します。ホスト型のノードAPIやインデクサーは手軽にデータへアクセスできますが、信頼と可用性について、それぞれ固有の前提があります。最新のリリースとアップグレード要件は、各プロジェクトの公式の情報源で確認してください。
+protocol-title: プロトコルとCHIPs
+protocol-text: 仕様とCash Improvement Proposalsを使って、プロトコルのルールと提案中のアップグレードを学びましょう。提案と有効化済みのルールを区別し、有効化日と互換性については最新のノードのドキュメントで確認してください。
 aio: オールインワン
 data: データとユーティリティ
-bc: Network
+bc: ネットワーク
 smart-contracts: スマートコントラクト
 tokens: トークン
-rest: REST APIs
+rest: REST API
+start-lab: トランザクションを練習する
+start-glossary: 開発者向け用語集
+start-essentials: 基本を学ぶ
+libraries-group-libraries: ライブラリ
+libraries-group-middleware: ミドルウェアとチェーンデータ
+libraries-group-reference: デバッグとリファレンス
+libraries-group-wallets: ウォレット接続
+libraries-infrastructure: 自前のインフラを運用する場合は、RPCへのアクセスを非公開にし、公開する接続はTLSで保護し、ノードとインデックスの同期を監視し、ネットワークアップグレードに照らしてリリースを確認してください。
+libraries-infrastructure-link: インフラガイド
+libraries-wallets-link: ウォレット接続ガイド
+contracts-testing: 支出が成功するケースと拒否されるケースの両方をテストしてください。署名、タイムロック、トークンの扱い、状態遷移も対象です。スクリプトサイズとVMのリソース制限は、対象ネットワークのルールに照らして確認してください。
+contracts-script: スクリプトとコベナント
+contracts-examples: コントラクトの例とSDKのワークフロー
+contracts-vm-limits: VM制限
+reference-opcodes: CashVMオペコードリファレンス
+reference-opcodes-desc: オペコードの動作、スタックへの影響、VM制限。
+reference-tokens: CashTokensドキュメント
+reference-tokens-desc: トークンのプリミティブ、メタデータ、仕様。
+essential-1-title: 鍵とアドレス
+essential-1-text: 秘密鍵、ウォレットのバックアップ、導出パスを理解しましょう。CashAddrのプレフィックスと、クライアントが実際に接続しているネットワークを確認してください。
+essential-1-link: ウォレットとアドレス
+essential-2-title: ウォレットの同期
+essential-2-text: 受取アドレスとおつりアドレスを検出し、UTXOを追跡し、再接続やチェーンのリオーグの後に更新内容を整合させます。
+essential-2-link: ウォレットの同期
+essential-3-title: トランザクションと署名
+essential-3-text: インプット、アウトプット、おつり、手数料を明示的に組み立てます。署名がコミットするデータを確認し、資金元のアウトプットに照らしてスクリプトを検証します。
+essential-3-link: トランザクションとCashVM
+essential-4-title: CashTokensとメタデータ
+essential-4-text: アウトプットとおつりを組み立てる際は、トークンの数量とNFTを保持してください。トークンのメタデータは、オンチェーンのカテゴリや数量とは別に検証します。
+essential-4-link: CashTokensとBCMR
+essential-5-title: 支払いのライフサイクル
+essential-5-text: ブロードキャスト、メモリプールへの受け入れ、承認は、それぞれ別の状態です。競合する支出やリオーグに対処してください。未承認の支払いは確定していません。
+essential-5-link: ネットワークと承認
+essential-6-title: プライバシー
+essential-6-text: 公開されたトランザクションから、アドレスやUTXOが結び付けられることがあります。ウォレットのサーバーが何を観測できるかを考え、不要なアドレスの再利用を避け、再利用可能なペイメントコードとCashFusionの限界を理解してください。
+essential-6-link: プライバシー

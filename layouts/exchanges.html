@@ -1,0 +1,50 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+{{- $types := slice "centralized" "swap" "p2p" }}
+{{- /* An exchange marked "needs-review" in data/exchanges.yaml stays off the page. */}}
+{{- $exchanges := where hugo.Data.exchanges "review" "ne" "needs-review" }}
+<section class="section">
+	<div class="padded prose">
+		<p>{{ partial "t.html" "exchanges.guide" }}</p>
+		<p>{{ partial "t.html" "exchanges.full-list-start" }} <a href="https://coinmarketcap.com/currencies/bitcoin-cash/#Markets" target="_blank" rel="noopener noreferrer">{{ partial "t.html" "exchanges.full-list-link" }}{{ partial "ext-icon.html" . }}</a> {{ partial "t.html" "exchanges.full-list-end" }}</p>
+	</div>
+</section>
+<div class="hatch" aria-hidden="true"></div>
+{{- /* The same finder as the wallets page (layouts/_partials/wallet-finder.html),
+       filtered by type; assets/js/finder.js makes the filters work. */}}
+<section class="section wallets">
+	<form class="wallets__filters needs-js" id="exchange-filters" data-field="type">
+		{{ partial "filter-search.html" (dict "key" "exchanges.search" "list" "exchange-list") }}
+		<fieldset>
+			<legend class="label">{{ partial "t.html" "exchanges.type" }}</legend>
+			{{- range $types }}
+				<label class="opt">
+					<input type="checkbox" name="type" value="{{ . }}">
+					<span class="opt__text"><b>{{ partial "t.html" (printf "exchanges.%s.title" .) }}</b><small>{{ partial "t.html" (printf "exchanges.%s.sub" .) }}</small></span>
+				</label>
+			{{- end }}
+		</fieldset>
+		<button class="btn btn--outline btn--small" type="reset">{{ partial "t.html" "wallets.clear" }}</button>
+	</form>
+	<div class="wallets__list" id="exchange-list">
+		<p class="wallets__count label" role="status" aria-live="polite" aria-atomic="true">{{ partial "t.html" "exchanges.title" }} <b>{{ len $exchanges }}</b> / {{ len $exchanges }}</p>
+		{{- range $i, $exchange := $exchanges }}
+			<a class="wallet-row" href="{{ .url }}" target="_blank" rel="noopener" data-name="{{ .name }}" data-kinds="{{ .type }}">
+				{{ partial "finder-logo.html" (dict "src" .logo "name" .name "lazy" (ge $i 8)) }}
+				<span class="wallet-row__text">
+					<span class="wallet-row__name">{{ .name }}</span>
+					{{- with .desc }}
+						<span class="wallet-row__desc">{{ partial "name.html" . }}</span>
+					{{- end }}
+				</span>
+				<span class="wallet-row__go" aria-hidden="true">→</span>
+			</a>
+		{{- end }}
+		<div class="wallets__empty" hidden>
+			<p>{{ partial "t.html" "exchanges.none" }}</p>
+			<button class="btn btn--outline btn--small" type="reset" form="exchange-filters">{{ partial "t.html" "wallets.clear" }}</button>
+		</div>
+	</div>
+</section>
+{{ end }}
+{{ define "scripts" }}{{ partial "script.html" "js/finder.js" }}{{ end }}

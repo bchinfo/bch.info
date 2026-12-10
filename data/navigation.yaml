@@ -1,0 +1,100 @@
+# The site navigation, shown as menus in the header and as columns in the footer.
+# The names are written in English; their translations are in lang/<language>/names.yaml.
+# "static: true" marks a file that is not under a language prefix.
+# The homepage (data/home_start.yaml) finds the "use", "ecosystem",
+# "developers" and "community" groups by their "id".
+- heading: Get & Use
+  id: use
+  items:
+  - name: Choose a Wallet
+    url: /wallets/
+  - name: Send & Receive
+    url: /send-receive/
+  - name: Buy or Sell BCH
+    url: /exchanges/
+  - name: Use Bitcoin Cash
+    url: /use-bitcoin-cash/
+  - name: Tokens & DeFi
+    url: /tokens-defi/
+- heading: Learn
+  items:
+  - name: The Case for Bitcoin Cash
+    url: /about/
+  - name: About Bitcoin Cash
+    url: /about-bitcoin-cash/
+  - name: Bitcoin Cash Technology
+    url: /technology/
+  - name: Full Upgrade Timeline History
+    url: /upgrade-history/
+- heading: Ecosystem
+  id: ecosystem
+  items:
+  - name: Ecosystem
+    url: /ecosystem/
+  - name: Nodes
+    url: /ecosystem/#nodes
+  - name: Block Explorers
+    url: /ecosystem/#explorers
+  - name: Exchanges
+    url: /exchanges/
+  footerItems:
+  - name: Nodes
+    url: /ecosystem/#nodes
+  - name: Block Explorers
+    url: /ecosystem/#explorers
+  - name: Exchanges
+    url: /exchanges/
+  - name: Ecosystem
+    url: /ecosystem/
+  - name: Payments & Commerce
+    url: /ecosystem/#payments
+  - name: DeFi & CashTokens
+    url: /ecosystem/#defi
+  - name: Tools & Infrastructure
+    url: /ecosystem/#tools
+  - name: Games & Social
+    url: /ecosystem/#games
+- heading: Developers
+  id: developers
+  items:
+  - name: Getting Started
+    url: /developers/#getting-started
+  - name: Libraries & Documentation
+    url: /developers/#libraries
+  - name: Smart Contracts
+    url: /developers/#smart-contracts
+  - name: Node Software
+    url: /developers/#node-software
+  - name: Protocol & CHIPs
+    url: /developers/#protocol
+- heading: Community
+  id: community
+  items:
+  - name: Organizations & Initiatives
+    url: /community/#organizations
+  - name: Social Channels & Meetups
+    url: /community/#social
+  - name: Podcasts & Media
+    url: /community/#media
+  - name: Funding & Hackathons
+    url: /community/#funding
+- heading: Tools & Resources
+  footerOnly: true
+  items:
+  - name: All Tools
+    url: /tools/
+  - name: Address Converter
+    url: /tools/cashaddr/
+  - name: Media Kit
+    url: /media/
+  - name: Whitepaper
+    url: /bitcoin.pdf
+    static: true
+  - name: Cashaddr specs
+    url: /specifications/
+  - name: News
+    url: /news/
+  - name: Website GitHub
+    url: https://github.com/bchinfo/bch.info
+  - name: FAQ
+    url: /faq/

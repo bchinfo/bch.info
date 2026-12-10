@@ -1,6 +1,11 @@
 ---
 title: ウォレット
 sub: ウォレットでBitcoin Cashを振込、預入、貯金する
+device: デバイス
+cashtokens: CashTokens対応
+known: よく知られている
+none: この条件に一致するウォレットはありません。
+clear: フィルターをクリア
 mobile:
   title: モバイルウォレット
   sub: 誰にでも簡単に安心して使えます
@@ -13,6 +18,8 @@ hardware:
 paper:
   title: ペーパーウォレット
   sub: ギフトなどに最適
-browser:
-  title: Browser wallets
-  sub: Get started quickly
+web:
+  title: ウェブウォレット
+  sub: すぐに始められます
+search: ウォレットを名前で検索
+filter-help: お使いのプラットフォームを選んでください。すべてのチェックを外すと、全プラットフォームが表示されます。

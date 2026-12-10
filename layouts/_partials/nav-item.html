@@ -1,0 +1,11 @@
+{{- /* One navigation link. "item" is an entry of data/navigation.yaml, "here" the
+       current page's address. */ -}}
+{{- with .item }}
+	{{- $href := partial "nav-href.html" . }}
+	{{- if or (hasPrefix .url "http") .static }}
+		{{- /* Files and other sites open in a new tab, marked with an arrow. */}}
+		<a class="nav-ext" href="{{ $href }}" target="_blank" rel="noopener">{{ partial "name.html" .name }}{{ partial "ext-icon.html" . }}</a>
+	{{- else }}
+		<a href="{{ $href }}"{{ if eq $href $.here }} aria-current="page"{{ end }}>{{ partial "name.html" .name }}</a>
+	{{- end }}
+{{- end }}

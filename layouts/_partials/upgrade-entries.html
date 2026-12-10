@@ -1,0 +1,20 @@
+{{- /* Returns the entries of the upgrade history (data/upgrade_history.yaml),
+       each with its "anchor" (its address on the page, made from the English
+       title), and with its title, summary and body in the current language
+       when lang/<language>/upgrade-history.yaml has them under "entries". */ -}}
+{{- $own := dict -}}
+{{- with index hugo.Data.lang site.Language.Lang -}}
+	{{- with index . "upgrade-history" }}{{ with .entries }}{{ $own = . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- $entries := slice -}}
+{{- range hugo.Data.upgrade_history -}}
+	{{- $anchor := .title | anchorize -}}
+	{{- $entry := merge . (dict "anchor" $anchor) -}}
+	{{- with index $own $anchor -}}
+		{{- with .title }}{{ $entry = merge $entry (dict "title" .) }}{{ end -}}
+		{{- with .summary }}{{ $entry = merge $entry (dict "summary" .) }}{{ end -}}
+		{{- with .body }}{{ $entry = merge $entry (dict "body" .) }}{{ end -}}
+	{{- end -}}
+	{{- $entries = $entries | append $entry -}}
+{{- end -}}
+{{- return $entries -}}

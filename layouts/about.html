@@ -1,0 +1,33 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<section class="section about">
+	{{- range $i, $part := partial "about-sections.html" . }}
+		{{- /* Each section opens and closes on its heading. assets/js/about.js opens
+       the one a link points at. */}}
+		<details class="about__part" id="{{ $part.id }}">
+			<summary>
+				<span class="label"><b>{{ printf "%02d" (add $i 1) }}</b></span>
+				<h2>{{ $part.title }}</h2>
+				<span class="up-pm" aria-hidden="true"></span>
+			</summary>
+			<div class="about__body">
+				{{- with $part.body }}
+					{{- /* Links to pages of this site get the language of the page; the
+					       whitepaper is one file for every language. */}}
+					{{- $body := replace . `href="/` (printf `href="%s` ("/" | relLangURL)) }}
+					{{- $body = replace $body (printf `href="%s"` ("bitcoin.pdf" | relLangURL)) (printf `href="%s"` ("bitcoin.pdf" | relURL)) }}
+					<div class="prose">{{ $body | safeHTML }}</div>
+				{{- end }}
+				{{- with $part.links }}
+					<p class="about__links">
+						{{- range . }}
+							<a href="{{ .url | relLangURL }}">{{ partial "name.html" .name }} →</a>
+						{{- end }}
+					</p>
+				{{- end }}
+			</div>
+		</details>
+	{{- end }}
+</section>
+{{ end }}
+{{ define "scripts" }}{{ partial "script.html" "js/about.js" }}{{ end }}

@@ -1,0 +1,71 @@
+# Canonical explorer inventory. Unverified entries are retained for review but not promoted.
+---
+- name: 3XPL
+  url: https://3xpl.com/bitcoin-cash
+  desc: A BCH block explorer for looking up blocks, transactions and addresses.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://3xpl.com/bitcoin-cash
+  kind: Block explorer
+- name: Selene Explorer
+  url: https://explorer.selene.cash/?network=mainnet
+  desc: A BCH block explorer for looking up blocks, transactions and addresses.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://explorer.bch.ninja/
+  - https://explorer.selene.cash/?network=mainnet
+  kind: Block explorer
+- name: BCHExplorer.info
+  url: https://bchexplorer.info/
+  desc: A BCH block explorer for looking up blocks, transactions and addresses.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://bchexplorer.info/
+  kind: Block explorer
+- name: Blockchair
+  url: https://blockchair.com/bitcoin-cash
+  desc: A BCH block explorer for looking up blocks, transactions and addresses.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://docs.gemwallet.com/blockchains/bitcoincash/
+  - https://blockchair.com/bitcoin-cash
+  kind: Block explorer
+- name: Blockchain.com
+  url: https://www.blockchain.com/explorer/assets/bch
+  desc: A BCH block explorer for looking up blocks, transactions and addresses.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://www.blockchain.com/explorer/assets/bch
+  kind: Block explorer
+- name: BCH Explorer
+  url: https://bchexplorer.cash/
+  desc: A BCH block explorer for looking up blocks, transactions and addresses.
+  checked: '2026-12-02'
+  review: needs-review
+  sources:
+  - https://bchexplorer.cash/
+  kind: Block explorer
+  review_note: Proof-of-work browser challenge prevented inspection of the explorer
+    itself.
+- name: Salem Kode's Bitcoin Cash Explorer
+  url: https://explorer.salemkode.com/
+  desc: A BCH block explorer for looking up blocks, transactions and addresses.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://cashtokens.org/
+  - https://explorer.salemkode.com/
+  kind: Block explorer
+- name: Tokenview
+  url: https://bch.tokenview.io/
+  desc: A BCH block explorer for looking up blocks, transactions and addresses.
+  checked: '2026-12-02'
+  review: source-checked
+  sources:
+  - https://bch.tokenview.io/
+  kind: Block explorer

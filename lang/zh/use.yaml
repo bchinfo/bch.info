@@ -1,0 +1,43 @@
+title: 获取与使用
+sub: 选择一个钱包，获取一些 BCH，然后把它用起来。
+wallets:
+  title: 选择钱包
+send-receive:
+  title: 发送与接收
+  text: 找到你的 BCH 收款地址，把它发给付款方，然后在钱包里查看这笔付款。
+exchanges:
+  title: 买卖 BCH
+use-bitcoin-cash:
+  title: 消费
+  text: 找到可以用 BCH 购买日常商品和服务的地方。
+activities:
+  spend:
+    title: 购买商品和服务
+    text: 想找个地方花掉你的第一笔 BCH？可以找一家附近的商店，或者在网上浏览商品、礼品卡和旅行服务。请确认卖家对你要买的东西支持 BCH 付款。结账时，用钱包扫描账单，确认金额后再发送。
+  debit-cards:
+    title: 在商店和网上刷卡支付
+    text: 有了加密货币借记卡，你可以在接受普通银行卡付款的商店花费 BCH。服务提供方会兑换你的加密货币，商店收到的是一笔银行卡付款。先比较各种卡，再查看发卡方的费用、在你所在国家是否可用，以及是否可以选择用 BCH 消费。Coinbase Card 就是一个例子。
+  merchant-maps:
+    title: 找一家你附近的商店
+    text: 出门前先看看本地地图。在 Cryptwerk 地图上，查看每家商店的支付方式里有没有 Bitcoin Cash。到店时，请向店家确认是否接受 BCH。
+  spending-directories:
+    title: 寻找可以在网上消费的地方
+    text: 按类别浏览 Cryptwerk 收录的 BCH 商家，或者用 BitPay 的目录查找商店和礼品卡。查看你的订单可以使用哪些支付方式。
+spending-close: 以上只是一些例子。继续探索这些地图、目录和社群链接，找到更多可以花费 Bitcoin Cash 的地方。
+discover: 发现更多 BCH 项目
+token-guidance:
+  wallet: 接收代币之前，请确认你设备上安装的钱包版本支持 CashTokens。例如 Electron Cash、Selene Wallet、Cashonize、Paytaca 和 OPTN Wallet。其他钱包可能也支持。
+  address: 在钱包的“接收”界面，选择 CashTokens 收款地址或二维码。普通 BCH 地址与对应的支持代币的地址，在 Bitcoin Cash 上指向同一个目的地。支持代币的格式是在告诉发送方：收款方能够处理代币。遵循 CashTokens 标准的钱包会拒绝向普通 BCH 地址发送代币。
+  transfer: 如果确实有交易把代币发到了普通 BCH 地址，地址格式本身并不会销毁这些代币。请在支持 CashTokens 的区块浏览器中查看这笔交易的 ID。如果代币还在，要花费它们，就需要支持 CashTokens 的软件，以及对该地址的控制权。如果是向交易所充值，请带上交易 ID 联系交易所。只有交易所控制着该地址，也只有它能说明能否为你入账这些代币。
+tokens-defi:
+  title: 代币与 DeFi
+  text: Bitcoin Cash 的 DeFi 生态规模不大，但在不断成长。CashTokens 和较新的智能合约功能让开发者可以直接在 BCH 上构建交易所、市场和借贷应用。下面是四个可以入手的地方。
+  projects: 交易、收藏或借款
+  receive: 在钱包中接收 CashTokens
+  choose: 选择兼容的钱包
+  address: 分享你的代币收款地址
+  transfer: 已经把代币发到了普通 BCH 地址？
+  cauldron: 探索 Bitcoin Cash 上的代币交易对和流动性池。
+  cashmint: 浏览 NFT，发现在 BCH 上发行的系列。
+  guanaco-dex: 比较代币交易对，了解另一家 BCH 交易所。
+  paryonusd: 了解人们如何以 BCH 作为抵押品，借入以美元计价的代币。

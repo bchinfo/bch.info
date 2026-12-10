@@ -1,0 +1,8 @@
+title: Annunci della rete
+all: Tutti gli annunci
+none: Ancora nessun annuncio.
+newer: Più recenti
+older: Meno recenti
+pages: Pagine
+# The two %d are the page's number and the number of pages.
+page-of: Pagina %d di %d
