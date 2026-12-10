@@ -29,7 +29,7 @@ heritage:
     caption: genesis block ที่มีร่วมกับ Bitcoin
   operation:
     value: "2017"
-    caption: เครือข่าย BCH เริ่มทำงาน
+    caption: BCH และ BTC แยกจากกัน
   exchanges:
     value: 100+
     caption: กระดานแลกเปลี่ยนที่ซื้อขาย BCH

@@ -29,7 +29,7 @@ heritage:
     caption: Gemeinsamer Bitcoin-Genesis-Block
   operation:
     value: "2017"
-    caption: Start des BCH-Netzwerks
+    caption: Aufspaltung in BCH und BTC
   exchanges:
     value: 100+
     caption: Tauschbörsen handeln BCH

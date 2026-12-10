@@ -29,7 +29,7 @@ heritage:
     caption: Bloque génesis compartido con Bitcoin
   operation:
     value: "2017"
-    caption: Nace la red BCH
+    caption: División entre BCH y BTC
   exchanges:
     value: "+100"
     caption: sitios de cambio operan con BCH

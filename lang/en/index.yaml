@@ -35,7 +35,7 @@ heritage:
     caption: Shared Bitcoin genesis block
   operation:
     value: "2017"
-    caption: BCH network launches
+    caption: BCH and BTC split
   exchanges:
     value: "100+"
     caption: exchanges trade BCH

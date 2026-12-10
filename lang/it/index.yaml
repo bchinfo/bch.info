@@ -29,7 +29,7 @@ heritage:
     caption: Blocco genesi condiviso con Bitcoin
   operation:
     value: "2017"
-    caption: Avvio della rete BCH
+    caption: Separazione tra BCH e BTC
   exchanges:
     value: 100+
     caption: exchange trattano BCH

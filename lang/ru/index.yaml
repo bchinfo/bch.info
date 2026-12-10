@@ -29,7 +29,7 @@ heritage:
     caption: Общий с Bitcoin генезис-блок
   operation:
     value: "2017"
-    caption: Запуск сети BCH
+    caption: Разделение BCH и BTC
   exchanges:
     value: 100+
     caption: бирж торгуют BCH

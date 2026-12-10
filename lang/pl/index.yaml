@@ -29,7 +29,7 @@ heritage:
     caption: Wspólny blok genezy Bitcoina
   operation:
     value: "2017"
-    caption: Start sieci BCH
+    caption: Podział na BCH i BTC
   exchanges:
     value: 100+
     caption: giełd z handlem BCH
