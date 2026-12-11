@@ -2,7 +2,7 @@
 {{ partial "page-head.html" . }}
 <section class="section">
 	<div class="padded prose">
-		{{ .Content }}
+		{{ if eq .File.Ext "html" }}{{ partial "external-icons-in-html.html" .Content }}{{ else }}{{ .Content }}{{ end }}
 	</div>
 </section>
 {{ end }}

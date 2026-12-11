@@ -1,0 +1,3 @@
+{{- /* Add the shared icon to new-tab links in authored HTML. */ -}}
+{{- $icon := partial "ext-icon.html" . -}}
+{{- replaceRE `(?is)(<a\s+[^>]*\btarget="_blank"[^>]*>.*?)</a>` (printf `${1}%s</a>` (replace $icon "$" "$$")) . | safeHTML -}}

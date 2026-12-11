@@ -3,5 +3,5 @@
        site opens in a new tab. */ -}}
 {{- $url := .Destination -}}
 {{- if hasPrefix $url "/" }}{{ $url = $url | relLangURL }}{{ end -}}
-<a href="{{ $url }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if hasPrefix $url "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Text }}</a>
+<a href="{{ $url }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if hasPrefix $url "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Text }}{{ if hasPrefix $url "http" }}{{ partial "ext-icon.html" . }}{{ end }}</a>
 {{- /**/ -}}

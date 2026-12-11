@@ -7,10 +7,10 @@
   <div class="token-projects">
     {{ range .projects }}
     {{ $project := index (where $catalog "id" .) 0 }}
-    <a class="token-project" href="{{ $project.url }}">
+    <a class="token-project" href="{{ $project.url }}" target="_blank" rel="noopener">
       <img src="{{ index hugo.Data.ecosystem_logos $project.logo_key | relURL }}" width="48" height="48" alt="">
       <span><strong>{{ $project.name }}</strong><small>{{ partial "t.html" (printf "use.tokens-defi.%s" .) }}</small></span>
-      <span aria-hidden="true">↗</span>
+      {{ partial "ext-icon.html" . }}
     </a>
     {{ end }}
   </div>
