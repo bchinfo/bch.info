@@ -22,7 +22,7 @@ Niemand, es gibt keine, im Ernst, es gibt keine.
 
 Genauer gesagt sind wir Vernunft-Blocker. Wir heben das Blockgrößenlimit nach Bedarf an und lassen Knotenbetreibern reichlich Puffer, um in einem bequemen Zeitrahmen zu skalieren. Diese Philosophie wurde kürzlich im Konsens [festgeschrieben](https://gitlab.com/0353F40E/ebaa). „Dezentralisierung“ ist nicht nur dann am größten, wenn mehr Menschen Knoten betreiben, sondern auch, wenn mehr Menschen ohne Verwahrer Transaktionen tätigen können, weil der Platz dafür da ist.
 
-### Ich habe gehört, ihr behindert die Freiheit, weil ihr nicht jede Größe und keine Transaktionen mit null oder sehr niedrigen Gebühren zulasst.
+### Ich habe gehört, ihr behindert die Freiheit, weil ihr keine Transaktionen mit null oder sehr niedrigen Gebühren zulasst.
 
 Transaktionen mit sehr niedrigen Gebühren, bis hinunter zu 1 Satoshi pro Transaktion, sind erlaubt ... wenn du Miner bist. Die meisten Knoten haben jedoch eine Standard-Relay-Policy, nach der sie Transaktionen mit Gebühren unter einer vernünftigen Grenze nicht weiterleiten, um ihre eigenen Rechenressourcen zu schützen. Die liegt derzeit bei 1 sat / Byte, zwei Größenordnungen weniger als selbst die billigste Süßigkeit, die man zu Preisen von 2026 irgendwo auf der Welt kaufen kann.
 
