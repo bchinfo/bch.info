@@ -29,7 +29,7 @@ heritage:
     caption: 与 Bitcoin 共有的创世区块
   operation:
     value: "2017"
-    caption: BCH 网络启动
+    caption: BCH 与 BTC 分裂
   exchanges:
     value: 100+
     caption: 交易所支持 BCH 交易

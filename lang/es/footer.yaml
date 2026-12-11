@@ -4,4 +4,4 @@ developers: Desarrolladores
 community: Comunidad
 tools-tools: Herramientas
 specs: Especificaciones
-third-party-note: bch.info no opera ninguno de estos servicios. Revisamos cada uno antes de incluirlo, pero no podemos garantizar su seguridad.
+third-party-note: "%s no opera ninguno de estos servicios. Revisamos cada uno antes de incluirlo, pero no podemos garantizar su seguridad."

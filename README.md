@@ -1,6 +1,6 @@
 <div align="center">
   <img src="static/img/bitcoin-cash-logo-flag.svg" height="70">
-  <h4><a href="https://bch.info" target="_blank">bch.info</a></h4>
+  <h4><a href="https://bch.info" target="_blank">bch.info</a> · <a href="https://bitcoincash.org" target="_blank">bitcoincash.org</a></h4>
   <p>Bitcoin Cash informational website</p>
 </div>
 
@@ -26,19 +26,6 @@ hugo server
 
 The site is served at http://localhost:1313 and reloads when a file changes. Hit `ctrl + C` to stop the server.
 
-For the pinned, project-local macOS setup (no system installation):
-
-```shell
-sh scripts/setup-hugo.sh
-sh scripts/preview.sh
-```
-
-Open http://localhost:1313/en/ directly. This is the Hugo rebuild; it does not use npm or Gulp. The scripts enforce the version in `netlify.toml`. To run the Netlify build locally: `sh scripts/hugo.sh --gc --minify`.
-
-After building, run `python3 scripts/check-site.py public` to check internal links, assets, anchors, search destinations and core journey sections.
-
-Run `sh scripts/check-local.sh` for an isolated all-language build, internal link checks, JavaScript syntax and diff whitespace checks. Each invocation uses a separate temporary build/cache.
-
 To build the site into `public/`, run `hugo`.
 
 <hr>
@@ -56,3 +43,9 @@ We are happy to receive contributions: open a pull request.
 ### 🚀 Deployment
 
 The `master` branch is automatically deployed by Netlify. The build settings and redirects are in `netlify.toml`.
+
+The site's domain comes from `baseURL` in `hugo.toml`. To build the site for another domain, pass its address (or set the `HUGO_BASEURL` environment variable):
+
+```shell
+hugo --baseURL https://bitcoincash.org/
+```

@@ -22,7 +22,7 @@ Nobody, there is none, seriously there is none.
 
 More accurately, we are reasonable-blockers. We push blocksize limit based on demand and allow ample cushion for node operators to scale at a comfortable timeline. That philosophy was recently [codified](https://gitlab.com/0353F40E/ebaa) into consensus. "Decentralization" is maximized not just when more people run nodes, but also when more people can transact non-custodially given the room to do so.
 
-### I heard you guys are obstructing freedom by not allowing sizes or zero/very-low fee transactions.
+### I heard you guys are obstructing freedom by not allowing zero/very-low fee transactions.
 
 Very low fee transactions all the way down to 1 satoshi per transaction are allowed... if you are a miner. Most nodes, however, have a default relay policy where they refuse to relay fees lower than a sane limit, to protect their own computational resources. That right now is at 1sat / byte, two orders of magnitude less than even the cheapest candy you can buy anywhere on earth at 2026 prices.
 

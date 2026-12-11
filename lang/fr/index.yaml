@@ -1,5 +1,5 @@
 ---
-title: Meilleure monnaie<br>au monde
+title: Une meilleure monnaie<br>pour le monde
 desc: Bitcoin Cash est de l'argent électronique rapide, abordable et sans frontières. Il apporte une monnaie saine au monde grâce à l'évolutivité, à l'adoption mondiale et à une innovation sans limites fondée sur la conception de Bitcoin.
 get-started: Démarrer
 buy-sub: Convertissez votre monnaie locale en BCH
@@ -29,7 +29,7 @@ heritage:
     caption: Bloc de genèse partagé avec Bitcoin
   operation:
     value: "2017"
-    caption: Lancement du réseau BCH
+    caption: Scission entre BCH et BTC
   exchanges:
     value: 100+
     caption: échanges proposent le BCH

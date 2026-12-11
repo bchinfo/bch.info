@@ -29,7 +29,7 @@ heritage:
     caption: Bitcoinと共通のジェネシスブロック
   operation:
     value: "2017"
-    caption: BCHネットワーク始動
+    caption: BCHとBTCが分裂
   exchanges:
     value: 100+
     caption: BCHを扱う取引所

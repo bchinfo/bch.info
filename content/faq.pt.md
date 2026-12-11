@@ -22,7 +22,7 @@ Ninguém, não existe, é sério, não existe mesmo.
 
 Mais precisamente, somos defensores dos blocos razoáveis. Elevamos o limite de tamanho de bloco com base na demanda e deixamos folga ampla para que os operadores de nodos escalem em um ritmo confortável. Essa filosofia foi recentemente [codificada](https://gitlab.com/0353F40E/ebaa) no consenso. A "descentralização" é maximizada não só quando mais pessoas rodam nodos, mas também quando mais pessoas podem transacionar de forma não custodial, tendo espaço para isso.
 
-### Ouvi dizer que vocês obstruem a liberdade ao não permitir qualquer tamanho nem transações com taxa zero/muito baixa.
+### Ouvi dizer que vocês obstruem a liberdade ao não permitir transações com taxa zero/muito baixa.
 
 Transações com taxa muito baixa, até mesmo de 1 satoshi por transação, são permitidas... se você for minerador. A maioria dos nodos, porém, tem uma política padrão de retransmissão em que se recusa a retransmitir taxas abaixo de um limite sensato, para proteger os próprios recursos computacionais. Hoje esse limite é de 1 sat / byte, duas ordens de grandeza abaixo até da bala mais barata que se pode comprar em qualquer lugar do planeta a preços de 2026.
 
