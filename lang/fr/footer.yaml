@@ -4,4 +4,4 @@ developers: Développeurs
 community: Liens communautaires
 tools-tools: Outils
 specs: Spécifications
-third-party-note: bch.info n'exploite aucun de ces services. Nous examinons chacun d'eux avant de le référencer, mais ne pouvons pas garantir sa sécurité.
+third-party-note: "%s ne gère aucun de ces services. Nous examinons chacun d'eux avant de le référencer, mais ne pouvons pas garantir sa sécurité."

@@ -56,3 +56,9 @@ We are happy to receive contributions: open a pull request.
 ### 🚀 Deployment
 
 The `master` branch is automatically deployed by Netlify. The build settings and redirects are in `netlify.toml`.
+
+The site's domain comes from `baseURL` in `hugo.toml`. To build the site for another domain, pass its address (or set the `HUGO_BASEURL` environment variable):
+
+```shell
+hugo --baseURL https://bitcoincash.org/
+```

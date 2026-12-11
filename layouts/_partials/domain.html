@@ -1,0 +1,11 @@
+{{- /* Returns the site's domain name, for the texts that name the site: the
+       host of the address the site is built for (baseURL in hugo.toml, the
+       HUGO_BASEURL environment variable or the --baseURL flag). A local
+       address and the address of a deploy preview (built with --environment
+       preview) are temporary, so they keep the configured one. */ -}}
+{{- $host := (urls.Parse site.BaseURL).Hostname -}}
+{{- if or (eq hugo.Environment "preview") (findRE `^(localhost|[\d.]+|.*:.*)$` $host) -}}
+	{{- $config := resources.FromString "hugo.toml" (os.ReadFile "hugo.toml") | transform.Unmarshal -}}
+	{{- $host = (urls.Parse (os.Getenv "HUGO_BASEURL" | default $config.baseURL)).Hostname -}}
+{{- end -}}
+{{- return $host -}}
