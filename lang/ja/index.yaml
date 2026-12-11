@@ -54,8 +54,7 @@ features:
     title: 特定の所有者がいないネットワーク
     text: 誰でもノードを実行でき、トランザクションがネットワークのルールに従っているかを自分で検証できます。
 timeline:
-  title: ネットワークアップグレード
-  headline: 年に一度、オープンにアップグレード。
+  title: 年に一度のネットワークアップグレード
   genesis: 最初のブロック
   fork: ビッグブロックのフォーク
   tokens: CashTokens
@@ -66,6 +65,6 @@ timeline:
   payment: より速い支払い
   cta: アップグレードの全年表
 ecosystem:
-  title: エコシステムを見る
+  title: Bitcoin Cashをもっと知る
   exchanges: 取引所
   wallets: ウォレット

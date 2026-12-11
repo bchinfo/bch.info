@@ -12,7 +12,7 @@ use-bitcoin-cash:
   text: Znajdź miejsca, w których wydasz BCH na codzienne towary i usługi.
 activities:
   spend:
-    title: Wydawaj na towary i usługi
+    title: Zakupy, karty podarunkowe i podróże
     text: Szukasz miejsca, w którym wydasz swoje pierwsze BCH? Znajdź sklep w pobliżu albo przejrzyj online towary, karty podarunkowe i usługi turystyczne. Sprawdź, czy sprzedawca oferuje płatność BCH za twój zakup. Przy kasie zeskanuj rachunek portfelem i przed wysłaniem potwierdź kwotę.
   debit-cards:
     title: Płać kartą w sklepach i online

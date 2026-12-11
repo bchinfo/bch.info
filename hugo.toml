@@ -43,7 +43,7 @@ disableKinds = ["taxonomy", "term"]
   author = "The Bitcoin Cash Community"
   image = "/img/share.png"
 
-# The specifications and upgrade pages are written as HTML files in content/.
+# The CashAddr specification and upgrade pages are written as HTML files in content/.
 [security]
   allowContent = ["! ^text/org$"]
 

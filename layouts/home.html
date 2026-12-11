@@ -97,13 +97,8 @@
 		</div>
 	</div>
 	{{- /* The cards and the small links are listed in data/home_start.yaml. */}}
-	{{- $nav := dict }}
-	{{- range $group := partial "nav-groups.html" . }}
-		{{- with $group.id }}{{ $nav = merge $nav (dict . $group) }}{{ end }}
-	{{- end }}
 	{{- $start := hugo.Data.home_start }}
 	<div class="start-use">
-		<span class="label">{{ partial "name.html" (index $nav "use").heading }}</span>
 		<div class="start-use__items">
 			{{- range $start.cards }}
 				<a class="start-card" href="{{ partial "nav-href.html" . }}">
@@ -122,8 +117,7 @@
 <section class="section home-timeline" aria-labelledby="home-timeline-title">
 	<div class="section__head">
 		<div class="section__title">
-			<span class="label">{{ partial "t.html" "index.timeline.title" }}</span>
-			<h2 id="home-timeline-title">{{ partial "t.html" "index.timeline.headline" }}</h2>
+			<h2 id="home-timeline-title">{{ partial "t.html" "index.timeline.title" }}</h2>
 		</div>
 		<a class="jump-link" href="{{ "upgrade-history/" | relLangURL }}">{{ partial "t.html" "index.timeline.cta" }} →</a>
 	</div>
@@ -164,6 +158,10 @@
 	<div class="section__head"><h2 id="home-ecosystem-title">{{ partial "t.html" "index.ecosystem.title" }}</h2></div>
 	{{- /* Three groups of links, each under a link to its own page. The lists
        are in data/home_start.yaml and data/navigation.yaml. */}}
+	{{- $nav := dict }}
+	{{- range $group := partial "nav-groups.html" . }}
+		{{- with $group.id }}{{ $nav = merge $nav (dict . $group) }}{{ end }}
+	{{- end }}
 	<div class="home-directory__groups">
 		{{- range slice
 			(dict "id" "ecosystem" "url" "ecosystem/" "items" $start.ecosystem)

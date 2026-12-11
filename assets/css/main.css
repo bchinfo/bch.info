@@ -1652,17 +1652,10 @@ a.box__row:hover {
   }
 }
 
-/* One block for "Get & Use": its name once, then the large links side by
-   side. */
+/* Get started cards. */
 
 .start-use {
-  display: flex;
-  flex-direction: column;
   border-top: 1px solid var(--line);
-}
-
-.start-use > .label {
-  padding: 30px var(--pad) 8px;
 }
 
 .start-use__items {
