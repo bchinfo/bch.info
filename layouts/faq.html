@@ -8,11 +8,10 @@
 	{{- with index $topics 0 | strings.TrimSpace }}
 		<div class="padded prose">{{ . | safeHTML }}</div>
 	{{- end }}
-	{{- range $i, $topic := after 1 $topics }}
+	{{- range $topic := after 1 $topics }}
 		{{- $topic = split $topic "</h2>" }}
 		<div class="faq__topic">
 			<div class="faq__side">
-				<span class="label"><b>{{ printf "%02d" (add $i 1) }}</b></span>
 				{{ printf "<h2%s</h2>" (index $topic 0) | safeHTML }}
 			</div>
 			<div class="faq__list">

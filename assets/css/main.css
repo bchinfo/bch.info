@@ -1514,10 +1514,6 @@ a.box__row:hover {
 }
 
 .faq__side {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 10px;
   padding: clamp(40px, 5vw, 64px) var(--pad);
   border-right: 1px solid var(--line);
 }
