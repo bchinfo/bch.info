@@ -129,7 +129,10 @@
       var where = document.createElement("span");
       where.className = "search__where";
       where.textContent = item.s || "";
-      if (item.e) where.appendChild(externalIcon.content.cloneNode(true));
+      if (item.e) {
+        if (item.s) where.append(" ");
+        where.append(externalIcon.content.cloneNode(true));
+      }
       link.appendChild(where);
     }
 
