@@ -420,7 +420,7 @@ svg {
   color: var(--fg);
 }
 
-.site-nav .nav-menu a[aria-current="page"] {
+.site-nav .nav-menu a[aria-current] {
   box-shadow: inset 3px 0 var(--green-text);
 }
 
@@ -672,9 +672,12 @@ li .ext-icon {
   text-decoration: none;
 }
 
-.menu-panel__links a:hover,
-.menu-panel__links a[aria-current] {
+.menu-panel__links a:hover {
   color: var(--fg);
+}
+
+.menu-panel__links a[aria-current] {
+  color: var(--green-text);
 }
 
 /* With the menus in the header, it spans the full width of the framed column
