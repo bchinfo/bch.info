@@ -1441,10 +1441,10 @@ a.box__row:hover {
 
 .about__part summary {
   display: grid;
-  grid-template-columns: 48px minmax(0, 1fr) auto;
-  column-gap: 24px;
-  align-items: baseline;
-  padding: clamp(24px, 3vw, 36px) var(--pad);
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 16px;
+  align-items: center;
+  padding: clamp(18px, 2.4vw, 28px) var(--pad);
   list-style: none;
   cursor: pointer;
 }
@@ -1458,13 +1458,12 @@ a.box__row:hover {
 }
 
 .about__part summary h2 {
-  font-size: clamp(24px, 2.8vw, 36px);
-  letter-spacing: -0.035em;
-  line-height: 1.15;
+  font-size: clamp(20px, 2.2vw, 28px);
+  letter-spacing: -0.02em;
+  line-height: 1.25;
 }
 
 .about__part summary .up-pm {
-  align-self: center;
   width: 18px;
   height: 18px;
   color: var(--muted);
@@ -1493,7 +1492,7 @@ a.box__row:hover {
   align-items: flex-start;
   gap: 18px;
   min-width: 0;
-  padding: clamp(12px, 1.5vw, 18px) var(--pad) clamp(32px, 4vw, 48px) calc(var(--pad) + 72px);
+  padding: clamp(12px, 1.5vw, 18px) var(--pad) clamp(24px, 3vw, 36px);
 }
 
 .about__links {
@@ -1580,21 +1579,6 @@ a.box__row:hover {
 
   .faq__answer > * {
     font-size: 16px;
-  }
-}
-
-@media (max-width: 640px) {
-  .about__part summary {
-    grid-template-columns: minmax(0, 1fr) auto;
-    row-gap: 6px;
-  }
-
-  .about__part summary .label {
-    grid-column: 1 / -1;
-  }
-
-  .about__body {
-    padding-left: var(--pad);
   }
 }
 
