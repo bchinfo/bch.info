@@ -22,7 +22,7 @@ Nadie; no hay ninguna; en serio, no hay ninguna.
 
 Más exactamente, somos partidarios de los bloques razonables. Aumentamos el límite de tamaño de bloque en función de la demanda y dejamos un margen amplio para que los operadores de nodos escalen a un ritmo cómodo. Esa filosofía quedó recientemente [codificada](https://gitlab.com/0353F40E/ebaa) en el consenso. La “descentralización” se maximiza no solo cuando más personas ejecutan nodos, sino también cuando más personas pueden hacer transacciones sin custodia porque tienen espacio para ello.
 
-### He oído que ustedes obstaculizan la libertad al no permitir cualquier tamaño ni transacciones con comisión cero o muy baja.
+### He oído que ustedes obstaculizan la libertad al no permitir transacciones con comisión cero o muy baja.
 
 Las transacciones con comisiones muy bajas, incluso de 1 satoshi por transacción, están permitidas... si eres minero. La mayoría de los nodos, sin embargo, tienen una política de retransmisión por defecto por la que se niegan a retransmitir comisiones inferiores a un límite sensato, para proteger sus propios recursos de cómputo. Ahora mismo ese límite es de 1 sat / byte, dos órdenes de magnitud menos que incluso el caramelo más barato que puedas comprar en cualquier lugar del planeta a precios de 2026.
 
