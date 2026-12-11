@@ -45,7 +45,7 @@ class Images(HTMLParser):
 
 
 def fetch(url, limit=2500000):
-    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (bch.info local editorial asset review)'})
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (local editorial asset review)'})
     with urllib.request.urlopen(req, timeout=18) as response:
         body = response.read(limit + 1)
         if len(body) > limit:
