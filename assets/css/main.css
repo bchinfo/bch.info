@@ -409,7 +409,7 @@ svg {
 
 :where(.site-nav) .nav-group summary,
 :where(.site-nav) .nav-menu a {
-  color: color-mix(in srgb, var(--muted), var(--fg));
+  color: color-mix(in srgb, var(--muted), var(--fg) 85%);
 }
 
 /* A page we don't have yet: greyed out and not clickable. */
@@ -668,7 +668,7 @@ li .ext-icon {
 .menu-panel__links a {
   padding: 6px 0;
   font-size: 15px;
-  color: color-mix(in srgb, var(--muted), var(--fg));
+  color: color-mix(in srgb, var(--muted), var(--fg) 85%);
   text-decoration: none;
 }
 
@@ -797,7 +797,8 @@ li .ext-icon {
 }
 
 .search__field input::placeholder {
-  color: var(--faint);
+  color: var(--dim);
+  opacity: 1;
 }
 
 .search__field input::-webkit-search-cancel-button {
@@ -870,7 +871,7 @@ li .ext-icon {
   overflow: hidden;
   font-family: var(--mono);
   font-size: 12px;
-  color: var(--faint);
+  color: var(--dim);
   white-space: nowrap;
   text-overflow: ellipsis;
 }
@@ -1056,7 +1057,7 @@ li .ext-icon {
   border-bottom: 1px solid var(--line-strong);
   font-family: var(--mono);
   font-size: 14px;
-  color: var(--muted);
+  color: color-mix(in srgb, var(--muted), var(--fg) 30%);
 }
 
 .strip span {
@@ -1129,7 +1130,7 @@ li .ext-icon {
   border-top: 1px solid var(--line);
 }
 .home-features__card h3 { font-size: 17px; line-height: 1.25; letter-spacing: -.02em; }
-.home-features__card p { grid-column: 1 / -1; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.home-features__card p { grid-column: 1 / -1; font-size: 15px; line-height: 1.5; color: color-mix(in srgb, var(--muted), var(--fg) 20%); }
 .feature-art { width: 58px; height: 36px; color: var(--green-text); }
 .feature-art .wire { fill: none; stroke: currentColor; stroke-width: 1.6; }
 .feature-art .mesh { fill: var(--cube-top); stroke: var(--muted); stroke-width: 1.3; }
@@ -1707,7 +1708,7 @@ a.box__row:hover {
 
 .start-card__sub {
   max-width: 440px;
-  color: var(--muted);
+  color: color-mix(in srgb, var(--muted), var(--fg) 20%);
   font-size: 18px;
   line-height: 1.45;
 }
