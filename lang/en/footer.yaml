@@ -6,4 +6,5 @@ community: Community links
 tools-tools: Tools
 specs: Specifications
 
-third-party-note: bch.info does not operate any of these services. We review each one before listing it, but cannot guarantee its safety.
+# %s is the site's domain name.
+third-party-note: "%s does not operate any of these services. We review each one before listing it, but cannot guarantee its safety."

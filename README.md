@@ -1,6 +1,6 @@
 <div align="center">
   <img src="static/img/bitcoin-cash-logo-flag.svg" height="70">
-  <h4><a href="https://bch.info" target="_blank">bch.info</a></h4>
+  <h4><a href="https://bch.info" target="_blank">bch.info</a> · <a href="https://bitcoincash.org" target="_blank">bitcoincash.org</a></h4>
   <p>Bitcoin Cash informational website</p>
 </div>
 
@@ -43,3 +43,9 @@ We are happy to receive contributions: open a pull request.
 ### 🚀 Deployment
 
 The `master` branch is automatically deployed by Netlify. The build settings and redirects are in `netlify.toml`.
+
+The site's domain comes from `baseURL` in `hugo.toml`. To build the site for another domain, pass its address (or set the `HUGO_BASEURL` environment variable):
+
+```shell
+hugo --baseURL https://bitcoincash.org/
+```

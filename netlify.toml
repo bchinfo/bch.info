@@ -7,12 +7,14 @@
 [build.environment]
   HUGO_VERSION = "0.170.0"
 
-# Deploy previews and branch deploys use their own address, not bch.info.
+# Deploy previews and branch deploys use their own address, not the site's.
+# The preview environment keeps the site's domain name in the texts
+# (layouts/_partials/domain.html).
 [context.deploy-preview]
-  command = "hugo --gc --minify --baseURL $DEPLOY_PRIME_URL"
+  command = "hugo --gc --minify --environment preview --baseURL $DEPLOY_PRIME_URL"
 
 [context.branch-deploy]
-  command = "hugo --gc --minify --baseURL $DEPLOY_PRIME_URL"
+  command = "hugo --gc --minify --environment preview --baseURL $DEPLOY_PRIME_URL"
 
 # Images and downloads used to live under /static/.
 [[redirects]]
