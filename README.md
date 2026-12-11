@@ -1,6 +1,6 @@
 <div align="center">
   <img src="static/img/bitcoin-cash-logo-flag.svg" height="70">
-  <h4><a href="https://bch.info" target="_blank">bch.info</a></h4>
+  <h4><a href="https://bch.info" target="_blank">bch.info</a> · <a href="https://bitcoincash.org" target="_blank">bitcoincash.org</a></h4>
   <p>Bitcoin Cash informational website</p>
 </div>
 
