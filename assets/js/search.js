@@ -18,6 +18,7 @@
   var input = document.getElementById("search-input");
   var list = document.getElementById("search-results");
   var empty = document.getElementById("search-empty");
+  var externalIcon = document.getElementById("search-ext-icon");
   var limit = 12;
   var loading = null;
   var fuse = null;
@@ -127,7 +128,11 @@
     if (item.s || item.e) {
       var where = document.createElement("span");
       where.className = "search__where";
-      where.textContent = ((item.s || "") + (item.e ? " \u2197" : "")).trim();
+      where.textContent = item.s || "";
+      if (item.e) {
+        if (item.s) where.append(" ");
+        where.append(externalIcon.content.cloneNode(true));
+      }
       link.appendChild(where);
     }
 

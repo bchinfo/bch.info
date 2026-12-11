@@ -50,7 +50,7 @@
 						<p class="muted">{{ . }}</p>
 					{{- end }}
 					{{- range .links }}
-						<p class="up-link"><a href="{{ partial "nav-href.html" . }}">{{ partial "name.html" .name }} →</a></p>
+						<p class="up-link"><a href="{{ partial "nav-href.html" . }}"{{ if .static }} target="_blank" rel="noopener"{{ end }}>{{ partial "name.html" .name }} {{ if .static }}{{ partial "ext-icon.html" . }}{{ else }}→{{ end }}</a></p>
 					{{- end }}
 					{{- with .body }}
 						{{- if le (len (plainify .)) 160 }}

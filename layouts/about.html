@@ -15,7 +15,8 @@
 					       whitepaper is one file for every language. */}}
 					{{- $body := replace . `href="/` (printf `href="%s` ("/" | relLangURL)) }}
 					{{- $body = replace $body (printf `href="%s"` ("bitcoin.pdf" | relLangURL)) (printf `href="%s"` ("bitcoin.pdf" | relURL)) }}
-					<div class="prose">{{ $body | safeHTML }}</div>
+					{{- $body = replace $body (printf `href="%s">` ("bitcoin.pdf" | relURL)) (printf `href="%s" target="_blank" rel="noopener">` ("bitcoin.pdf" | relURL)) }}
+					<div class="prose">{{ partial "external-icons-in-html.html" $body }}</div>
 				{{- end }}
 				{{- with $part.links }}
 					<p class="about__links">

@@ -5,6 +5,5 @@
 <a class="cell resource-card" href="{{ partial "nav-href.html" . }}"{{ if $external }} target="_blank" rel="noopener"{{ end }}>
 	<span class="cell__title">{{ .name }}</span>
 	{{- with .desc }}<span class="resource-card__desc">{{ partial "name.html" . }}</span>{{ end }}
-	<span class="resource-card__go" aria-hidden="true">{{ if $external }}↗{{ else }}→{{ end }}</span>
-	{{- if $external }}<span class="visually-hidden"> ({{ partial "t.html" "ui.new-tab" }})</span>{{ end }}
+	<span class="resource-card__go">{{ if $external }}{{ partial "ext-icon.html" . }}{{ else }}<span aria-hidden="true">→</span>{{ end }}</span>
 </a>
