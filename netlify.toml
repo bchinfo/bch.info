@@ -5,7 +5,7 @@
   publish = "public"
 
 [build.environment]
-  HUGO_VERSION = "0.170.0"
+  HUGO_VERSION = "0.172.0"
 
 # Deploy previews and branch deploys use their own address, not the site's.
 # The preview environment keeps the site's domain name in the texts
