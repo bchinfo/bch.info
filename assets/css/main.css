@@ -407,12 +407,21 @@ svg {
   white-space: nowrap;
 }
 
+:where(.site-nav) .nav-group summary,
+:where(.site-nav) .nav-menu a {
+  color: color-mix(in srgb, var(--muted), var(--fg));
+}
+
 /* A page we don't have yet: greyed out and not clickable. */
 
 .nav-menu a:hover,
 .nav-menu a[aria-current] {
   background: var(--hover);
   color: var(--fg);
+}
+
+.site-nav .nav-menu a[aria-current="page"] {
+  box-shadow: inset 3px 0 var(--green-text);
 }
 
 .site-actions {
@@ -637,7 +646,8 @@ li .ext-icon {
   margin-bottom: 6px;
   font-family: var(--mono);
   font-size: 13px;
-  color: var(--dim);
+  font-weight: 600;
+  color: var(--fg);
   list-style: none;
 }
 
@@ -658,10 +668,7 @@ li .ext-icon {
 .menu-panel__links a {
   padding: 6px 0;
   font-size: 15px;
-}
-
-.menu-panel__links a {
-  color: var(--muted);
+  color: color-mix(in srgb, var(--muted), var(--fg));
   text-decoration: none;
 }
 
@@ -1837,11 +1844,11 @@ a.box__row:hover {
 .site-footer h2 {
   margin-bottom: 10px;
   font-family: var(--mono);
-  font-weight: 400;
+  font-weight: 650;
   font-size: 13px;
   letter-spacing: 0;
   line-height: 1.55;
-  color: var(--dim);
+  color: var(--fg-strong);
 }
 
 .site-footer a {
