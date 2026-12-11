@@ -21,7 +21,7 @@
 				<a class="btn btn--primary" href="#get-started" data-jump>{{ partial "t.html" "index.get-started" }} →</a>
 				<a class="btn btn--outline btn--solid" href="{{ "wallets/" | relLangURL }}">{{ partial "t.html" "index.wallet" }}</a>
 			</div>
-			<a class="hero__link" href="{{ "bitcoin.pdf" | relURL }}">{{ partial "t.html" "index.whitepaper" }} →</a>
+			<a class="hero__link" href="{{ "bitcoin.pdf" | relURL }}" target="_blank" rel="noopener">{{ partial "t.html" "index.whitepaper" }} {{ partial "ext-icon.html" . }}</a>
 		</div>
 	</div>
 </section>
@@ -176,7 +176,7 @@
 				<a class="home-directory__head" href="{{ .url | relLangURL }}"><span>{{ $heading }}</span><span aria-hidden="true">→</span></a>
 				{{- range .items | default $group.items }}
 					{{- if .url }}
-						<a href="{{ partial "nav-href.html" . }}">{{ partial "name.html" .name }}</a>
+						{{ partial "nav-item.html" (dict "item" . "here" "") }}
 					{{- end }}
 				{{- end }}
 			</nav>

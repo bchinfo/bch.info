@@ -7,7 +7,7 @@
 <section class="section">
 	<div class="padded prose">
 		<p>{{ partial "t.html" "chips.description" }}</p>
-		<p><a href="https://gitlab.com/im_uname/cash-improvement-proposals/-/blob/master/CHIPs.md" target="_blank" rel="noopener">{{ partial "t.html" "chips.process" }}</a></p>
+		<p><a href="https://gitlab.com/im_uname/cash-improvement-proposals/-/blob/master/CHIPs.md" target="_blank" rel="noopener">{{ partial "t.html" "chips.process" }}{{ partial "ext-icon.html" . }}</a></p>
 	</div>
 	{{- if gt (len $tags) 1 }}
 		<div class="tag-row" id="chip-tags">
@@ -33,7 +33,7 @@
 					{{- /* A proposal without tags has an empty string instead of a list. */ -}}
 					{{- $own := cond (reflect.IsSlice .tags) .tags slice }}
 					<tr data-tags="{{ delimit $own "|" }}">
-						<td><a href="{{ .link }}" target="_blank" rel="noopener">{{ .title }}</a></td>
+						<td><a href="{{ .link }}" target="_blank" rel="noopener">{{ .title }}{{ partial "ext-icon.html" . }}</a></td>
 						<td class="nowrap">{{ .lastUpdated }}</td>
 						<td>{{ partial "t.html" (printf "chips.values.%s" (lower .consensus)) }}</td>
 						<td>{{ partial "t.html" (printf "chips.values.%s" (lower .activated)) }}</td>
