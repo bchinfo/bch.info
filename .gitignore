@@ -10,6 +10,3 @@ resources/_gen/
 
 # Local Netlify folder
 .netlify
-
-# Project-local preview tools (no system installation required)
-.tools/
