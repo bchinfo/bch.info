@@ -26,19 +26,6 @@ hugo server
 
 The site is served at http://localhost:1313 and reloads when a file changes. Hit `ctrl + C` to stop the server.
 
-For the pinned, project-local macOS setup (no system installation):
-
-```shell
-sh scripts/setup-hugo.sh
-sh scripts/preview.sh
-```
-
-Open http://localhost:1313/en/ directly. This is the Hugo rebuild; it does not use npm or Gulp. The scripts enforce the version in `netlify.toml`. To run the Netlify build locally: `sh scripts/hugo.sh --gc --minify`.
-
-After building, run `python3 scripts/check-site.py public` to check internal links, assets, anchors, search destinations and core journey sections.
-
-Run `sh scripts/check-local.sh` for an isolated all-language build, internal link checks, JavaScript syntax and diff whitespace checks. Each invocation uses a separate temporary build/cache.
-
 To build the site into `public/`, run `hugo`.
 
 <hr>
