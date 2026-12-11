@@ -22,7 +22,7 @@ Personne, il n'y en a pas, sérieusement, il n'y en a pas.
 
 Plus exactement, nous sommes des « reasonable blockers ». Nous relevons la limite de taille des blocs en fonction de la demande et laissons une marge confortable aux opérateurs de nœuds pour monter en charge à un rythme confortable. Cette philosophie a récemment été [inscrite](https://gitlab.com/0353F40E/ebaa) dans le consensus. La « décentralisation » est maximale non seulement quand davantage de personnes font tourner des nœuds, mais aussi quand davantage de personnes peuvent effectuer des transactions sans dépositaire, parce qu'elles ont la place de le faire.
 
-### J'ai entendu dire que vous entravez la liberté en n'autorisant ni toutes les tailles ni les transactions à frais nuls ou très faibles.
+### J'ai entendu dire que vous entravez la liberté en n'autorisant pas les transactions à frais nuls ou très faibles.
 
 Les transactions à très faibles frais, jusqu'à 1 satoshi par transaction, sont autorisées... si vous êtes mineur. La plupart des nœuds ont cependant une politique de relais par défaut selon laquelle ils refusent de relayer les transactions dont les frais sont inférieurs à une limite raisonnable, afin de protéger leurs propres ressources de calcul. Cette limite est actuellement de 1 sat / octet, soit deux ordres de grandeur de moins que même le bonbon le moins cher que l'on puisse acheter où que ce soit sur Terre aux prix de 2026.
 

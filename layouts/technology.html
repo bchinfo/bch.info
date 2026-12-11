@@ -18,7 +18,7 @@
 	<div class="hatch" aria-hidden="true"></div>
 	<section class="section tech-layer" id="{{ .id }}" tabindex="-1" aria-labelledby="{{ .id }}-title">
 		<div class="section__head">
-			<div><span class="tech-number">{{ partial "t.html" (print "technology." .number) }}</span>
+			<div>
 				<h2 id="{{ .id }}-title">{{ partial "t.html" (printf "technology.%s-title" .id) }}</h2>
 				<p>{{ partial "t.html" (printf "technology.%s-intro" .id) }}</p>
 			</div>

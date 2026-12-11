@@ -22,7 +22,7 @@ Nessuno, non esiste, e sul serio: non ce ne sono.
 
 Più precisamente, siamo dei blocker ragionevoli. Alziamo il limite della dimensione dei blocchi in base alla domanda e lasciamo ai gestori dei nodi un ampio margine per scalare con tempi comodi. Questa filosofia è stata di recente [codificata](https://gitlab.com/0353F40E/ebaa) nel consenso. La "decentralizzazione" è massima non solo quando più persone gestiscono un nodo, ma anche quando più persone possono effettuare transazioni in modo non-custodial, avendo lo spazio per farlo.
 
-### Ho sentito dire che ostacolate la libertà non permettendo qualsiasi dimensione né transazioni a commissione zero o molto bassa.
+### Ho sentito dire che ostacolate la libertà non permettendo transazioni a commissione zero o molto bassa.
 
 Le transazioni a commissione molto bassa, fino a 1 satoshi per transazione, sono permesse... se sei un miner. La maggior parte dei nodi, però, ha una policy di relay predefinita con cui rifiuta di inoltrare transazioni con commissioni inferiori a un limite sensato, per proteggere le proprie risorse di calcolo. Al momento quel limite è di 1 sat / byte, due ordini di grandezza in meno persino della caramella più economica che si possa comprare in qualunque parte del mondo ai prezzi del 2026.
 

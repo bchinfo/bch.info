@@ -22,7 +22,7 @@ Nikt, nie ma takiej, naprawdę żadnych nie ma.
 
 Ściślej mówiąc, jesteśmy zwolennikami rozsądnych bloków. Podnosimy limit rozmiaru bloku w oparciu o popyt i zostawiamy operatorom węzłów duży zapas, by mogli skalować się w dogodnym tempie. Ta filozofia została niedawno [zapisana](https://gitlab.com/0353F40E/ebaa) w konsensusie. „Decentralizacja” jest największa nie tylko wtedy, gdy więcej osób prowadzi węzły, ale także wtedy, gdy więcej osób może dokonywać transakcji niepowierniczo, bo jest na to miejsce.
 
-### Słyszałem, że ograniczacie wolność, nie pozwalając na dowolne rozmiary ani na transakcje z zerową lub bardzo niską opłatą.
+### Słyszałem, że ograniczacie wolność, nie pozwalając na transakcje z zerową lub bardzo niską opłatą.
 
 Transakcje z bardzo niską opłatą, aż do 1 satoshi za transakcję, są dozwolone... jeśli jesteś górnikiem. Większość węzłów ma jednak domyślną politykę przekazywania, zgodnie z którą odmawiają przekazywania transakcji z opłatami niższymi niż rozsądny limit, aby chronić własne zasoby obliczeniowe. Obecnie wynosi on 1 sat / bajt, czyli o dwa rzędy wielkości mniej niż nawet najtańszy cukierek, jaki można kupić gdziekolwiek na świecie po cenach z 2026 roku.
 

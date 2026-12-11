@@ -1,12 +1,11 @@
 {{ define "main" }}
 {{ partial "page-head.html" . }}
 <section class="section about">
-	{{- range $i, $part := partial "about-sections.html" . }}
+	{{- range $part := partial "about-sections.html" . }}
 		{{- /* Each section opens and closes on its heading. assets/js/about.js opens
        the one a link points at. */}}
 		<details class="about__part" id="{{ $part.id }}">
 			<summary>
-				<span class="label"><b>{{ printf "%02d" (add $i 1) }}</b></span>
 				<h2>{{ $part.title }}</h2>
 				<span class="up-pm" aria-hidden="true"></span>
 			</summary>

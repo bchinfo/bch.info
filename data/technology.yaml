@@ -1,6 +1,5 @@
 ---
 - id: protocol
-  number: map-01
   cards:
   - id: bitcoins-design
     icon: genesis
@@ -63,7 +62,6 @@
     - label: payments-link-1
       url: https://gitlab.com/0353F40E/fablous
 - id: tooling
-  number: map-02
   cards:
   - id: infrastructure
     icon: layers
@@ -94,7 +92,6 @@
     - label: libraries-link-1
       url: "/developers/#libraries"
 - id: applications
-  number: map-03
   cards:
   - id: cashfusion
     icon: shield
