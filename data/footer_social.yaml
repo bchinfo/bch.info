@@ -1,0 +1,17 @@
+# Add a matching SVG in assets/icons/social/ for each icon key.
+# The current brand marks are from https://github.com/simple-icons/simple-icons/tree/16.0.0/icons.
+- label: Reddit r/bitcoincash
+  url: https://www.reddit.com/r/bitcoincash/
+  icon: reddit
+- label: Telegram @bitcoincash
+  url: https://t.me/bitcoincash
+  icon: telegram
+- label: Discord BitcoinCashers
+  url: https://discord.gg/Bgq457hvtj
+  icon: discord
+- label: "Matrix #bitcoincashtalk:matrix.org"
+  url: "https://matrix.to/#/#bitcoincashtalk:matrix.org"
+  icon: matrix
+- label: GitHub bch.info
+  url: https://github.com/bchinfo/bch.info
+  icon: github

@@ -1812,7 +1812,7 @@ a.box__row:hover {
   color: var(--green-text);
 }
 
-/* Footer: the whole site as three columns of links, then the languages. */
+/* Footer */
 
 .site-footer {
   border-top: 1px solid var(--line-strong);
@@ -1858,11 +1858,56 @@ a.box__row:hover {
   color: var(--fg);
 }
 
-.site-footer__languages {
+.site-footer__bottom {
   display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 24px;
   padding: 14px var(--pad) 22px;
   border-top: 1px solid var(--line);
   font-size: 14px;
+}
+
+.site-footer__social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer__social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 10px;
+  color: var(--fg-strong);
+}
+
+.site-footer__social a:is(:hover, :focus-visible) {
+  color: var(--green-text);
+}
+
+.site-footer__social svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
+
+@media (max-width: 600px) {
+  .site-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .site-footer__social {
+    justify-content: flex-start;
+  }
 }
 
 /* 404 */
