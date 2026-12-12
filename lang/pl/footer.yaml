@@ -5,3 +5,5 @@ community: Linki społeczności
 tools-tools: Narzędzia
 specs: Specyfikacje
 third-party-note: "%s nie obsługuje żadnej z tych usług. Sprawdzamy każdą z nich przed dodaniem do listy, ale nie możemy zagwarantować jej bezpieczeństwa."
+
+powered-by: Ta strona działa dzięki Netlify

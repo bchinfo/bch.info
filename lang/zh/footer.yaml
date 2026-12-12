@@ -5,3 +5,5 @@ community: 社群连结
 tools-tools: 工具
 specs: 规范
 third-party-note: "%s 不运营其中任何一项服务。我们在收录之前会逐一审核，但无法保证其安全性。"
+
+powered-by: 本网站由 Netlify 提供支持
