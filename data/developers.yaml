@@ -156,12 +156,12 @@
     - https://fountainhead.cash/
     kind: Data API service
   - name: rest.Bitcoin.com clone
-    url: https://rest1.biggestfan.net
+    url: https://rest.bch.actorforth.org
     desc: Third-party BCH RPC-over-HTTP service and API reference.
     checked: '2026-12-02'
     review: source-checked
     sources:
-    - https://rest1.biggestfan.net
+    - https://rest.bch.actorforth.org
     kind: Data API service
   - name: GetBlock
     url: https://getblock.io/nodes/bch/
