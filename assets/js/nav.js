@@ -33,6 +33,28 @@
   window.addEventListener("resize", fitHeader);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHeader);
 
+  // Hugo can match the page when rendering the HTML. The browser also knows
+  // which section is in the URL, so prefer that link within each menu.
+  var menus = document.querySelectorAll(".site-nav .nav-menu, .menu-panel__links, .site-footer__groups nav");
+
+  function updateCurrentLinks() {
+    menus.forEach(function (menu) {
+      var currentPage;
+      var currentSection;
+      menu.querySelectorAll("a:not([target])").forEach(function (link) {
+        link.removeAttribute("aria-current");
+        if (link.pathname !== location.pathname) return;
+        if (!link.hash) currentPage = link;
+        else if (link.hash === location.hash) currentSection = link;
+      });
+      if (currentSection) currentSection.setAttribute("aria-current", "location");
+      else if (currentPage) currentPage.setAttribute("aria-current", "page");
+    });
+  }
+
+  updateCurrentLinks();
+  window.addEventListener("hashchange", updateCurrentLinks);
+
   function closeGroups(except) {
     groups.forEach(function (group) {
       if (group !== except) group.open = false;

@@ -26,6 +26,8 @@
   --lime-text: #a9d977;
   --wordmark-from: #b4f7e2;
   --era-tint: 6%;
+  --tinted-text-fg-mix: 0%;
+  --search-selection: var(--green);
 
   --cube-top: #1e1e1e;
   --cube-left: #111111;
@@ -74,6 +76,8 @@
   --lime-text: #456f17;
     --wordmark-from: #077a5a;
     --era-tint: 7%;
+    --tinted-text-fg-mix: 15%;
+    --search-selection: var(--green-text);
 
     --cube-top: #f5f5f5;
     --cube-hi-top: #f5f5f5;
@@ -113,6 +117,8 @@
   --lime-text: #456f17;
   --wordmark-from: #077a5a;
   --era-tint: 7%;
+  --tinted-text-fg-mix: 15%;
+  --search-selection: var(--green-text);
 
   --cube-top: #f5f5f5;
   --cube-hi-top: #f5f5f5;
@@ -407,12 +413,21 @@ svg {
   white-space: nowrap;
 }
 
+:where(.site-nav) .nav-group summary,
+:where(.site-nav) .nav-menu a {
+  color: color-mix(in srgb, var(--muted), var(--fg) 85%);
+}
+
 /* A page we don't have yet: greyed out and not clickable. */
 
 .nav-menu a:hover,
 .nav-menu a[aria-current] {
   background: var(--hover);
   color: var(--fg);
+}
+
+.site-nav .nav-menu a[aria-current] {
+  box-shadow: inset 3px 0 var(--green-text);
 }
 
 .site-actions {
@@ -637,7 +652,8 @@ li .ext-icon {
   margin-bottom: 6px;
   font-family: var(--mono);
   font-size: 13px;
-  color: var(--dim);
+  font-weight: 600;
+  color: var(--fg);
   list-style: none;
 }
 
@@ -658,16 +674,16 @@ li .ext-icon {
 .menu-panel__links a {
   padding: 6px 0;
   font-size: 15px;
-}
-
-.menu-panel__links a {
-  color: var(--muted);
+  color: color-mix(in srgb, var(--muted), var(--fg) 85%);
   text-decoration: none;
 }
 
-.menu-panel__links a:hover,
-.menu-panel__links a[aria-current] {
+.menu-panel__links a:hover {
   color: var(--fg);
+}
+
+.menu-panel__links a[aria-current] {
+  color: var(--green-text);
 }
 
 /* With the menus in the header, it spans the full width of the framed column
@@ -790,7 +806,8 @@ li .ext-icon {
 }
 
 .search__field input::placeholder {
-  color: var(--faint);
+  color: var(--dim);
+  opacity: 1;
 }
 
 .search__field input::-webkit-search-cancel-button {
@@ -834,7 +851,7 @@ li .ext-icon {
 }
 
 .search__hit[aria-selected] {
-  border-left-color: var(--green);
+  border-left-color: var(--search-selection);
   background: var(--hover);
 }
 
@@ -863,7 +880,7 @@ li .ext-icon {
   overflow: hidden;
   font-family: var(--mono);
   font-size: 12px;
-  color: var(--faint);
+  color: var(--dim);
   white-space: nowrap;
   text-overflow: ellipsis;
 }
@@ -1049,7 +1066,7 @@ li .ext-icon {
   border-bottom: 1px solid var(--line-strong);
   font-family: var(--mono);
   font-size: 14px;
-  color: var(--muted);
+  color: color-mix(in srgb, var(--muted), var(--fg) 30%);
 }
 
 .strip span {
@@ -1099,7 +1116,7 @@ li .ext-icon {
   border-block: 1px solid var(--line-strong);
   background: var(--hover);
 }
-.home-heritage strong { color: var(--green-text); }
+.home-heritage strong { color: color-mix(in srgb, var(--green-text), var(--fg) var(--tinted-text-fg-mix)); }
 .home-heritage a { color: inherit; }
 .home-directory a:hover { color: var(--green-text); }
 .home-features .section__head,
@@ -1122,7 +1139,7 @@ li .ext-icon {
   border-top: 1px solid var(--line);
 }
 .home-features__card h3 { font-size: 17px; line-height: 1.25; letter-spacing: -.02em; }
-.home-features__card p { grid-column: 1 / -1; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.home-features__card p { grid-column: 1 / -1; font-size: 15px; line-height: 1.5; color: color-mix(in srgb, var(--muted), var(--fg) 20%); }
 .feature-art { width: 58px; height: 36px; color: var(--green-text); }
 .feature-art .wire { fill: none; stroke: currentColor; stroke-width: 1.6; }
 .feature-art .mesh { fill: var(--cube-top); stroke: var(--muted); stroke-width: 1.3; }
@@ -1700,7 +1717,7 @@ a.box__row:hover {
 
 .start-card__sub {
   max-width: 440px;
-  color: var(--muted);
+  color: color-mix(in srgb, var(--muted), var(--fg) 20%);
   font-size: 18px;
   line-height: 1.45;
 }
@@ -1837,11 +1854,11 @@ a.box__row:hover {
 .site-footer h2 {
   margin-bottom: 10px;
   font-family: var(--mono);
-  font-weight: 400;
+  font-weight: 650;
   font-size: 13px;
   letter-spacing: 0;
   line-height: 1.55;
-  color: var(--dim);
+  color: var(--fg-strong);
 }
 
 .site-footer a {
@@ -3187,8 +3204,9 @@ a.opt {
   white-space: nowrap;
 }
 
-.up-tag--consensus {
-  color: var(--era-text);
+.up-tag--consensus,
+.up-row--big .up-date {
+  color: color-mix(in srgb, var(--era-text), var(--fg) var(--tinted-text-fg-mix));
 }
 
 /* The vertical line that joins the cubes. */
@@ -3269,7 +3287,6 @@ a.opt {
 
 .up-row--big .up-date {
   padding-top: 0;
-  color: var(--era-text);
 }
 
 .up-row--big .up-tag {
