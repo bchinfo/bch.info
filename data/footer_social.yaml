@@ -12,6 +12,9 @@
 - label: "Matrix #bitcoincashtalk:matrix.org"
   url: "https://matrix.to/#/#bitcoincashtalk:matrix.org"
   icon: matrix
+- label: "IRC #bitcoincash on Libera.Chat"
+  url: "https://web.libera.chat/#bitcoincash"
+  icon: irc
 - label: GitHub bch.info
   url: https://github.com/bchinfo/bch.info
   icon: github
