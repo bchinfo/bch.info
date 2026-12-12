@@ -5,10 +5,10 @@ get-started: Démarrer
 buy-sub: Convertissez votre monnaie locale en BCH
 wallet: Choisir un portefeuille
 whitepaper: Lire le whitepaper
-permissionless: Sans permission
+permissionless: Sans restriction
 programmable: Programmable
-scalable: Évolutif
-bitcoin-design: La conception de Bitcoin
+scalable: Conçu pour grandir
+bitcoin-design: Design originel de Bitcoin
 run: Installer un full node
 box:
   intro: Bitcoin Cash porte à la fois la mission originelle de Satoshi, l'**argent électronique pair-à-pair**, et la chaîne ininterrompue de Bitcoin depuis le bloc de genèse.
