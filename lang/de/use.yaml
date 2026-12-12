@@ -12,7 +12,7 @@ use-bitcoin-cash:
   text: Finde Orte, an denen du dein BCH für alltägliche Waren und Dienstleistungen ausgeben kannst.
 activities:
   spend:
-    title: Für Waren und Dienstleistungen ausgeben
+    title: Einkaufen, Geschenkkarten und Reisen
     text: Du suchst einen Ort, um dein erstes BCH auszugeben? Finde ein Geschäft in der Nähe oder stöbere online nach Waren, Geschenkkarten und Reiseangeboten. Prüfe, ob der Verkäufer BCH für deinen Kauf anbietet. Scanne an der Kasse die Rechnung mit deiner Wallet und bestätige den Betrag, bevor du sendest.
   debit-cards:
     title: Mit Karte in Geschäften und online bezahlen

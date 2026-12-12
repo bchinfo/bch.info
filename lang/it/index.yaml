@@ -54,8 +54,7 @@ features:
     title: Una rete senza un unico proprietario
     text: Chiunque può gestire un nodo e verificare in modo indipendente che le transazioni rispettino le regole della rete.
 timeline:
-  title: Aggiornamenti della rete
-  headline: Aggiornata alla luce del sole, una volta all'anno.
+  title: Aggiornamenti della rete una volta all’anno
   genesis: Primo blocco
   fork: Fork dei blocchi grandi
   tokens: CashTokens
@@ -66,6 +65,6 @@ timeline:
   payment: Pagamenti più rapidi
   cta: Cronologia completa degli aggiornamenti
 ecosystem:
-  title: Esplora l'ecosistema
+  title: Esplora Bitcoin Cash
   exchanges: Exchange
   wallets: Portafogli

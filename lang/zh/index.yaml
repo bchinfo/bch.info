@@ -54,8 +54,7 @@ features:
     title: 没有单一所有者的网络
     text: 任何人都可以运行节点，独立检查交易是否遵守网络的规则。
 timeline:
-  title: 网络升级
-  headline: 公开升级，一年一次。
+  title: 每年一次的网络升级
   genesis: 第一个区块
   fork: 大区块分叉
   tokens: CashTokens
@@ -66,6 +65,6 @@ timeline:
   payment: 更快的支付
   cta: 完整升级时间线
 ecosystem:
-  title: 探索生态
+  title: 探索 Bitcoin Cash
   exchanges: 交易所
   wallets: 钱包

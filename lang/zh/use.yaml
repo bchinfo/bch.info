@@ -12,7 +12,7 @@ use-bitcoin-cash:
   text: 找到可以用 BCH 购买日常商品和服务的地方。
 activities:
   spend:
-    title: 购买商品和服务
+    title: 购物、礼品卡和旅行
     text: 想找个地方花掉你的第一笔 BCH？可以找一家附近的商店，或者在网上浏览商品、礼品卡和旅行服务。请确认卖家对你要买的东西支持 BCH 付款。结账时，用钱包扫描账单，确认金额后再发送。
   debit-cards:
     title: 在商店和网上刷卡支付
