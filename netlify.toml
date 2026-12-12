@@ -6,9 +6,6 @@
 
 [build.environment]
   HUGO_VERSION = "0.170.0"
-  # Shows "This site is powered by Netlify" in the footer
-  # (layouts/_partials/footer.html).
-  HUGO_PARAMS_NETLIFY = "true"
 
 # Deploy previews and branch deploys use their own address, not the site's.
 # The preview environment keeps the site's domain name in the texts

@@ -49,3 +49,5 @@ The site's domain comes from `baseURL` in `hugo.toml`. To build the site for ano
 ```shell
 hugo --baseURL https://bitcoincash.org/
 ```
+
+The footer's "This site is powered by Netlify" link is switched by `netlify` under `[params]` in `hugo.toml`. A site hosted elsewhere sets it to `false` (or sets the `HUGO_PARAMS_NETLIFY` environment variable to `false`).
