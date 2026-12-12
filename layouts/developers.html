@@ -60,7 +60,7 @@
 		{{ end }}
 		{{ if eq $group.key "reference" }}
 			{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.reference-opcodes") "url" "https://bch.ninja/docs/opcodes/" "desc" (partial "t.html" "developers.reference-opcodes-desc")) }}
-			{{ partial "resource-card.html" (index $resources "vm.cash") }}
+			{{ partial "resource-card.html" (merge (index $resources "vm.cash") (dict "name" (partial "t.html" "developers.secondary-opcodes"))) }}
 			{{ partial "resource-card.html" (dict "name" (partial "t.html" "developers.reference-tokens") "url" "https://cashtokens.org/" "desc" (partial "t.html" "developers.reference-tokens-desc")) }}
 		{{ end }}
 	</div>
@@ -103,7 +103,13 @@
 </section>
 <section class="section" id="node-software">
 	<div class="section__head"><div class="section__title"><h2>{{ partial "t.html" "developers.nodes-title" }}</h2><p class="section__text">{{ partial "t.html" "developers.nodes-text" }}</p></div></div>
-	<div class="cells cells--top">{{ range hugo.Data.nodes }}{{ range where .items "review" "ne" "needs-review" }}{{ partial "resource-card.html" . }}{{ end }}{{ end }}</div>
+	<div class="cells cells--top">{{ range hugo.Data.nodes }}
+		{{ range where .items "review" "ne" "needs-review" }}
+			{{ $card := . }}
+			{{ if eq .name "Flowee" }}{{ $card = merge . (dict "desc" (partial "t.html" "developers.flowee-node-description")) }}{{ end }}
+			{{ partial "resource-card.html" $card }}
+		{{ end }}
+	{{ end }}</div>
 </section>
 <section class="section" id="protocol">
 	<div class="section__head"><div class="section__title"><h2>{{ partial "t.html" "developers.protocol-title" }}</h2><p class="section__text">{{ partial "t.html" "developers.protocol-text" }}</p></div></div>
