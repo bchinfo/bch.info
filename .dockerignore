@@ -1,0 +1,6 @@
+.git
+.netlify
+public
+resources
+.hugo_build.lock
+kube
