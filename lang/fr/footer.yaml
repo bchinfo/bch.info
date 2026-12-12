@@ -6,4 +6,4 @@ tools-tools: Outils
 specs: Spécifications
 third-party-note: "%s ne gère aucun de ces services. Nous examinons chacun d'eux avant de le référencer, mais ne pouvons pas garantir sa sécurité."
 
-powered-by: Ce site est propulsé par Netlify
+powered-by: Ce site est hébergé par Netlify
