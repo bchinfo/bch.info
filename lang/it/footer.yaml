@@ -5,3 +5,5 @@ community: Link della community
 tools-tools: Strumenti
 specs: Specifiche
 third-party-note: "%s non gestisce nessuno di questi servizi. Li esaminiamo uno per uno prima di inserirli in elenco, ma non possiamo garantirne la sicurezza."
+
+powered-by: Questo sito funziona grazie a Netlify

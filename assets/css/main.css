@@ -1916,6 +1916,17 @@ a.box__row:hover {
   fill: currentColor;
 }
 
+.site-footer__credit {
+  padding: 12px var(--pad) 18px;
+  border-top: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.site-footer__credit a {
+  color: var(--dim);
+}
+
 @media (max-width: 600px) {
   .site-footer__bottom {
     flex-direction: column;

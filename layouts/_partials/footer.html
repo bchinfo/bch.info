@@ -31,4 +31,7 @@
 			</ul>
 		{{- end }}
 	</div>
+	{{- if eq (string site.Params.netlify) "true" }}
+	<p class="site-footer__credit"><a class="nav-ext" href="https://www.netlify.com" target="_blank" rel="noopener">{{ partial "t.html" "footer.powered-by" }}{{ partial "ext-icon.html" . }}</a></p>
+	{{- end }}
 </footer>

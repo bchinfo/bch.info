@@ -8,3 +8,5 @@ specs: Specifications
 
 # %s is the site's domain name.
 third-party-note: "%s does not operate any of these services. We review each one before listing it, but cannot guarantee its safety."
+
+powered-by: This site is powered by Netlify

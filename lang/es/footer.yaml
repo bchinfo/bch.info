@@ -5,3 +5,5 @@ community: Comunidad
 tools-tools: Herramientas
 specs: Especificaciones
 third-party-note: "%s no opera ninguno de estos servicios. Revisamos cada uno antes de incluirlo, pero no podemos garantizar su seguridad."
+
+powered-by: Este sitio web funciona con Netlify
