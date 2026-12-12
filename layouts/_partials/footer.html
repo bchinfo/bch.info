@@ -12,11 +12,6 @@
 	</div>
 	<div class="site-footer__bottom">
 		{{ partial "lang-picker.html" (dict "page" . "up" true) }}
-		{{- /* Only in the builds made by Netlify (HUGO_PARAMS_NETLIFY in netlify.toml):
-		       the site can also be built and hosted elsewhere. */}}
-		{{- if site.Params.netlify }}
-			<a class="nav-ext" href="https://www.netlify.com" target="_blank" rel="noopener">{{ partial "t.html" "footer.powered-by" }}{{ partial "ext-icon.html" . }}</a>
-		{{- end }}
 		{{- with hugo.Data.footer_social }}
 			<ul class="site-footer__social" role="list">
 				{{- range . }}
@@ -36,4 +31,9 @@
 			</ul>
 		{{- end }}
 	</div>
+	{{- /* Only in the builds made by Netlify (HUGO_PARAMS_NETLIFY in netlify.toml):
+	       the site can also be built and hosted elsewhere. */}}
+	{{- if site.Params.netlify }}
+	<p class="site-footer__credit"><a class="nav-ext" href="https://www.netlify.com" target="_blank" rel="noopener">{{ partial "t.html" "footer.powered-by" }}{{ partial "ext-icon.html" . }}</a></p>
+	{{- end }}
 </footer>
