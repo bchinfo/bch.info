@@ -91,6 +91,14 @@
   sources:
   - https://discord.gg/Bgq457hvtj
   category: social
+- name: '#bitcoincash IRC'
+  url: https://web.libera.chat/#bitcoincash
+  desc: A Libera.Chat IRC channel for Bitcoin Cash discussion.
+  checked: '2026-12-13'
+  review: source-checked
+  sources:
+  - https://web.libera.chat/#bitcoincash
+  category: social
 - name: BCH Bliss
   url: https://bliss.cash/
   desc: An annual conference in Ljubljana, Slovenia, celebrating the Bitcoin Cash
