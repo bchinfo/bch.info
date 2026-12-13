@@ -37,15 +37,6 @@
     url: /ecosystem/#explorers
   - name: Exchanges
     url: /exchanges/
-  footerItems:
-  - name: Nodes
-    url: /ecosystem/#nodes
-  - name: Block Explorers
-    url: /ecosystem/#explorers
-  - name: Exchanges
-    url: /exchanges/
-  - name: Ecosystem
-    url: /ecosystem/
   - name: Payments & Commerce
     url: /ecosystem/#payments
   - name: DeFi & CashTokens
