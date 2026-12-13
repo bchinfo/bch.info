@@ -35,7 +35,7 @@
   sources:
   - https://minisatoshi.cash
   category: media
-- name: WhyBitcoinCash
+- name: Why Bitcoin Cash
   url: https://whybitcoincash.com/
   desc: An educational and advocacy site explaining the case for Bitcoin Cash.
   checked: '2026-12-02'
