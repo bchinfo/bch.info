@@ -70,7 +70,6 @@
   - name: Funding & Hackathons
     url: /community/#funding
 - heading: Tools & Resources
-  footerOnly: true
   items:
   - name: All Tools
     url: /tools/
