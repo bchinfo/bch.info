@@ -54,8 +54,7 @@ features:
     title: Uma rede sem dono único
     text: Qualquer pessoa pode rodar um nodo e verificar de forma independente que as transações seguem as regras da rede.
 timeline:
-  title: Atualizações da rede
-  headline: Atualizada de forma aberta, uma vez por ano.
+  title: Atualizações da rede uma vez por ano
   genesis: Primeiro bloco
   fork: Fork dos blocos grandes
   tokens: CashTokens
@@ -66,6 +65,6 @@ timeline:
   payment: Pagamentos mais rápidos
   cta: Linha do tempo completa das atualizações
 ecosystem:
-  title: Explore o ecossistema
+  title: Explore o Bitcoin Cash
   exchanges: Corretoras
   wallets: Carteiras

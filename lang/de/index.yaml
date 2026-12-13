@@ -54,8 +54,7 @@ features:
     title: Ein Netzwerk ohne einzelnen Eigentümer
     text: Jeder kann einen Knoten betreiben und unabhängig prüfen, ob Transaktionen den Regeln des Netzwerks folgen.
 timeline:
-  title: Netzwerk-Upgrades
-  headline: Offen entwickelte Upgrades, einmal im Jahr.
+  title: Netzwerk-Upgrades einmal im Jahr
   genesis: Erster Block
   fork: Big-Block-Fork
   tokens: CashTokens
@@ -66,6 +65,6 @@ timeline:
   payment: Schnellere Zahlungen
   cta: Vollständige Upgrade-Zeitleiste
 ecosystem:
-  title: Das Ökosystem erkunden
+  title: Bitcoin Cash entdecken
   exchanges: Tauschbörsen
   wallets: Wallets

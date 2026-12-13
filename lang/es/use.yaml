@@ -12,7 +12,7 @@ use-bitcoin-cash:
   text: Encuentra lugares donde gastar tus BCH en bienes y servicios cotidianos.
 activities:
   spend:
-    title: Gasta en bienes y servicios
+    title: Compras, tarjetas regalo y viajes
     text: ¿Buscas dónde gastar tus primeros BCH? Encuentra una tienda cercana o explora en línea productos, tarjetas de regalo y servicios de viaje. Comprueba que el vendedor ofrece BCH para tu compra. Al pagar, escanea la factura con tu cartera y confirma el importe antes de enviar.
   debit-cards:
     title: Paga con tarjeta en tiendas y en línea

@@ -60,8 +60,7 @@ features:
     title: A network without a single owner
     text: Anyone can run a node and independently check that transactions follow the network’s rules.
 timeline:
-  title: Network upgrades
-  headline: Upgraded in the open, once a year.
+  title: Network upgrades, once a year
   genesis: First block
   fork: Big block fork
   tokens: CashTokens
@@ -72,7 +71,7 @@ timeline:
   payment: Faster payments
   cta: Full Upgrade Timeline
 ecosystem:
-  title: Explore the ecosystem
+  title: Explore Bitcoin Cash
   exchanges: Exchanges
   wallets: Wallets
 

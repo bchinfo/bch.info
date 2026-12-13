@@ -91,7 +91,7 @@
     url: /bitcoin.pdf
     static: true
   - name: Cashaddr specs
-    url: /specifications/
+    url: /cashaddr-specification/
   - name: News
     url: /news/
   - name: Website GitHub

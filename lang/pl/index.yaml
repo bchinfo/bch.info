@@ -54,8 +54,7 @@ features:
     title: Sieć bez jednego właściciela
     text: Każdy może uruchomić węzeł i niezależnie sprawdzać, czy transakcje są zgodne z regułami sieci.
 timeline:
-  title: Aktualizacje sieci
-  headline: Aktualizowany jawnie, raz w roku.
+  title: Aktualizacje sieci raz w roku
   genesis: Pierwszy blok
   fork: Fork wielkich bloków
   tokens: CashTokens
@@ -66,6 +65,6 @@ timeline:
   payment: Szybsze płatności
   cta: Pełna oś czasu aktualizacji
 ecosystem:
-  title: Poznaj ekosystem
+  title: Poznaj Bitcoin Cash
   exchanges: Giełdy
   wallets: Portfele

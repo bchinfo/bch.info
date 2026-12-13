@@ -39,6 +39,12 @@
   to = "/:lang/upgrade-history/"
   status = 301
 
+# The specifications page was renamed after the one specification it holds.
+[[redirects]]
+  from = "/:lang/specifications"
+  to = "/:lang/cashaddr-specification/"
+  status = 301
+
 # Send visitors to the homepage in their browser's language, or to the English
 # one.
 

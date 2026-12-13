@@ -12,7 +12,7 @@ use-bitcoin-cash:
   text: Find places to spend your BCH on everyday goods and services.
 activities:
   spend:
-    title: Spend on goods and services
+    title: Shopping, gift cards and travel
     text: Looking for somewhere to spend your first BCH? Find a nearby shop or browse goods, gift cards and travel services online. Check that the seller offers BCH for your purchase. At checkout, scan the invoice with your wallet and confirm the amount before sending.
   debit-cards:
     title: Pay by card in shops and online
