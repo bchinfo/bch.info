@@ -75,13 +75,13 @@
   sources:
   - https://www.reddit.com/r/cashtokens/
   category: social
-- name: Telegram bchchannel
-  url: https://t.me/bchchannel
+- name: Telegram bitcoincash
+  url: https://t.me/bitcoincash
   desc: An independent Telegram discussion group for BCH topics.
-  checked: '2026-12-02'
+  checked: '2026-12-13'
   review: source-checked
   sources:
-  - https://t.me/bchchannel
+  - https://t.me/bitcoincash
   category: social
 - name: Discord Bitcoincashers
   url: https://discord.gg/Bgq457hvtj
