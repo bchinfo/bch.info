@@ -150,3 +150,10 @@
   review: source-checked
   sources:
   - https://1kbch.com/ecosystem/
+- name: Useful Links
+  url: https://github.com/BitcoinCash1/Useful-Links
+  desc: A GitHub list of Bitcoin Cash websites, software, and community resources.
+  category: resources
+  review: source-checked
+  sources:
+  - https://github.com/BitcoinCash1/Useful-Links
