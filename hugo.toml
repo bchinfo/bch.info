@@ -42,7 +42,6 @@ disableKinds = ["taxonomy", "term"]
 [params]
   author = "The Bitcoin Cash Community"
   image = "/img/share.png"
-  netlify = true
 
 # The CashAddr specification and upgrade pages are written as HTML files in content/.
 [security]
