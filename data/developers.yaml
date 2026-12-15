@@ -129,7 +129,7 @@
     kind: Developer tool
   - name: "vm.cash"
     url: https://vm.cash/opcodes
-    desc: "CashVM opcode reference; its deployment was paused when checked on 3 December 2026."
+    desc: "Browse and search CashVM opcodes on vm.cash."
     checked: '2026-12-03'
     review: source-checked
     sources:
