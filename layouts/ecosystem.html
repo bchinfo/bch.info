@@ -43,7 +43,7 @@
 					{{- end }}
 				</span>
 				<span class="wallet-row__tags"><span class="label">{{ partial "name.html" .kind }}</span></span>
-				<span class="wallet-row__go" aria-hidden="true">→</span>
+				<span class="wallet-row__go">{{ partial "ext-icon.html" . }}</span>
 			</a>
 		{{- end }}
 		<div class="wallets__empty" hidden>
