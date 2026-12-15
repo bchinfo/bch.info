@@ -27,7 +27,7 @@
 				{{ partial "cashaddr-tool.html" (dict "page" . "offline" true) }}
 			</main>
 		</div>
-		{{- range slice "static/js/bchaddrjs-0.4.9.min.js" "static/js/qrcode.min.js" }}
+		{{- range slice "static/js/bchaddrjs-0.5.2.min.js" "static/js/qrcode-1.5.4.min.js" }}
 <script>{{ os.ReadFile . | safeJS }}</script>
 		{{- end }}
 		{{- with resources.Get "js/cashaddr.js" | minify }}
