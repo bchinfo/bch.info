@@ -1,0 +1,23 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<section class="section">
+	<div class="padded prose introduction-article">
+		<p>{{ partial "t.html" "introduction.intro" }}</p>
+		{{ range slice "monetary" "scaling" "programmable" "privacy" "upgrades" "fasterblocks" "using" }}
+		<h2 id="{{ . }}">{{ partial "t.html" (printf "introduction.%s.title" .) }}</h2>
+		{{ partial "t.html" (printf "introduction.%s.text" .) | markdownify }}
+		{{ end }}
+		{{- /* The next steps, as the end of the last section ("Using Bitcoin Cash"). */}}
+		<ul>
+			<li><a href="{{ "wallets/" | relLangURL }}">{{ partial "name.html" "Choose a Wallet" }}</a></li>
+			<li><a href="{{ "exchanges/" | relLangURL }}">{{ partial "name.html" "Get BCH" }}</a></li>
+			<li><a href="{{ "ecosystem/" | relLangURL }}">{{ partial "name.html" "Explore Applications" }}</a></li>
+		</ul>
+	</div>
+	{{- /* Further reading: full-width cells closing the section, like on the other pages. */}}
+	<nav class="link-cells" aria-label="{{ partial "t.html" "ui.further" }}">
+		<a href="{{ "about/" | relLangURL }}"><span>{{ partial "name.html" "The Case for Bitcoin Cash" }}</span><span aria-hidden="true">→</span></a>
+		<a href="{{ "upgrade-history/" | relLangURL }}"><span>{{ partial "name.html" "Full Upgrade Timeline" }}</span><span aria-hidden="true">→</span></a>
+	</nav>
+</section>
+{{ end }}

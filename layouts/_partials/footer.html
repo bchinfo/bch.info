@@ -1,0 +1,34 @@
+<footer class="site-footer">
+	{{- $here := .RelPermalink }}
+	<div class="site-footer__groups">
+		{{- range partial "nav-groups.html" . }}
+			<nav>
+				<h2>{{ partial "name.html" .heading }}</h2>
+				{{- range .items }}
+					{{ partial "nav-item.html" (dict "item" . "here" $here) }}
+				{{- end }}
+			</nav>
+		{{- end }}
+	</div>
+	<div class="site-footer__bottom">
+		{{ partial "lang-picker.html" (dict "page" . "up" true) }}
+		{{- with hugo.Data.footer_social }}
+			<ul class="site-footer__social" role="list">
+				{{- range . }}
+					{{- $label := .label }}
+					<li>
+						<a href="{{ .url }}" target="_blank" rel="noopener">
+							{{- with resources.Get (printf "icons/social/%s.svg" .icon) }}
+								{{- .Content | safeHTML }}
+								<span class="visually-hidden">{{ $label }}</span>
+							{{- else }}
+								{{- $label }}
+							{{- end }}
+							<span class="visually-hidden"> ({{ partial "t.html" "ui.new-tab" }})</span>
+						</a>
+					</li>
+				{{- end }}
+			</ul>
+		{{- end }}
+	</div>
+</footer>

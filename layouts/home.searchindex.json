@@ -1,0 +1,170 @@
+{{- /* The search index for one language: every page, and every item listed on
+       a page (wallets, exchanges, nodes, upgrades and so on).
+
+       Each entry has:
+         t  the title, shown in the results
+         x  more text to search in, shown under the title (optional)
+         k  more words to search in, not shown (optional)
+         d  the same, but only searched on computers: for what a page only
+            shows there (optional)
+         s  the name of the page the item is listed on (optional)
+         u  where the result leads
+         e  true when that is another site */ -}}
+{{- $entries := slice }}
+
+{{- /* Other names a page goes by in the navigation. */}}
+{{- $navNames := dict }}
+{{- range hugo.Data.navigation }}
+{{- range .items }}
+{{- if and .url (not .static) (not (hasPrefix .url "http")) }}
+{{- $navNames = merge $navNames (dict .url (printf "%s %s" (index $navNames .url | default "") (partial "name.html" .name))) }}
+{{- end }}
+{{- end }}
+{{- end }}
+
+{{- range where site.Pages "Kind" "in" (slice "page" "section") }}
+{{- if and (not .Params.redirectTo) (not .Sitemap.Disable) (or (ne .Section "news") (eq .Kind "section")) }}
+{{- $page := . }}
+{{- $title := partial "title.html" . }}
+{{- $url := .RelPermalink }}
+{{- $sub := "" }}
+{{- with .Params.subKey }}{{ $sub = partial "t.html" . | plainify }}{{ end }}
+{{- if not $sub }}{{ $sub = .Plain | truncate 300 }}{{ end }}
+{{- /* Hidden words: the page's names in the navigation, and the texts its
+       front matter lists under "search" and "searchDesktop". */}}
+{{- $words := index $navNames (printf "%s/" .Path) | default "" }}
+{{- range .Params.search }}{{ $words = printf "%s %s" $words (partial "t.html" . | plainify | htmlUnescape) }}{{ end }}
+{{- $entry := dict "t" $title "x" $sub "k" (strings.TrimSpace $words) "u" $url }}
+{{- with .Params.searchDesktop }}
+{{- $words := slice }}
+{{- range . }}{{ $words = $words | append (partial "t.html" . | plainify | htmlUnescape) }}{{ end }}
+{{- $entry = merge $entry (dict "d" (delimit $words " ")) }}
+{{- end }}
+{{- $entries = $entries | append $entry }}
+
+{{- /* The links listed on the page, in groups or as one list. */}}
+{{- with .Params.data }}
+{{- range where (index hugo.Data .) "review" "ne" "needs-review" }}
+{{- if .items }}
+{{- $group := partial "t.html" .title }}
+{{- $anchor := "" }}
+{{- if in (slice "groups" "developers") $page.Layout }}{{ $anchor = printf "#%s" (index (split .title ".") 1) }}{{ end }}
+{{- range where .items "review" "ne" "needs-review" }}
+{{- $entries = $entries | append (dict "t" .name "x" (printf "%s %s" $group (partial "name.html" (.desc | default ""))) "s" $title "u" (printf "%s%s" $url $anchor)) }}
+{{- end }}
+{{- else if ne .category "resources" }}
+{{- $target := $url }}
+{{- if eq $page.Layout "community" }}{{ $target = printf "%s#%s" $url .category }}{{ end }}
+{{- $entries = $entries | append (dict "t" .name "x" (partial "name.html" (.desc | default "")) "s" $title "u" $target) }}
+{{- end }}
+{{- end }}
+{{- end }}
+
+{{- /* Each wallet, with its description; the kinds of device it runs on are
+       hidden words. */}}
+{{- if eq .Layout "wallets" }}
+{{- range hugo.Data.wallets }}
+{{- $kinds := slice }}
+{{- range .devices }}{{ $kinds = $kinds | append (partial "t.html" (printf "wallets.%s.title" .)) }}{{ end }}
+{{- if .cashtokens }}{{ $kinds = $kinds | append "CashTokens" }}{{ end }}
+{{- $entries = $entries | append (dict "t" .name "x" (partial "name.html" (.desc | default "")) "k" (delimit $kinds " ") "s" $title "u" $url) }}
+{{- end }}
+{{- end }}
+
+{{- if eq .Layout "exchanges" }}
+{{- range where hugo.Data.exchanges "review" "ne" "needs-review" }}
+{{- $entries = $entries | append (dict "t" .name "x" (partial "name.html" (.desc | default "")) "k" (partial "t.html" (printf "exchanges.%s.title" .type)) "s" $title "u" $url) }}
+{{- end }}
+{{- end }}
+
+{{- if eq .Layout "chips" }}
+{{- range hugo.Data.chips.chips }}
+{{- $tags := "" }}
+{{- if reflect.IsSlice .tags }}{{ $tags = delimit .tags ", " }}{{ end }}
+{{- $entries = $entries | append (dict "t" .title "x" $tags "s" $title "u" $url) }}
+{{- end }}
+{{- end }}
+
+{{- if eq .Layout "upgrade-history" }}
+{{- range partial "upgrade-entries.html" . }}
+{{- $date := "" }}
+{{- with .date }}{{ $date = printf "%s." . }}{{ end }}
+{{- $text := printf "%s %s %s" $date (.summary | default "") (.body | default "" | plainify | htmlUnescape) }}
+{{- $entries = $entries | append (dict "t" .title "x" (strings.TrimSpace $text) "s" $title "u" (printf "%s#%s" $url .anchor)) }}
+{{- end }}
+{{- end }}
+
+{{- /* Each section of a page written as HTML: its heading and the start of
+       its text. A heading without an id is skipped. */}}
+{{- if eq .Layout "prose" }}
+{{- range after 1 (split (replaceRE `<h[234]` "\n@@heading@@<h" .Content) "\n@@heading@@") }}
+{{- with findRESubmatch `(?s)^<h[^>]*\sid="([^"]+)"[^>]*>(.*?)</h[234]>(.*)$` . 1 }}
+{{- $item := index . 0 }}
+{{- $entries = $entries | append (dict "t" (index $item 2 | plainify | htmlUnescape | strings.TrimSpace) "x" (replaceRE `\s+` " " (index $item 3 | plainify) | strings.TrimSpace | truncate 300 | htmlUnescape) "s" $title "u" (printf "%s#%s" $url (index $item 1))) }}
+{{- end }}
+{{- end }}
+{{- end }}
+
+{{- /* Each question of the FAQ page, cut out of its text as layouts/faq.html does. */}}
+{{- if eq .Layout "faq" }}
+{{- range after 1 (split .Content "<h3") }}
+{{- $item := split (index (split . "<h2") 0) "</h3>" }}
+{{- $id := index (index (findRESubmatch `id="([^"]*)"` (index $item 0) 1) 0) 1 }}
+{{- $entries = $entries | append (dict "t" (printf "<h3%s</h3>" (index $item 0) | plainify | htmlUnescape) "x" (index $item 1 | plainify | htmlUnescape | strings.TrimSpace) "s" $title "u" (printf "%s#%s" $url $id)) }}
+{{- end }}
+{{- end }}
+
+{{- /* The tools on other sites, which lead to the Tools page; the ones on this
+       site are pages, indexed above. */}}
+{{- if eq .Layout "tools" }}
+{{- range hugo.Data.tools }}
+{{- if .url }}
+{{- $entries = $entries | append (dict "t" (partial "t.html" .title) "x" (partial "t.html" .sub) "s" $title "u" $url) }}
+{{- end }}
+{{- end }}
+{{- end }}
+
+{{- if eq .Layout "ecosystem" }}
+{{- range hugo.Data.ecosystem_categories }}
+{{- if ne .id "all" }}
+{{- $entries = $entries | append (dict "t" (partial "name.html" .name) "s" $title "u" (printf "%s#%s" $url .id)) }}
+{{- end }}
+{{- end }}
+{{- range partial "ecosystem-entries.html" . }}
+{{- $anchor := printf "%s-%s" .kind .name | anchorize }}
+{{- with .id }}{{ $anchor = printf "entry-%s" . }}{{ end }}
+{{- $entries = $entries | append (dict "t" .name "x" (partial "name.html" .desc) "k" (printf "%s %s" (partial "name.html" .kind) (delimit .categories " ")) "s" $title "u" (printf "%s#%s" $url $anchor)) }}
+{{- end }}
+{{- end }}
+
+{{- if eq .Layout "about" }}
+{{- range partial "about-sections.html" . }}
+{{- $entries = $entries | append (dict "t" .title "x" (.body | default "" | plainify | htmlUnescape) "s" $title "u" (printf "%s#%s" $url .id)) }}
+{{- end }}
+{{- end }}
+
+{{- end }}
+{{- end }}
+
+{{- /* Files and other sites linked from the navigation. */}}
+{{- $seen := slice }}
+{{- range hugo.Data.navigation }}
+{{- range .items }}
+{{- if and .url (or .static (hasPrefix .url "http")) (not (in $seen .url)) }}
+{{- $seen = $seen | append .url }}
+{{- $href := .url }}
+{{- if .static }}{{ $href = relURL (strings.TrimPrefix "/" .url) }}{{ end }}
+{{- $entries = $entries | append (dict "t" (partial "name.html" .name) "u" $href "e" true) }}
+{{- end }}
+{{- end }}
+{{- end }}
+
+{{- /* News posts lead to the post itself. */}}
+{{- with site.GetPage "/news" }}
+{{- $title := partial "title.html" . }}
+{{- range .Pages.ByDate.Reverse }}
+{{- $entries = $entries | append (dict "t" .Title "x" (.Date | time.Format ":date_medium") "s" $title "u" .Params.url "e" true) }}
+{{- end }}
+{{- end }}
+
+{{- $entries | jsonify }}

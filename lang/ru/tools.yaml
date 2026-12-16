@@ -1,5 +1,9 @@
 ---
-sub: Useful Bitcoin Cash tools
-conversion: Address conversion
-broadcast: Transaction broadcaster
-broadcast-sub: Broadcast raw transactions to the network
+sub: Полезные инструменты для Bitcoin Cash
+conversion: Конвертация адресов
+faucet: Кран Testnet3
+faucet-sub: Получите Bitcoin Cash тестовой сети для целей тестирования
+faucet-alt: Альтернативный кран Testnet3
+faucet-alt-sub: Получите Bitcoin Cash тестовой сети для целей тестирования
+faucet-chipnet: Кран chipnet
+faucet-chipnet-sub: Получите Bitcoin Cash сети chipnet для целей тестирования

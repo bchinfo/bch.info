@@ -8,3 +8,9 @@ consensus: Affects Consensus?
 activated: Activated
 tags: Tags
 error: No CHIP matched the selected tags.
+process: A recommended process can be found here.
+# The values of the "Affects Consensus?" and "Activated" columns.
+values:
+  "yes": "Yes"
+  "no": "No"
+  pending: Pending

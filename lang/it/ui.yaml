@@ -1,0 +1,15 @@
+search: Cerca
+search-close: Chiudi
+search-results: Risultati
+# %s is what the visitor typed.
+search-none: Nessun risultato per “%s”
+search-unavailable: La ricerca non è disponibile in questo momento.
+menu: Menu
+theme: Passa dal tema chiaro al tema scuro e viceversa
+language: Lingua
+new-tab: si apre in una nuova scheda
+try-now: Prova ora
+copy: Copia
+not-found: Pagina non trovata
+go-home: Torna alla home
+further: Continua a imparare

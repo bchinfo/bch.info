@@ -1,13 +1,17 @@
 ---
-title: Cash address - Legacy address format conversion tool
-sub: Address conversion tool
-convert: Convert
-not-valid: This is not a valid address
-paste: Paste an address
-is-not-valid: is not a valid address
+title: "Конвертер форматов адресов: CashAddr и Legacy"
+sub: Инструмент конвертации адресов
+convert: Конвертировать
+paste: Вставьте адрес
+is-not-valid: не является действительным адресом
+copied: Скопировано
+offline: Скачать для использования офлайн
 cashaddr:
-  title: Cash address
-  sub: Newer, safer format - will not be confused with Bitcoin (BTC) or other coins
+  title: Адрес CashAddr
+  sub: Новый, более безопасный формат — его не спутать с адресами Bitcoin (BTC) и других монет
+token:
+  title: Адрес CashTokens
+  sub: Формат с поддержкой токенов — показывает, что кошелек может принимать CashTokens
 legacy:
-  title: Legacy address
-  sub: Do not send anything other than Bitcoin Cash (BCH) to this address or your funds may be lost
+  title: Legacy-адрес
+  sub: Не отправляйте на этот адрес ничего, кроме Bitcoin Cash (BCH), иначе вы можете потерять средства

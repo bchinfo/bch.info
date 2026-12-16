@@ -1,0 +1,103 @@
+title: Czym jest Bitcoin Cash?
+sub: Monetarne fundamenty Bitcoina, rozwinięte z myślą o codziennych płatnościach i programowalnym pieniądzu.
+intro: Bitcoin Cash (BCH) to cyfrowa waluta peer-to-peer. Możesz przechowywać ją samodzielnie i wysyłać bezpośrednio innej osobie. Łączy ograniczoną podaż Bitcoina i jego konstrukcję opartą na proof-of-work z tanimi płatnościami, rosnącą przepustowością transakcji i aplikacjami działającymi w tym samym łańcuchu bloków.
+monetary:
+  title: Monetarne fundamenty Bitcoina
+  text: |-
+    Bitcoin Cash i Bitcoin mają ten sam blok genezy, czyli pierwszy blok, wykopany w 2009 roku. Mają też wspólną historię transakcji aż do podziału sieci w sierpniu 2017 roku. Dziś BCH i BTC mają osobne sieci i osobne ceny rynkowe.
+
+    ### Podaż i emisja
+
+    21 milionów BCH to maksimum, jakie kiedykolwiek może zostać wyemitowane.
+
+    Co 210 000 bloków (mniej więcej co cztery lata) liczba nowych monet, które górnicy otrzymują za blok, zmniejsza się o połowę.
+
+    Każdy BCH dzieli się na 100 milionów satoshi, więc możesz posiadać lub wydać niewielki ułamek monety.
+
+    ### Jak proof-of-work zabezpiecza łańcuch
+
+    Bitcoin Cash korzysta ze sprawdzonego w boju modelu proof-of-work Bitcoina, opartego na SHA-256. Górnicy zbierają transakcje w blok kandydujący i wielokrotnie haszują jego nagłówek, przy każdej próbie zmieniając pewną wartość, aż wynik spełni difficulty target sieci.
+
+    Pozostałe węzły mogą szybko sprawdzić ten dowód i zweryfikować, że blok jest zgodny z regułami. Gdy konkurują ze sobą poprawne łańcuchy, węzły podążają za tym, w którym zgromadzono najwięcej pracy. Przepisanie wcześniejszej płatności oznacza konieczność ponownego wykonania pracy dla jej bloku i nadrobienia pracy dodanej od tamtej pory.
+
+    ### Jak wynagradzani są górnicy
+
+    Górnicy otrzymują nowo wyemitowane BCH (tzw. block subsidy) oraz opłaty transakcyjne. W miarę jak emisja nowych monet maleje, opłaty odgrywają coraz większą rolę w finansowaniu wydobycia. Ostatecznie emisja nowych monet ustaje i górnicy zarabiają wyłącznie na opłatach.
+scaling:
+  title: Zaprojektowany, by rosnąć wraz z użyciem
+  text: |-
+    Żeby pieniądz sprawdzał się przy codziennych zakupach, ludzie potrzebują miejsca na transakcje. Bitcoin Cash rozwija swój bazowy łańcuch bloków tak, aby bezpośrednio obsługiwał większy ruch, a płatności pozostawały przystępne cenowo wraz ze wzrostem użycia.
+
+    ### Jak dostosowuje się pojemność bloków
+
+    Od 2024 roku Adaptacyjny algorytm limitu rozmiaru bloku (ABLA) dostosowuje dozwolony rozmiar bloku na podstawie rozmiarów wcześniej wykopanych bloków.
+
+    32 MB to minimalny limit rozmiaru bloku. Górnicy mogą tworzyć mniejsze bloki.
+
+    Limit może rosnąć przy utrzymującej się aktywności i wracać w stronę minimum, gdy popyt słabnie. Reguła ta zastępuje powtarzane ręczne podwyżki i ogranicza tempo, w jakim mogą rosnąć wymagania wobec infrastruktury sieci. Opłaty i natężenie transakcji nadal mogą się zmieniać.
+programmable:
+  title: Programowalny pieniądz w tym samym łańcuchu
+  text: |-
+    Bitcoin Cash korzysta z modelu niewydanych wyjść transakcji (UTXO) Bitcoina. Transakcja wydaje istniejące wyjścia i tworzy nowe. Każde wyjście określa reguły wydawania zawartych w nim środków.
+
+    Inteligentne kontrakty mogą wykorzystywać te reguły do escrow, płatności cyklicznych lub ograniczeń co do tego, dokąd środki mogą trafić.
+
+    ### Tokeny i aplikacje
+
+    CashTokens wprowadza natywne tokeny zamienne i tokeny niewymienne (NFT). Mogą one reprezentować aktywa, pokwitowania lub stan aplikacji, a kontrakty BCH mogą z nich korzystać. Emisja tokena nie zmienia podaży BCH.
+
+    CashScript daje programistom język wyższego poziomu do pisania takich kontraktów. Razem narzędzia te pozwalają tworzyć usługi płatnicze, aplikacje tokenowe i zdecentralizowane finanse w bazowym łańcuchu BCH.
+privacy:
+  title: Prywatność wtedy, gdy ją wybierzesz
+  text: |-
+    Łańcuch bloków BCH jest publiczny. CashFusion to opcjonalne narzędzie, które łączy płatności wielu użytkowników we wspólne transakcje, przez co trudniej powiązać monety z ich poprzednimi właścicielami. Przez cały czas zachowujesz kontrolę nad swoimi środkami.
+
+    Prywatność zależy od narzędzi, które wybierzesz, i od tego, jak ich używasz.
+
+    ### Badania nad prywatnością
+
+    Dowody z wiedzą zerową pozwalają zweryfikować, że transakcja jest zgodna z regułami, bez ujawniania informacji, których dotyczy. Eksperymentalne płatności ekranowane (shielded) doczekały się wersji zapoznawczych w sieci głównej.
+
+    ### Bezpieczeństwo postkwantowe
+
+    Projekty takie jak Quantumroot pracują nad skarbcami zaprojektowanymi tak, by oprzeć się atakom kwantowym. Badacze pracują też nad prywatnością odporną na ataki kwantowe. Samo użycie dowodu z wiedzą zerową nie przesądza o tym, że system jest odporny na ataki kwantowe.
+upgrades:
+  title: Sieć, która stale się doskonali
+  text: |-
+    Bitcoin Cash działa w rocznym cyklu aktualizacji, których zwykłym terminem jest 15 maja. Zmiany powstają w sposób otwarty, w ramach Cash Improvement Proposals (CHIPs), i przed aktywacją przechodzą przegląd techniczny, konsultacje z interesariuszami i testy.
+
+    Harmonogram daje firmom i zespołom tworzącym oprogramowanie czas na przygotowanie. Aktualizację można pominąć, jeśli żadna zmiana nie jest gotowa.
+
+    ### Co zmieniły ostatnie aktualizacje?
+
+    2023 — Natywne tokeny.
+
+    2024 — Adaptacyjny limit rozmiaru bloku.
+
+    2025 — Ulepszone limity zasobów kontraktów i arytmetyka wysokiej precyzji.
+
+    2026 — Ograniczone pętle, funkcje wielokrotnego użytku, operacje bitowe i Pay to Script.
+
+    Zmiany te poszerzają możliwości aplikacji, zachowując kontrolę nad zasobami potrzebnymi do walidacji transakcji.
+fasterblocks:
+  title: Jednominutowe bloki w maju 2027 roku
+  text: |-
+    15 maja 2027 roku to planowana data aktywacji aktualizacji Faster Blocks, znanej jako FABLOUS.
+
+    Przyjęta aktualizacja ma skrócić średni czas między blokami z dziesięciu minut do jednej minuty.
+
+    ### Co się zmieni dla użytkowników?
+
+    Płatności wymagające potwierdzenia czekałyby na nie średnio krócej. Większe transfery zbierałyby potwierdzenia częściej, a użytkownicy konkurujący o aktualizację tego samego kontraktu mogliby szybciej ponowić próbę. Płatność przyjęta już przy kasie mogłaby też szybciej uzyskać pierwsze potwierdzenie.
+
+    ### Co się zmieni dla serwisów?
+
+    Każdy blok reprezentowałby mniej proof-of-work, dlatego serwisy sprawdzą, ilu potwierdzeń wymagają. Aktualizacja zachowuje limit podaży 21 milionów BCH i zamierzony harmonogram emisji.
+using:
+  title: Korzystanie z Bitcoin Cash
+  text: |-
+    Portfel BCH pozwala odbierać i wysyłać płatności. W portfelu niepowierniczym (self-custody) to ty kontrolujesz klucze potrzebne do wydawania swoich środków.
+
+    Ludzie używają BCH, by płacić sprzedawcom, którzy go przyjmują, wysyłać pieniądze innym, otrzymywać wynagrodzenie za pracę i korzystać z aplikacji. Wiele natywnych portfeli Bitcoin Cash obsługuje tokeny i inteligentne kontrakty oraz może łączyć się ze zdecentralizowanymi aplikacjami (dApps).
+
+    Zacznij od wyboru portfela i dowiedz się, jak zrobić jego kopię zapasową.

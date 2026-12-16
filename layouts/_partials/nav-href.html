@@ -1,0 +1,10 @@
+{{- /* Returns the address of an entry of data/navigation.yaml: other sites and
+       static files stay as they are, pages get the current language. */ -}}
+{{- $href := .url -}}
+{{- if hasPrefix $href "http" -}}
+{{- else if .static -}}
+	{{- $href = relURL (strings.TrimPrefix "/" $href) -}}
+{{- else -}}
+	{{- $href = relLangURL (strings.TrimPrefix "/" $href) -}}
+{{- end -}}
+{{- return $href -}}

@@ -1,0 +1,17 @@
+{{- /* Returns the sections of the About page (data/about.yaml), with their title
+       and body in the current language when lang/<language>/about.yaml has
+       them under "sections". */ -}}
+{{- $own := dict -}}
+{{- with index hugo.Data.lang site.Language.Lang -}}
+	{{- with .about }}{{ with .sections }}{{ $own = . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- $sections := slice -}}
+{{- range hugo.Data.about -}}
+	{{- $section := . -}}
+	{{- with index $own .id -}}
+		{{- with .title }}{{ $section = merge $section (dict "title" .) }}{{ end -}}
+		{{- with .body }}{{ $section = merge $section (dict "body" .) }}{{ end -}}
+	{{- end -}}
+	{{- $sections = $sections | append $section -}}
+{{- end -}}
+{{- return $sections -}}

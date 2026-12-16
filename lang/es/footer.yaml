@@ -1,13 +1,6 @@
 ---
-individuals: Individuos
-wallets: Carteras
-exchanges: Sitios de Cambio
-explorers: Explorers
+explorers: Exploradores
 developers: Desarrolladores
-nodes: Nodos
-libraries: Herramientas para desarrolladores
-resources: Recursos
-media: Kit de Medios
-github: Repo GitHub
-tools: Conversión CashAddr
+community: Comunidad
 tools-tools: Herramientas
+third-party-note: "%s no opera ninguno de estos servicios. Revisamos cada uno antes de incluirlo, pero no podemos garantizar su seguridad."

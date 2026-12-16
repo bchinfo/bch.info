@@ -9,3 +9,8 @@ consensus: Consenso
 activated: Attivato
 tags: Tag
 error: Nessun CHIP trovato per i tag selezionati.
+process: Un processo consigliato è disponibile qui.
+values:
+  "yes": "Sì"
+  "no": "No"
+  pending: In attesa

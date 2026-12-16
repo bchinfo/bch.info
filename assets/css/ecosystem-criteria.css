@@ -1,0 +1,19 @@
+/* Page-scoped editorial criteria; shared directory styling is unchanged. */
+.ecosystem-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px var(--pad);
+}
+.ecosystem-selection > p,
+.ecosystem-selection__body { max-width: 850px; line-height: 1.6; }
+.ecosystem-selection__criteria summary {
+  width: fit-content;
+  padding: 8px 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+.ecosystem-selection__criteria summary:hover { color: var(--green-text); }
+.ecosystem-selection__body { display: flex; flex-direction: column; gap: 12px; padding-top: 8px; }
+.ecosystem-selection__body ul { display: flex; flex-direction: column; gap: 10px; padding-left: 24px; list-style: disc; }
+.ecosystem-selection__body li { padding-left: 2px; }

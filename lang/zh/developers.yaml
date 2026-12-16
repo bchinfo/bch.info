@@ -1,8 +1,81 @@
 ---
-sub: 软件库和 SDK
+sub: 开始构建应用，研究 Bitcoin Cash。
+thanks-prefix: 感谢
+thanks-suffix: 以及上面所列工具的各位贡献者。
+resource-notice: 使用任何工具或软件库之前，请查看其最新文档、维护状态和兼容性。部分资源可能已经过时或被弃用。在动用真实资金之前，请遵循安全开发规范，审查依赖项，并进行充分测试。
+start-title: 入门
+start-text: 从一笔简单的支付开始。一笔 BCH 交易会花费已有的未花费交易输出（UTXO），并为收款方和找零创建新的输出。输入金额与输出金额之差，用来支付交易手续费。
+start-practice: 动手做一个小例子：创建一个收款地址，找到一个测试用的 UTXO，构造并签名一笔支付，然后在 Chipnet 上广播并查看结果。测试用的密钥要与存有真实资金的钱包分开。
+start-tools: 测试网络与工具
+start-cashscript: 开始用 CashScript 构建
+evm-title: 来自 Ethereum 或其他 EVM 链？
+evm-concern: 开发关注点
+evm-bch: BCH / UTXO 模型
+evm-ethereum: Ethereum / EVM 模型
+evm-spending: 花费资金
+evm-spending-bch: 选择已有的输出并创建新的输出，包括找零。
+evm-spending-ethereum: 从带有余额和随机数（nonce）的账户发出交易。
+evm-execution: 合约执行
+evm-execution-bch: 脚本验证拟议的交易是否可以花费某个输出。
+evm-execution-ethereum: 合约执行时可以更新持久化存储，并调用其他合约。
+evm-state: 应用状态
+evm-state-bch: 通过新的输出把状态向前传递；限制条款可以约束这些输出。
+evm-state-ethereum: 更新保存在合约存储中的应用状态。
+evm-takeaway: 在 BCH 上，要先设计交易及其输入和输出。语法看着熟悉，并不代表 EVM 合约可以直接移植；请重新审视它在状态、授权和交易构建方面的假设。
+evm-references: 对比参考
+evm-accounts: Ethereum 账户
+evm-transactions: 交易
+evm-vm: EVM
+libraries-title: 软件库与文档
+libraries-text: 按用途选择工具。钱包 SDK、交易原语、调试环境和区块链服务，解决的是应用中不同部分的问题。
+libraries-wallets: 选择用户钱包支持的集成方式。WalletConnect for BCH 用于请求地址和签名；CashConnect 使用模板化操作；WizardConnect 支持 HD 钱包会话；XO Stack 负责在参与方之间协调交易。在请求用户批准之前，请检查网络、所请求的权限、交易的输入和输出，以及由谁负责签名。
+libraries-more: 更多软件库、SDK 和服务见“生态”页面
+contracts-text: 开发 BCH 去中心化应用（dapp），可以从 CashScript 入手。先定义花费输出的条件，再构建满足这些条件的交易。把由脚本强制执行的花费规则与应用界面分开。限制条款可以约束交易的输出并把状态向前传递，但应用所需的授权规则仍然必不可少。
+contracts-more: 更多合约工具
+contracts-limitations: SolidCash 的源代码与局限
+nodes-title: 节点软件
+nodes-text: 全节点实现负责验证 BCH 的共识规则。托管式节点 API 和索引器让数据访问更方便，但各有其信任和可用性方面的前提。当前版本和升级要求，请以各项目的官方来源为准。
+protocol-title: 协议与 CHIPs
+protocol-text: 通过规范和 Cash 改进提案研究协议规则和提议中的升级。要分清提案与已激活的规则，并查阅最新的节点文档，了解激活日期和兼容性。
 aio: 全功能
 data: 数据及工具箱
-bc: Network
+bc: 网络
 smart-contracts: 智能合约
-tokens: Tokens
+tokens: 代币
 rest: REST APIs
+start-lab: 练习一笔交易
+start-glossary: 开发者术语表
+start-essentials: 掌握基础知识
+libraries-group-libraries: 软件库
+libraries-group-middleware: 中间件与链上数据
+libraries-group-reference: 调试与参考
+libraries-group-wallets: 钱包连接
+libraries-infrastructure: 自行运营基础设施时，RPC 访问不要对外公开，用 TLS 保护公开连接，监控节点和索引的同步情况，并对照网络升级核对软件版本。
+libraries-infrastructure-link: 基础设施指南
+libraries-wallets-link: 钱包连接指南
+contracts-testing: 既要测试花费成功的情况，也要测试应被拒绝的情况，包括签名、时间锁、代币处理和状态转换。对照目标网络的规则，检查脚本大小和 VM 资源限制。
+contracts-script: 脚本与限制条款
+contracts-examples: 合约示例与 SDK 工作流程
+contracts-vm-limits: VM 限制
+reference-opcodes: CashVM 操作码参考
+reference-opcodes-desc: 操作码行为、栈效果和 VM 限制。
+reference-tokens: CashTokens 文档
+reference-tokens-desc: 代币原语、元数据和规范。
+essential-1-title: 密钥与地址
+essential-1-text: 了解私钥、钱包备份和派生路径。检查 CashAddr 前缀，以及客户端实际连接的是哪个网络。
+essential-1-link: 钱包与地址
+essential-2-title: 钱包同步
+essential-2-text: 发现收款地址和找零地址，跟踪 UTXO，并在重新连接或发生链重组之后核对更新。
+essential-2-link: 钱包同步
+essential-3-title: 交易与签名
+essential-3-text: 明确地构建输入、输出、找零和手续费。检查签名所承诺的数据，并对照提供资金的输出验证脚本。
+essential-3-link: 交易与 CashVM
+essential-4-title: CashTokens 与元数据
+essential-4-text: 构造输出和找零时，要保留代币数量和 NFT。代币元数据要与链上的类别和数量分开验证。
+essential-4-link: CashTokens 与 BCMR
+essential-5-title: 支付生命周期
+essential-5-text: 广播、被内存池接受和得到确认是三种不同的状态。要处理相互冲突的花费和链重组；未确认的支付不是最终的。
+essential-5-link: 网络与确认
+essential-6-title: 隐私
+essential-6-text: 公开的交易可能把地址和 UTXO 关联起来。想一想你的钱包服务器能观察到什么，避免不必要的地址重复使用，并了解 reusable payment codes 和 CashFusion 的局限。
+essential-6-link: 隐私

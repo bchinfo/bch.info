@@ -1,14 +1,19 @@
 ---
 title: Exchange
 sub: Compra Bitcoin Cash
-recommended: Exchange consigliati
-kraken:
-  desc: Kraken opera in Nord America e in Europa.
-  btn: Visita Kraken
-coinbase:
-  desc: Compra Bitcoin Cash dal Nord America, Europa, Australia, Singapore e altro ancora.
-  btn: Visita Coinbase
-coinex:
-  desc: Converti qualsiasi criptovaluta in Bitcoin Cash ovunque ti trovi.
-  btn: Visita Coinex
-more: Altri exchange
+guide: Oltre 100 exchange in tutto il mondo supportano Bitcoin Cash. Il nostro elenco di exchange è una selezione curata e non è esaustivo. Confronta i servizi disponibili nel tuo paese, le loro commissioni, i metodi di pagamento e le regole di prelievo. Quando prelevi, scegli Bitcoin Cash (BCH) nativo e verifica l'indirizzo di ricezione. Un conto su un exchange e un portafoglio di cui detieni tu le chiavi prevedono forme di custodia diverse.
+full-list-start: Per un elenco completo,
+full-list-link: clicca qui
+full-list-end: (non verificato da questo sito).
+search: Cerca exchange per nome
+type: Tipo
+none: Nessun exchange corrisponde a questi filtri.
+centralized:
+  title: Exchange centralizzati
+  sub: Apri un conto e fai trading, spesso con la tua valuta locale
+swap:
+  title: Servizi di swap
+  sub: Scambia un'altra criptovaluta con BCH
+p2p:
+  title: Exchange peer-to-peer
+  sub: Scambia direttamente con altre persone

@@ -1,13 +1,6 @@
 ---
-individuals: Utenti
-wallets: Portafogli
-exchanges: Exchange
 explorers: Explorer
 developers: Sviluppatori
-nodes: Nodi
-libraries: Strumenti per sviluppatori
-resources: Risorse
-media: Media kit
-github: Repo GitHub
-tools: Conversione CashAddr
+community: Link della community
 tools-tools: Strumenti
+third-party-note: "%s non gestisce nessuno di questi servizi. Li esaminiamo uno per uno prima di inserirli in elenco, ma non possiamo garantirne la sicurezza."

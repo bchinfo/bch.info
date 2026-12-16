@@ -1,0 +1,103 @@
+title: Qu'est-ce que Bitcoin Cash ?
+sub: Les fondements monétaires de Bitcoin, développés pour les paiements du quotidien et la monnaie programmable.
+intro: Bitcoin Cash (BCH) est une monnaie numérique pair-à-pair. Vous pouvez la détenir vous-même et l'envoyer directement à une autre personne. Elle associe la masse monétaire limitée de Bitcoin et sa conception fondée sur la preuve de travail à des paiements peu coûteux, une capacité de transaction croissante et des applications qui fonctionnent sur la même blockchain.
+monetary:
+  title: Les fondements monétaires de Bitcoin
+  text: |-
+    Bitcoin Cash et Bitcoin partagent le même bloc de genèse, le premier bloc miné en 2009. Ils partagent le même historique de transactions jusqu'à la scission du réseau en août 2017. Aujourd'hui, BCH et BTC ont des réseaux et des prix de marché distincts.
+
+    ### Masse monétaire et émission
+
+    21 millions de BCH, c'est le maximum qui pourra jamais être émis.
+
+    Tous les 210 000 blocs (environ quatre ans), le nombre de nouvelles pièces que les mineurs gagnent par bloc est divisé par deux.
+
+    Chaque BCH se divise en 100 millions de satoshis, ce qui permet de posséder ou de dépenser une petite fraction de pièce.
+
+    ### Comment la preuve de travail sécurise la chaîne
+
+    Bitcoin Cash utilise le modèle de preuve de travail SHA-256 de Bitcoin, qui a fait ses preuves. Les mineurs rassemblent des transactions dans un bloc candidat et hachent son en-tête de façon répétée, en modifiant une valeur à chaque essai, jusqu'à ce que le résultat respecte la cible de difficulté du réseau.
+
+    Les autres nœuds peuvent rapidement contrôler la preuve et vérifier que le bloc respecte les règles. Lorsque des chaînes valides sont en concurrence, les nœuds suivent celle qui cumule le plus de travail. Réécrire un paiement antérieur oblige à refaire le travail de son bloc et à rattraper le travail ajouté depuis.
+
+    ### Comment les mineurs sont rémunérés
+
+    Les mineurs gagnent des BCH nouvellement émis (la subvention de bloc) et les frais de transaction. À mesure que la subvention diminue, les frais jouent un rôle plus important dans le financement du minage. À terme, la subvention prendra fin et les mineurs ne gagneront plus que les frais.
+scaling:
+  title: Conçu pour grandir avec l'usage
+  text: |-
+    Pour que la monnaie serve aux achats du quotidien, il faut de la place pour effectuer des transactions. Bitcoin Cash développe sa blockchain de base pour qu'elle prenne directement en charge davantage d'activité, dans le but de garder les paiements abordables à mesure que l'usage augmente.
+
+    ### Comment la capacité des blocs s'ajuste
+
+    Depuis 2024, l'algorithme adaptatif de limite de taille des blocs (Adaptive Blocksize Limit Algorithm, ABLA) se sert de la taille des blocs déjà minés pour ajuster la taille de bloc autorisée.
+
+    32 Mo, c'est la valeur minimale de la limite de taille des blocs. Les mineurs peuvent produire des blocs plus petits.
+
+    La limite peut monter en cas d'activité soutenue et redescendre vers son minimum quand la demande faiblit. Cette règle remplace les relèvements manuels répétés et limite la vitesse à laquelle les exigences pesant sur l'infrastructure du réseau peuvent croître. Les frais et le rythme des transactions peuvent tout de même varier.
+programmable:
+  title: De la monnaie programmable sur la même chaîne
+  text: |-
+    Bitcoin Cash utilise le modèle des sorties de transaction non dépensées (UTXO) de Bitcoin. Une transaction dépense des sorties existantes et en crée de nouvelles. Chaque sortie fixe les règles selon lesquelles ses fonds peuvent être dépensés.
+
+    Les smart contracts peuvent s'appuyer sur ces règles pour le séquestre, les paiements récurrents ou des restrictions sur la destination des fonds.
+
+    ### Jetons et applications
+
+    CashTokens ajoute des jetons fongibles et des jetons non fongibles (NFT) natifs. Ils peuvent représenter des actifs, des reçus ou l'état d'une application, et les contrats BCH peuvent les utiliser. Émettre un jeton ne modifie pas la masse monétaire de BCH.
+
+    CashScript offre aux développeurs un langage de plus haut niveau pour écrire ces contrats. Ensemble, ces outils permettent des services de paiement, des applications de jetons et de la finance décentralisée sur la chaîne de base de BCH.
+privacy:
+  title: La confidentialité quand vous la choisissez
+  text: |-
+    La blockchain de BCH est publique. CashFusion est un outil facultatif qui combine les paiements de plusieurs utilisateurs dans des transactions communes, ce qui rend plus difficile de relier des pièces à leurs propriétaires précédents. Vous gardez le contrôle de vos fonds du début à la fin.
+
+    La confidentialité dépend des outils que vous choisissez et de la façon dont vous les utilisez.
+
+    ### Recherche sur la confidentialité
+
+    Les preuves à divulgation nulle de connaissance permettent de vérifier qu'une transaction respecte ses règles tout en gardant privées les informations sous-jacentes. Des paiements blindés expérimentaux sont disponibles en avant-première sur le réseau principal (mainnet).
+
+    ### Sécurité post-quantique
+
+    Des projets comme Quantumroot explorent des coffres-forts conçus pour résister aux attaques quantiques. Des chercheurs explorent aussi une confidentialité résistante aux attaques quantiques. Le recours à une preuve à divulgation nulle de connaissance ne suffit pas, à lui seul, à établir qu'un système est sûr face aux attaques quantiques.
+upgrades:
+  title: Un réseau qui continue de s'améliorer
+  text: |-
+    Bitcoin Cash suit un cycle de mise à jour annuel, qui vise normalement le 15 mai. Les changements sont élaborés ouvertement au moyen de Cash Improvement Proposals (CHIPs), avec revue technique, consultation des parties prenantes et tests avant l'activation.
+
+    Ce calendrier laisse aux entreprises et aux équipes logicielles le temps de se préparer. Une mise à jour peut être sautée si aucun changement n'est prêt.
+
+    ### Qu'ont changé les mises à jour récentes ?
+
+    2023 — Jetons natifs.
+
+    2024 — Limite adaptative de taille des blocs.
+
+    2025 — Limites de ressources des contrats améliorées et arithmétique de haute précision.
+
+    2026 — Boucles bornées, fonctions réutilisables, opérations bit à bit et Pay to Script.
+
+    Ces changements élargissent ce que les applications peuvent faire tout en préservant les contrôles sur les ressources nécessaires à la validation des transactions.
+fasterblocks:
+  title: Des blocs d'une minute en mai 2027
+  text: |-
+    Le 15 mai 2027 est la date d'activation prévue de la mise à jour Faster Blocks, connue sous le nom de FABLOUS.
+
+    La mise à jour acceptée est conçue pour ramener le délai moyen entre les blocs de dix minutes à une minute.
+
+    ### Qu'est-ce qui change pour les utilisateurs ?
+
+    Les paiements qui ont besoin d'une confirmation attendraient moins longtemps en moyenne. Les transferts importants accumuleraient des confirmations plus fréquemment, et les utilisateurs en concurrence pour mettre à jour un même contrat pourraient réessayer plus tôt. Un paiement déjà accepté en caisse pourrait aussi obtenir sa première confirmation plus tôt.
+
+    ### Qu'est-ce qui change pour les services ?
+
+    Chaque bloc représenterait moins de preuve de travail ; les services réexamineront donc le nombre de confirmations qu'ils exigent. La mise à jour préserve la limite de 21 millions de BCH et le calendrier d'émission prévu.
+using:
+  title: Utiliser Bitcoin Cash
+  text: |-
+    Un portefeuille BCH vous permet de recevoir et d'envoyer des paiements. Avec un portefeuille en auto-garde, vous contrôlez les clés nécessaires pour dépenser vos fonds.
+
+    On utilise le BCH pour payer les commerçants qui l'acceptent, envoyer de l'argent à d'autres personnes, être payé pour son travail et interagir avec des applications. De nombreux portefeuilles Bitcoin Cash natifs prennent en charge les jetons et les smart contracts et peuvent se connecter à des applications décentralisées (dApps).
+
+    Commencez par choisir un portefeuille et par apprendre à le sauvegarder.

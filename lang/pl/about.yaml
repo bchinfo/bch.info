@@ -1,0 +1,141 @@
+title: Argumenty za Bitcoin Cash
+sections:
+  history:
+    title: 'Próby ognia: dlaczego BCH istnieje?'
+    body: >-
+      <p>W 2017 roku programiści Core zdusili BTC. Odmówili mu przepustowości, której potrzebowali jego użytkownicy,
+      przez co stał się drogi, powolny i zawodny. Nie zgodziliśmy się na to i tak narodził się BCH.</p>
+      <p>W 2018 roku dobrze finansowany zespół próbował sprowadzić nas na drogę przechowywania danych zamiast pieniądza,
+      uległości wobec regulacji zamiast wolności, efektownych liczb zamiast niezawodności, i podjął w tej sprawie
+      próbę ataku mocą obliczeniową. Nie ustąpiliśmy. Odeszli jako BSV.</p>
+      <p>W 2020 roku główny programista większościowej implementacji próbował zagarnąć nagrody za wydobycie dla własnego
+      zespołu, łamiąc neutralność BCH. Zjednoczyliśmy wszystkich pozostałych i nie ustąpiliśmy. Odeszli jako XEC.</p>
+      <p>W 2022 roku wielu z nas dało się skusić obietnicy, że wystarczy po prostu doczepić inteligentne kontrakty EVM
+      jako drugą warstwę. Próba była lekkomyślna i niebezpieczna, więc poszła z dymem. Główny łańcuch BCH przyjął
+      wszystkich z powrotem, na prostą i wąską ścieżkę odpowiedzialnych, niezawodnych ulepszeń.</p>
+      <p>Te próby nas poraniły. Ale też ukształtowały to, kim dziś jesteśmy. BCH to jedyna duża kryptowaluta, która
+      przetrwała wyzwania społeczne, na które inne podobno są odporne. Wszyscy inni składają obietnice, my jesteśmy
+      sprawdzeni.</p>
+  scaling:
+    title: Dotrzeć do każdego, tanio i bezpiecznie
+    body: >-
+      <p>W kwestii skalowania nie wybraliśmy ani drogi duszących, małych limitów bloku, ani niebezpiecznego podejścia
+      „dowolny rozmiar, w dowolnej chwili, bez względu na koszty”, które czasem się nam zarzuca.</p>
+      <p>Wybraliśmy odpowiedzialne skalowanie rozmiaru bloku,
+      <a href="https://gitlab.com/0353F40E/ebaa" target="_blank" rel="noopener">zgodnie z historią rzeczywistego użycia,
+      w tempie, za którym infrastruktura jest w stanie nadążyć</a>. Nasz czołowy programista stworzył
+      <a href="https://fulcrumserver.org/" target="_blank" rel="noopener">wysokowydajny indekser</a>, który w duchu
+      open source służy dziś także poza BCH. Nie wierzymy w fałszywy dylemat, według którego służenie wszystkim musi
+      odbywać się kosztem bezpieczeństwa lub decentralizacji.</p>
+  tools:
+    title: 'Script i tokeny: narzędzia, które uwalniają od pośredników'
+    body: >-
+      <p>Nie potrzebujesz scentralizowanej drugiej warstwy ani wiązania się z innym łańcuchem, żeby korzystać z potężnych
+      inteligentnych kontraktów. Mamy <a href="https://cashscript.org/" target="_blank" rel="noopener">narzędzia</a>
+      natywne dla naszej architektury UTXO.
+      <a href="https://gitlab.com/GeneralProtocols/research/chips/-/blob/master/CHIP-2021-02-Add-Native-Introspection-Opcodes.md" target="_blank" rel="noopener">Niektóre</a>
+      z naszych <a href="https://github.com/bitjson/bch-functions" target="_blank" rel="noopener">aktualizacji</a>
+      pozwalają nam stawać jak równy z równym z wieloma najpotężniejszymi platformami inteligentnych kontraktów.</p>
+      <p>Nie potrzebujesz wymyślnych drugich warstw, powierników ani karkołomnych sztuczek w Script, żeby tworzyć
+      własne tokeny. Mamy je <a href="https://cashtokens.org/" target="_blank" rel="noopener">natywnie</a>. Dzięki
+      swojej prostocie i wydajności nadają się też jako część zestawu narzędzi do inteligentnych kontraktów.</p>
+      <p>Na innych łańcuchach często widać wybór między dwiema skrajnościami: być bardzo konserwatywnym i zepchnąć
+      wiele zastosowań na pośredników albo lekkomyślnie wdrażać każdy trend, by w efekcie poświęcić kluczowe zalety.
+      My starannie wytyczamy rozsądne, odpowiedzialne ścieżki rozwoju, które ograniczają do minimum potrzebę opuszczania
+      przez naszych użytkowników niepowierniczego łańcucha. Przyszedłeś tu, żeby uciec od pośredników, więc nie
+      powinieneś utknąć z innym ich zestawem.</p>
+  smooth-money:
+    title: Pieniądz bez zgrzytów
+    body: >-
+      <p>Żadna kwestia nie wybijała się podczas rozłamu BCH z BTC bardziej niż opłaty transakcyjne: nie godziliśmy
+      się na wysokie i nieprzewidywalne opłaty, które były naturalnym skutkiem bardzo niskiego limitu rozmiaru bloku.</p>
+      <p>Z czasem przerodziło się to w ogólniejszą postawę: powinniśmy ułatwiać życie naszym użytkownikom, czasem
+      poprzez zmiany <a href="https://gitlab.com/0353F40E/fablous" target="_blank" rel="noopener">konsensusowe</a>
+      i <a href="https://github.com/softwareverde/bitcoin-cash-chips/blob/master/unconfirmed-transaction-chain-limit.md" target="_blank" rel="noopener">quasi-konsensusowe</a>
+      oraz dodatkowe <a href="https://upgradespecs.bitcoincashnode.org/dsproof/" target="_blank" rel="noopener">przekazywane</a>
+      informacje.</p>
+  reliable:
+    title: Niezawodny fundament, na którym można budować
+    body: >-
+      <p>Przeszliśmy przez te próby i wyciągnęliśmy z nich wnioski, a efektem jest stabilny
+      <a href="https://gitlab.com/im_uname/cash-improvement-proposals/-/blob/master/CHIPs.md" target="_blank" rel="noopener">proces</a>
+      aktualizacji. Planujemy teraz aktualizacje raz w roku, w przewidywalnym terminie, zobowiązujemy się do nich
+      z sześciomiesięcznym wyprzedzeniem, by dać dużo czasu na opinie i testy, a budując wśród interesariuszy konsensus
+      wokół tego zobowiązania, stawiamy na przejrzystość.</p>
+      <p>Nikogo nie powinny już nigdy zaskoczyć niespodziewany chaos i rozłamy.</p>
+  legacy:
+    title: Dziedzictwo Satoshiego
+    body: >-
+      <p>Satoshi zostawił nam najlepszy pieniądz, jaki świat kiedykolwiek widział, i zamierzamy dopilnować, żeby
+      tak pozostało.</p>
+      <p>Monet będzie zawsze tylko 21 milionów, emitowanych według pierwotnego harmonogramu Satoshiego. Nie ma dobrego
+      pieniądza, jeśli jego podaż można dowolnie zmieniać.</p>
+      <p>Zachowamy proof-of-work, nawet gdy inne modne mechanizmy konsensusu przychodzą i odchodzą. PoW sprawił,
+      że bitcoin pozostał otwarty dla każdego bez pytania o pozwolenie i neutralny na wszystkich poziomach, i przy
+      tym zostajemy.</p>
+      <p>BCH odziedziczył łańcuch własności monet sięgający aż do bloku genezy Satoshiego, w którym każdy pojedynczy
+      sat został wykopany i jest dowodliwie neutralny. Społeczność z wielkim trudem odparła próbę przekierowania
+      części z nich i pozostaniemy czujni.</p>
+      <p>Wierzymy, że to my najlepiej dbamy o to, by dziedzictwo Satoshiego pozostało żywe. Ty też możesz dołączyć:
+      wystarczy pobrać <a href="/wallets/">portfel</a>, to takie proste.</p>
+      <h3 id="mission">Misja Satoshiego</h3> <p>Bitcoin zaczął się od praktycznego pytania: dlaczego zapłacenie komuś
+      przez internet miałoby wymagać, by między wami stała instytucja finansowa?</p> <p>Odpowiedzią Satoshiego
+      Nakamoto była forma elektronicznej gotówki, którą ludzie mogliby sami przechowywać i wysyłać. Whitepaper
+      przedstawił jej projekt. E-maile i wpisy Satoshiego na forum, zebrane później w The Book of Satoshi, wyjaśniają
+      stojącą za nim ambicję: pieniądz, który mógłby dotrzeć do ludzi na całym świecie bez oddawania władzy
+      centralnemu operatorowi.</p> <h4>Pieniądze, które wysyłasz bezpośrednio</h4> <figure><blockquote
+      cite="/bitcoin.pdf"><p>„Potrzebny jest elektroniczny system płatności oparty na dowodzie kryptograficznym, a nie
+      na zaufaniu”</p></blockquote><figcaption><a href="/bitcoin.pdf" target="_blank" rel="noopener">Satoshi Nakamoto
+      · Whitepaper Bitcoina, rozdział 1 · 2008</a></figcaption></figure> <p>Fizyczną gotówką możesz zapłacić drugiej
+      osobie, po prostu ją wręczając. Płatności online zwykle wymagają, by bank lub firma płatnicza prowadziły
+      rachunki, zatwierdzały przelew i rozstrzygały spory.</p> <p>Bitcoin wprowadził inny sposób ustalania własności i
+      zapobiegania dwukrotnemu wydaniu tych samych pieniędzy. Ludzie mogli kontrolować swoje środki za pomocą kluczy
+      kryptograficznych, a wspólna sieć sprawdzała transakcje.</p> <p>Whitepaper wyjaśniał też, dlaczego ma to
+      znaczenie dla małych płatności. Pośrednicy generują koszty, a te koszty mogą sprawić, że skądinąd przydatna
+      transakcja staje się zbyt droga. Codzienne wydatki były częścią problemu, który Bitcoin miał rozwiązać.</p>
+      <h4>Zbudowany, by rosnąć razem ze światem</h4> <figure><blockquote
+      cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>„Istnieje tylko jeden globalny
+      łańcuch”.</p></blockquote><figcaption><a href="https://plan99.net/~mike/satoshi-emails/thread1.html"
+      target="_blank" rel="noopener">Satoshi Nakamoto · E-mail do Mike'a Hearna · 12 kwietnia
+      2009</a></figcaption></figure> <p>Gdy Mike Hearn zapytał, jak Bitcoin poradziłby sobie z użyciem na skalę całej
+      planety, Satoshi opisał sieć, która przerasta wolumen płatności Visy. Spodziewał się, że postęp w mocy
+      obliczeniowej i przepustowości łączy udźwignie ten wzrost.</p> <figure><blockquote
+      cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>„Tak naprawdę nigdy nie natrafia na sufit
+      skalowania”.</p></blockquote><figcaption><a href="https://plan99.net/~mike/satoshi-emails/thread1.html"
+      target="_blank" rel="noopener">Satoshi Nakamoto · E-mail do Mike'a Hearna · 12 kwietnia
+      2009</a></figcaption></figure> <p>Jego odpowiedź traktowała skalowanie jako zadanie inżynierskie, w którym można
+      robić ciągłe postępy. Ambicją była wspólna sieć pieniężna, zdolna przyjmować coraz więcej ludzi w miarę
+      doskonalenia technologii.</p> <h4>Przystępne cenowo płatności</h4> <figure><blockquote
+      cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>„Opłata, na jakiej ustali się rynek, powinna być
+      minimalna”.</p></blockquote><figcaption><a href="https://plan99.net/~mike/satoshi-emails/thread1.html"
+      target="_blank" rel="noopener">Satoshi Nakamoto · E-mail do Mike'a Hearna · 12 kwietnia
+      2009</a></figcaption></figure> <p>Satoshi spodziewał się, że konkurencja między podmiotami przetwarzającymi
+      transakcje utrzyma opłaty na niskim poziomie. Przystępny cenowo dostęp był częścią projektu od samego
+      początku.</p> <h4>Zwykli ludzie mogli brać udział</h4> <figure><blockquote
+      cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>„Projekt pozwala użytkownikom być po prostu
+      użytkownikami”.</p></blockquote><figcaption><a href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank"
+      rel="noopener">Satoshi Nakamoto · 29 lipca 2010 · The Book of Satoshi, rozdział 47</a></figcaption></figure>
+      <p>Ludzie powinni móc wysyłać i odbierać pieniądze bez samodzielnego utrzymywania pełnej infrastruktury.</p>
+      <h4>Bez centralnego strażnika</h4> <figure><blockquote
+      cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>„żadnego centralnego serwera ani zaufanych
+      stron”</p></blockquote><figcaption><a href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank"
+      rel="noopener">Satoshi Nakamoto · 11 lutego 2009 · The Book of Satoshi, rozdział 21 ·
+      Fragment</a></figcaption></figure> <p>To opis niezależności, jakiej chciał Satoshi: ludzie trzymają własne
+      klucze, a transakcje sprawdza sieć, nie centralny podmiot prowadzący rachunki.</p> <h4>Wolność, którą warto
+      budować</h4> <figure><blockquote cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>„zdobyć nowe terytorium
+      wolności na kilka lat”.</p></blockquote><figcaption><a href="https://dplusplus.me/Book_of_Satoshi.pdf"
+      target="_blank" rel="noopener">Satoshi Nakamoto · 7 listopada 2008 · The Book of Satoshi, rozdział 6 ·
+      Fragment</a></figcaption></figure> <p>Satoshi rozumiał, że niezależność napotka opór. Jego odpowiedzią było
+      zbudowanie technologii, która dawała ludziom więcej przestrzeni do swobodnego działania.</p> <h4>Dzieło, które
+      kontynuuje Bitcoin Cash</h4> <p>Społeczność Bitcoin Cash uważa przystępne cenowo, bezpośrednie płatności za
+      sedno tego pierwotnego celu. Sieć pieniężna powinna mieć miejsce dla nowych użytkowników, pozostawać praktyczna
+      przy małych zakupach i pozwalać ludziom zachować kontrolę nad własnymi środkami.</p> <p>To zobowiązanie pomaga
+      zrozumieć rozwój BCH: zwiększanie pojemności w łańcuchu bazowym, zachowanie monetarnych fundamentów Bitcoina
+      oraz dodawanie kontraktów i tokenów, dzięki którym ludzie mogą budować usługi bez automatycznego powierzania
+      środków pośrednikowi.</p> <p>Konkretne aktualizacje BCH to decyzje podejmowane przez jego uczestników, wiele lat
+      po publicznej działalności Satoshiego. Główne pytanie pozostaje jednak praktyczne: czy dzięki temu elektroniczna
+      gotówka staje się bardziej użyteczna, bardziej dostępna i mniej zależna od cudzego pozwolenia?</p>
+      <h4>Przeczytaj oryginalne teksty</h4> <ul><li><a href="/bitcoin.pdf">Whitepaper Bitcoina</a></li><li><a
+      href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">E-mail Satoshiego do
+      Mike'a Hearna</a></li><li><a href="https://www.bookofsatoshi.com/" target="_blank" rel="noopener">The Book of
+      Satoshi</a></li></ul>

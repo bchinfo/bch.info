@@ -1,0 +1,15 @@
+search: 搜索
+search-close: 关闭
+search-results: 搜索结果
+# %s 是访客输入的内容。
+search-none: 没有找到“%s”的相关结果
+search-unavailable: 搜索功能暂时不可用。
+menu: 菜单
+theme: 切换浅色和深色主题
+language: 语言
+new-tab: 在新标签页中打开
+try-now: 立即试用
+copy: 复制
+not-found: 找不到页面
+go-home: 返回首页
+further: 继续学习

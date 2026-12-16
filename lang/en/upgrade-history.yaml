@@ -1,0 +1,15 @@
+# The entries of the page are in data/upgrade_history.yaml. The other languages
+# have them here, under "entries", by the entry's address on the page (its
+# English title in small letters with dashes): each with its "title", and its
+# "summary" and "body" when it has them.
+title: Upgrade History
+sub: Explore the full history of upgrades from 2008 through today and into the future!
+# %s is a year.
+start-from: Start from %s
+details: Details
+kinds:
+  consensus: Consensus Change
+  rollback: Rollback
+  finalization: Finalization
+  standardness: Standardness Change
+  relay: Relay Change

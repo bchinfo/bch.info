@@ -1,14 +1,19 @@
 ---
 title: Sitios de cambio
 sub: Compra Bitcoin Cash
-recommended: Sitios de cambio recomendados
-kraken:
-  desc: Kraken opera en Norte América y Europa.
-  btn: Visita Kraken
-coinbase:
-  desc: Compra Bitcoin Cash en Norte América, Europa, Australia, Singapur y otros.
-  btn: Visita Coinbase
-coinex:
-  desc: Convierte cualquier criptomoneda en Bitcoin Cash desde cualquier lugar.
-  btn: Visita Coinex
-more: Más sitios de cambio
+guide: Más de 100 sitios de cambio en todo el mundo admiten Bitcoin Cash. Nuestra lista de sitios de cambio es una selección curada y no es exhaustiva. Compara los servicios disponibles en tu país, sus comisiones, métodos de pago y reglas de retiro. Al retirar, elige Bitcoin Cash (BCH) nativo y verifica la dirección de recepción. Una cuenta en un sitio de cambio y una cartera cuyas claves guardas tú implican formas de custodia distintas.
+full-list-start: Para ver una lista completa,
+full-list-link: haz clic aquí
+full-list-end: (no verificada por este sitio web).
+search: Busca sitios de cambio por nombre
+type: Tipo
+none: Ningún sitio de cambio coincide con estos filtros.
+centralized:
+  title: Sitios de cambio centralizados
+  sub: Abre una cuenta y opera, a menudo con tu moneda local
+swap:
+  title: Servicios de swap
+  sub: Cambia otra criptomoneda por BCH
+p2p:
+  title: Sitios de cambio entre pares
+  sub: Opera directamente con otras personas

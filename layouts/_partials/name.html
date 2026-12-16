@@ -1,0 +1,11 @@
+{{- /* Returns the translation of an English text written in /data/, or the text
+       itself when there is none. A short text (a menu name, a link, a note) is
+       in lang/<language>/names.yaml, and a line about a wallet, an exchange or
+       another entry of a list is in lang/<language>/descriptions.yaml. */ -}}
+{{- $out := . -}}
+{{- with index hugo.Data.lang site.Language.Lang -}}
+	{{- range slice .names .descriptions -}}
+		{{- with index (. | default dict) $ }}{{ $out = . }}{{ end -}}
+	{{- end -}}
+{{- end -}}
+{{- return $out -}}

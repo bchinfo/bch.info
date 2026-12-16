@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="{{ site.Language.Lang }}">
+	<head>
+		{{ partial "head.html" . }}
+		<meta http-equiv="refresh" content="0; url={{ .Params.redirectTo | relLangURL }}">
+		<meta name="robots" content="noindex, follow">
+	</head>
+	<body>
+		<main>
+			<p><a href="{{ .Params.redirectTo | relLangURL }}">{{ partial "name.html" "Ecosystem" }}</a></p>
+		</main>
+	</body>
+</html>

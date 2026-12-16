@@ -1,0 +1,36 @@
+# Canonical node implementation inventory; hosted APIs belong under infrastructure services.
+---
+- items:
+  - name: Bitcoin Cash Node (BCHN)
+    url: https://bitcoincashnode.org
+    desc: The default node for miners and newcomers looking to run nodes right now.
+    checked: '2026-12-02'
+    review: source-checked
+    sources:
+    - https://bitcoincashnode.org
+    kind: Node implementation
+- items:
+  - name: BCHD
+    url: https://bchd.cash
+    desc: A Go implementation of a BCH full node with developer-facing APIs.
+    checked: '2026-12-02'
+    review: source-checked
+    sources:
+    - https://bchd.cash
+    kind: Node implementation
+  - name: Knuth
+    url: https://kth.cash
+    desc: A C++ BCH full node and development platform with language bindings.
+    checked: '2026-12-02'
+    review: source-checked
+    sources:
+    - https://kth.cash
+    kind: Node implementation
+  - name: Flowee
+    url: https://flowee.org/
+    desc: BCH infrastructure software including the Hub full node and indexing tools.
+    checked: '2026-12-02'
+    review: source-checked
+    sources:
+    - https://flowee.org/
+    kind: Node implementation

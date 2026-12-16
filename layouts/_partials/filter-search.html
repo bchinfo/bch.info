@@ -1,0 +1,5 @@
+{{- /* The search box of a filtered list (the wallets, the ecosystem). "key" is
+       its text in lang/, shown inside the box until something is typed; "list"
+       is the id of the list it filters. */ -}}
+{{- $text := partial "t.html" .key -}}
+<input class="filter-search" type="search" name="query" placeholder="{{ $text }}" aria-label="{{ $text }}" aria-controls="{{ .list }}" autocomplete="off">

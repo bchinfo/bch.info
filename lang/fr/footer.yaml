@@ -1,13 +1,6 @@
 ---
-individuals: Particuliers
-wallets: Portefeuilles
-exchanges: Échanges
 explorers: Explorateurs
 developers: Développeurs
-nodes: Nœuds
-libraries: Outils de développement
-resources: Ressources
-media: Kit de presse
-github: Repo GitHub
-tools: Conversion cashAddr
+community: Liens communautaires
 tools-tools: Outils
+third-party-note: "%s ne gère aucun de ces services. Nous examinons chacun d'eux avant de le référencer, mais ne pouvons pas garantir sa sécurité."

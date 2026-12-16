@@ -1,0 +1,156 @@
+# The sections of the "About Bitcoin Cash" page, in order. The homepage box links
+# to them by "id". Each has a "body" (HTML); "links" are shown under it.
+# A link in a body to a page of this site starts with "/" and has no language
+# in it: layouts/about.html adds the language (but leaves /bitcoin.pdf as it is).
+- id: history
+  title: "Trials of fire: Why does BCH exist?"
+  body: >-
+    <p>In 2017, Core developers strangled BTC. They refused to allow the capacity its users needed, making it
+    expensive, slow and unreliable. We disagreed, and BCH was born.</p>
+    <p>In 2018, a well-funded team tried to take us down a path of data storage over money, of compliance over
+    freedom, of headline numbers over reliability, and attempted a hashing attack over it. We stood our ground.
+    They left as BSV.</p>
+    <p>In 2020, lead developer of the majority implementation tried to capture mining rewards for his own team,
+    breaking BCH's neutrality. We pulled everyone else together, and stood our ground. They left as XEC.</p>
+    <p>In 2022, many of us were pulled into the promise of just bolting on an EVM smart contract as a second
+    layer. The attempt was reckless and unsafe, so it went down in flames. BCH's main chain welcomed everyone
+    back, to the straight and narrow of responsible, reliable improvements.</p>
+    <p>The trials harmed us. But they also shaped who we are today. BCH is the only major coin who has survived
+    social challenges others claim to be resistant against. Everyone else makes promises, we are proven.</p>
+  links:
+    - name: Full upgrade timeline
+      url: /upgrade-history/
+- id: scaling
+  title: Reach everyone, cheaply and safely
+  body: >-
+    <p>When it comes to scaling, we chose neither the path of suffocating small block limits, nor the unsafe
+    "any size, any time, no matter the cost" approach sometimes accused of us.</p>
+    <p>We chose to scale blocksize responsibly,
+    <a href="https://gitlab.com/0353F40E/ebaa" target="_blank" rel="noopener">according to real usage history, at a pace reasonable for infrastructure to catch up</a>.
+    Our prominent developer crafted a <a href="https://fulcrumserver.org/" target="_blank" rel="noopener">high performance indexer</a> that is
+    now serving beyond BCH in the spirit of open source. We do not believe in the false dilemma that serving
+    everyone has to come at the cost of safety or decentralization.</p>
+- id: tools
+  title: "Script and tokens: Tools to free you from middlemen"
+  body: >-
+    <p>You do not need a centralized Layer 2 or be bundled with another chain to use powerful smart contracts.
+    We have <a href="https://cashscript.org/" target="_blank" rel="noopener">tools</a> native to our UTXO architecture.
+    <a href="https://gitlab.com/GeneralProtocols/research/chips/-/blob/master/CHIP-2021-02-Add-Native-Introspection-Opcodes.md" target="_blank" rel="noopener">Some</a>
+    of our <a href="https://github.com/bitjson/bch-functions" target="_blank" rel="noopener">upgrades</a> take us toe-to-toe against many of the
+    most powerful smart contract platforms.</p>
+    <p>You do not need fancy Layer 2s, involve custodians or unwieldy Script hacks to build custom tokens. We
+    have it <a href="https://cashtokens.org/" target="_blank" rel="noopener">natively</a>. Due to its sheer simplicity and efficiency, it is
+    also usable as part of the smart contract toolkit.</p>
+    <p>A common pattern seen at other chains is choosing between two extremes: be very conservative and push
+    many of the usecases to middlemen, or recklessly incorporate every trend only to compromise core
+    advantages. We carefully craft sensible, responsible paths forward that minimize the need for our users to
+    leave the noncustodial chain. You came here to escape middlemen, you shouldn't be stuck with a different
+    set.</p>
+- id: smooth-money
+  title: Smooth money
+  body: >-
+    <p>No other issue stood out more during BCH's split with BTC than transaction fees: We were not fine with
+    high and unpredictable fees, which were natural outcomes of a very limited blocksize limit.</p>
+    <p>That has since evolved into a more generalized attitude: We should make our users' lives easier,
+    sometimes through <a href="https://gitlab.com/0353F40E/fablous" target="_blank" rel="noopener">consensus</a>,
+    <a href="https://github.com/softwareverde/bitcoin-cash-chips/blob/master/unconfirmed-transaction-chain-limit.md" target="_blank" rel="noopener">quasi-consensus</a>
+    changes and additional <a href="https://upgradespecs.bitcoincashnode.org/dsproof/" target="_blank" rel="noopener">relayed</a>
+    information.</p>
+- id: reliable
+  title: A reliable foundation to build on
+  body: >-
+    <p>We went through the trials having learned our lessons, and the result is a stable
+    <a href="https://gitlab.com/im_uname/cash-improvement-proposals/-/blob/master/CHIPs.md" target="_blank" rel="noopener">process</a> for
+    upgrades. We now schedule our upgrades once a year at a predictable time, commit to it six months in
+    advance to give ample time for feedback and testing, and prioritize transparency when we build consensus
+    among stakeholders towards the commitment.</p>
+    <p>Nobody should ever be hit with unexpected chaos and splits again.</p>
+  links:
+    - name: CHIPs
+      url: /chips/
+- id: legacy
+  title: Satoshi's legacy
+  body: >-
+    <p>Satoshi left us with the best money the world had ever seen, and we intend to keep it that way.</p>
+    <p>There will only ever be 21 million coins, released on Satoshi's original schedule. There can be no good
+    money if the supply can be arbitrarily changed.</p>
+    <p>We will keep proof-of-work, even as other fashionable consensus mechanisms come and go. PoW has kept
+    bitcoin permissionless and neutral at all levels, and that's where we are staying.</p>
+    <p>BCH inherited a chain of coin ownership going all the way back to Satoshi's genesis block, where every
+    single sat was mined and provable neutral. The community went through great pains staving off an attempt
+    to redirect some, and we will stay vigilant.</p>
+    <p>We believe we are doing the best job keeping Satoshi's legacy alive. You can join too: Just download a
+    <a href="/wallets/">wallet</a>, it's that easy.</p>
+    <h3 id="mission">Satoshi's Mission</h3>
+    <p>Bitcoin began with a practical question: why should paying someone online require a financial institution
+    to stand between you?</p>
+    <p>Satoshi Nakamoto’s answer was a form of electronic cash that people could hold and send themselves. The
+    whitepaper set out the design. His emails and forum posts, later collected in The Book of Satoshi, explain the
+    ambition behind it: money that could reach people around the world without putting a central operator in
+    charge.</p>
+    <h4>Money you can send directly</h4>
+    <figure><blockquote cite="/bitcoin.pdf"><p>“What is needed is an electronic payment system based on
+    cryptographic proof instead of trust”</p></blockquote><figcaption><a href="/bitcoin.pdf" target="_blank"
+    rel="noopener">Satoshi Nakamoto · Bitcoin whitepaper, section 1 · 2008</a></figcaption></figure>
+    <p>With physical cash, you can pay another person by handing it over. Online payments usually ask a bank or
+    payment company to keep the accounts, approve the transfer and settle disputes.</p>
+    <p>Bitcoin introduced a different way to establish ownership and prevent the same money being spent twice.
+    People could control their funds with cryptographic keys, while a shared network checked transactions.</p>
+    <p>The whitepaper also explained why this mattered for small payments. Intermediaries add costs, and those
+    costs can make an otherwise useful transaction too expensive. Everyday spending was part of the problem
+    Bitcoin set out to solve.</p>
+    <h4>Built to grow with the world</h4>
+    <figure><blockquote cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>“There is only one global
+    chain.”</p></blockquote><figcaption><a href="https://plan99.net/~mike/satoshi-emails/thread1.html"
+    target="_blank" rel="noopener">Satoshi Nakamoto · Email to Mike Hearn · 12 April
+    2009</a></figcaption></figure>
+    <p>When Mike Hearn asked how Bitcoin could cope with planet-wide use, Satoshi described a network growing
+    beyond the payment volumes of Visa. He expected improvements in computing and bandwidth to support that
+    growth.</p>
+    <figure><blockquote cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>“It never really hits a
+    scale ceiling.”</p></blockquote><figcaption><a href="https://plan99.net/~mike/satoshi-emails/thread1.html"
+    target="_blank" rel="noopener">Satoshi Nakamoto · Email to Mike Hearn · 12 April
+    2009</a></figcaption></figure>
+    <p>His answer treated scaling as an engineering task that could keep progressing. The ambition was a shared
+    money network that could welcome more people as the technology improved.</p>
+    <h4>Affordable payments</h4>
+    <figure><blockquote cite="https://plan99.net/~mike/satoshi-emails/thread1.html"><p>“The fee the market would
+    settle on should be minimal.”</p></blockquote><figcaption><a
+    href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">Satoshi Nakamoto ·
+    Email to Mike Hearn · 12 April 2009</a></figcaption></figure>
+    <p>Satoshi expected competition between transaction processors to keep fees low. Affordable access belonged in
+    the design from the beginning.</p>
+    <h4>Ordinary people could participate</h4>
+    <figure><blockquote cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>“The design supports letting users just
+    be users.”</p></blockquote><figcaption><a href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank"
+    rel="noopener">Satoshi Nakamoto · 29 July 2010 · The Book of Satoshi, chapter 47</a></figcaption></figure>
+    <p>People should be able to send and receive money without operating the full infrastructure themselves.</p>
+    <h4>No central gatekeeper</h4>
+    <figure><blockquote cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>“no central server or trusted
+    parties”</p></blockquote><figcaption><a href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank"
+    rel="noopener">Satoshi Nakamoto · 11 February 2009 · The Book of Satoshi, chapter 21 ·
+    Excerpt</a></figcaption></figure>
+    <p>This describes the independence Satoshi wanted: people holding their own keys, with a network checking
+    transactions instead of a central account keeper.</p>
+    <h4>Freedom worth building</h4>
+    <figure><blockquote cite="https://dplusplus.me/Book_of_Satoshi.pdf"><p>“gain a new territory of freedom for
+    several years.”</p></blockquote><figcaption><a href="https://dplusplus.me/Book_of_Satoshi.pdf" target="_blank"
+    rel="noopener">Satoshi Nakamoto · 7 November 2008 · The Book of Satoshi, chapter 6 ·
+    Excerpt</a></figcaption></figure>
+    <p>Satoshi understood that independence would face resistance. His response was to build technology that gave
+    people more room to act freely.</p>
+    <h4>The work Bitcoin Cash carries forward</h4>
+    <p>Bitcoin Cash’s community sees affordable, direct payments as central to this original purpose. A money
+    network should have room for new users, remain practical for small purchases and let people keep control of
+    their funds.</p>
+    <p>That commitment helps explain BCH’s development: growing capacity on the base chain, retaining Bitcoin’s
+    monetary foundations, and adding contracts and tokens that let people build services without automatically
+    handing custody to an intermediary.</p>
+    <p>BCH’s specific upgrades are decisions made by its participants, years after Satoshi’s public involvement.
+    The guiding question is still a practical one: does this make electronic cash more useful, more accessible and
+    less dependent on someone else’s permission?</p>
+    <h4>Read the original writings</h4>
+    <ul><li><a href="/bitcoin.pdf">Bitcoin whitepaper</a></li><li><a
+    href="https://plan99.net/~mike/satoshi-emails/thread1.html" target="_blank" rel="noopener">Satoshi's email to
+    Mike Hearn</a></li><li><a href="https://www.bookofsatoshi.com/" target="_blank" rel="noopener">The Book of
+    Satoshi</a></li></ul>

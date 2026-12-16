@@ -3,12 +3,10 @@
 **/*.swp
 **/*.swap
 
-# NodeJS
-node_modules
-package-lock.json
+# Hugo
+public/
+resources/_gen/
+.hugo_build.lock
 
-# Auto generated files
-dist/
-dist-lang/
-app/static/css/style.css
-README.html
+# Local Netlify folder
+.netlify

@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+{{ with .Content }}<div class="padded prose">{{ . }}</div>{{ end }}
+{{ range where hugo.Data.use_actions "id" .Params.action }}
+<section class="section">
+		{{ with .activities }}
+		<div class="cells">
+			{{ range . }}
+			<article class="cell" id="{{ .id }}">
+				<h2 class="cell__title">{{ range .aliases }}<span id="{{ . }}" aria-hidden="true"></span>{{ end }}{{ partial "t.html" (printf "use.activities.%s.title" .id) }}</h2>
+				<p>{{ partial "t.html" (printf "use.activities.%s.text" .id) }}</p>
+				<div class="link-list">{{ range .links }}{{ partial "resource-link.html" (dict "name" (partial "name.html" .name) "url" .url) }}{{ end }}</div>
+			</article>
+			{{ end }}
+		</div>
+		<div class="padded"><h2>{{ partial "t.html" "use.discover" }}</h2></div>
+		{{ end }}
+		<div class="padded padded--flush"><div class="link-list link-list--grid">
+		{{ range .links }}<a href="{{ partial "nav-href.html" . }}"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener"{{ end }}><span>{{ partial "name.html" .name }}</span>{{ if hasPrefix .url "http" }}{{ partial "ext-icon.html" . }}{{ end }}</a>{{ end }}
+		</div></div>
+	{{ with .closingKey }}<p class="padded">{{ partial "t.html" . }}</p>{{ end }}
+</section>
+{{ end }}
+{{ end }}
+{{ define "scripts" }}{{ if eq .Params.action "use-bitcoin-cash" }}{{ partial "script.html" "js/use-redirect.js" }}{{ end }}{{ end }}

@@ -1,0 +1,16 @@
+- id: all
+  name: All categories
+- id: nodes
+  name: Nodes
+- id: explorers
+  name: Block Explorers
+- id: payments
+  name: Payments & Commerce
+- id: places-to-spend
+  name: Places to Spend
+- id: defi
+  name: DeFi & CashTokens
+- id: tools
+  name: Tools & Infrastructure
+- id: games
+  name: Games & Social
