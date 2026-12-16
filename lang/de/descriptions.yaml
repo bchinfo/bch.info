@@ -152,6 +152,8 @@
   Eine selbstverwahrende mobile Wallet für native BCH-Zahlungen und andere unterstützte Kryptowährungen.
 "A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.":
   Eine selbstverwahrende mobile Wallet zum Senden und Empfangen von BCH neben anderen unterstützten Kryptowährungen.
+"A self-custodial multi-currency wallet with BCH support on mobile and desktop.":
+  Eine selbstverwahrende Multiwährungs-Wallet mit BCH-Unterstützung für Mobilgeräte und Desktop.
 "A self-custodial swap interface that routes native BCH trades across chains.":
   Eine selbstverwahrende Swap-Oberfläche, die native BCH-Trades über mehrere Chains leitet.
 "A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.":

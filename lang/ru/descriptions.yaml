@@ -152,6 +152,8 @@
   Некастодиальный мобильный кошелек для платежей в нативном BCH и других поддерживаемых криптовалютах.
 "A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.":
   Некастодиальный мобильный кошелек для отправки и получения BCH наряду с другими поддерживаемыми криптовалютами.
+"A self-custodial multi-currency wallet with BCH support on mobile and desktop.":
+  Некастодиальный мультивалютный кошелек с поддержкой BCH на мобильных устройствах и компьютере.
 "A self-custodial swap interface that routes native BCH trades across chains.":
   Некастодиальный интерфейс для свопов, который проводит сделки с нативным BCH между цепями.
 "A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.":

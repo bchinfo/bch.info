@@ -152,6 +152,8 @@
   Un portefeuille mobile en auto-garde pour les paiements en BCH natif et d'autres cryptomonnaies prises en charge.
 "A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.":
   Un portefeuille mobile en auto-garde pour envoyer et recevoir du BCH ainsi que d'autres cryptomonnaies prises en charge.
+"A self-custodial multi-currency wallet with BCH support on mobile and desktop.":
+  Un portefeuille multidevise en auto-garde, avec prise en charge de BCH sur mobile et ordinateur.
 "A self-custodial swap interface that routes native BCH trades across chains.":
   Une interface de swap en auto-garde qui achemine les échanges de BCH natif entre plusieurs chaînes.
 "A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.":
