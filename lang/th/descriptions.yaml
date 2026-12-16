@@ -152,6 +152,8 @@
   กระเป๋ามือถือแบบ self-custodial สำหรับการชำระเงินด้วย BCH แบบ native และคริปโทเคอร์เรนซีอื่นที่รองรับ
 "A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.":
   กระเป๋ามือถือแบบ self-custodial สำหรับส่งและรับ BCH ควบคู่กับคริปโทเคอร์เรนซีอื่นที่รองรับ
+"A self-custodial multi-currency wallet with BCH support on mobile and desktop.":
+  กระเป๋าหลายสกุลเงินแบบ self-custodial ที่รองรับ BCH บนมือถือและคอมพิวเตอร์
 "A self-custodial swap interface that routes native BCH trades across chains.":
   อินเทอร์เฟซสวอปแบบ self-custodial ที่จัดเส้นทางการซื้อขาย BCH แบบ native ข้ามเชน
 "A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.":

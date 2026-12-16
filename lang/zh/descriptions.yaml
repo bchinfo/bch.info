@@ -152,6 +152,8 @@
   一款自托管的移动端钱包，支持原生 BCH 支付和其他受支持的加密货币。
 "A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.":
   一款自托管的移动端钱包，可发送和接收 BCH 以及其他受支持的加密货币。
+"A self-custodial multi-currency wallet with BCH support on mobile and desktop.":
+  一款自托管多币种钱包，在移动端和桌面端支持 BCH。
 "A self-custodial swap interface that routes native BCH trades across chains.":
   一个自托管的兑换界面，可跨链路由原生 BCH 交易。
 "A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.":

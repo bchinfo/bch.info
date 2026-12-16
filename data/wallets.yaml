@@ -130,6 +130,16 @@
     - https://gemwallet.com/
     - https://docs.gemwallet.com/blockchains/bitcoincash/
 
+- name: Coinomi
+  desc: A self-custodial multi-currency wallet with BCH support on mobile and desktop.
+  logo: coinomi.png
+  url: https://www.coinomi.com
+  devices: [mobile, desktop]
+  checked: "2026-12-16"
+  sources:
+    - https://www.coinomi.com/en/asset/btccash/
+    - https://www.coinomi.com/en/downloads/
+
 - name: OPTN Wallet
   desc: An Android wallet for Bitcoin Cash and CashTokens.
   logo: optn-wallet.png

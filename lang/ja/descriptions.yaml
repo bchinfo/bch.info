@@ -152,6 +152,8 @@
   ネイティブBCHでの支払いと、その他の対応暗号通貨に使えるセルフカストディ型モバイルウォレット。
 "A self-custodial mobile wallet for sending and receiving BCH alongside other supported cryptocurrencies.":
   BCHやその他の対応暗号通貨を送受信できるセルフカストディ型モバイルウォレット。
+"A self-custodial multi-currency wallet with BCH support on mobile and desktop.":
+  モバイルとデスクトップでBCHに対応した、セルフカストディ型のマルチ通貨ウォレット。
 "A self-custodial swap interface that routes native BCH trades across chains.":
   ネイティブBCHの取引をチェーンをまたいでルーティングする、セルフカストディ型のスワップインターフェース。
 "A self-custodial wallet for BCH and other cryptocurrencies, with optional multisignature accounts.":
