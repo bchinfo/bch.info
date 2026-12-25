@@ -266,7 +266,6 @@
 
 - name: Silent.Exchange
   desc: A no-account crypto swap service with native BCH pairs.
-  logo: img/ecosystem/silentexchange.png
   url: https://silent.exchange/?s=l-bchinfo
   type: swap
 
