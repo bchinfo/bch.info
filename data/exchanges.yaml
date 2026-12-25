@@ -264,6 +264,12 @@
   url: https://secureshift.io/exchange/btc-to-bch
   type: swap
 
+- name: Silent.Exchange
+  desc: A no-account crypto swap service with native BCH pairs.
+  logo: img/ecosystem/silentexchange.png
+  url: https://silent.exchange/?s=l-bchinfo
+  type: swap
+
 - name: HTX
   desc: Current native BCH service support requires confirmation.
   url: https://www.htx.com/
