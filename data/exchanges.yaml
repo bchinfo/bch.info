@@ -265,7 +265,7 @@
   type: swap
 
 - name: AceChange
-  desc: A crypto swap service that exchanges native BCH with other cryptocurrencies without an account.
+  desc: An anonymous, non-KYC crypto swap service that exchanges native BCH with other cryptocurrencies. No account and no ID.
   logo: img/ecosystem/acechange.png
   url: https://www.acechange.io/
   type: swap
