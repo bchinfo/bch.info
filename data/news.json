@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-29",
+    "text": "Electron-Cash 4.4.7 released",
+    "url": "https://github.com/Electron-Cash/Electron-Cash/releases/tag/4.4.7"
+  },
+  {
     "date": "2026-11-14",
     "text": "BCHN chipnet preview release 1 is here",
     "url": "https://download.bitcoincashnode.org/misc/builds/upgrade2027_temp/"
